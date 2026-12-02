@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "2a134a08a88169c51645d57b6e11f7ab6fcdc0a3",
+  "built_from_commit": "d1bd84bdd0a6f4096c648c11e4abb311c469854f",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-01T18:12:24-08:00",
+  "committed_utc": "2026-12-01T21:43:21-08:00",
   "dirty": false,
   "files": [
     {
@@ -265,7 +265,7 @@
       ]
     },
     {
-      "bytes": 21265146,
+      "bytes": 21064884,
       "dataset_ids": [
         "bihar/block_member/2006",
         "bihar/block_member/2016",
@@ -299,9 +299,9 @@
         "page",
         "row"
       ],
-      "rows": 705175,
-      "rows_identifying_a_distinct_seat": 704315,
-      "sha256": "da5e4443c15a5290d8616dda842e0d660fc2ba0fb33c5cb8ed4bc4ddeec0626c",
+      "rows": 696913,
+      "rows_identifying_a_distinct_seat": 696053,
+      "sha256": "7d2ecebdad014abfd0db80861f1205d8ba85800dfa927d65420c4e303bacb673",
       "states": [
         "Bihar"
       ],
@@ -338,11 +338,11 @@
       "sha256": "3a42eddd70cc930fb102a1776b46b869b2334cb7de43cc75e2079223af59bd90"
     },
     {
-      "bytes": 31578143,
+      "bytes": 31519591,
       "kind": "master",
       "path": "data/master/master_extras.parquet",
-      "rows": 10893516,
-      "sha256": "ccdf27dc3105e30f8fae72fb641bd165827d3eddc242693405f12d18eb7ffb1c"
+      "rows": 10885254,
+      "sha256": "4d1ce248c796ee2b17929e740c7146def2022dbea94d6a9de38ae25b342c8cc5"
     },
     {
       "bytes": 89626,
@@ -897,11 +897,11 @@
       ]
     },
     {
-      "bytes": 2520348,
+      "bytes": 2375721,
       "kind": "supplemental",
       "path": "data/master/supplemental_seat_links.parquet",
-      "rows": 103839,
-      "sha256": "ac60a03adf9e6420a44154638efa80143485a734453399b8eec78aaed7b2f7be",
+      "rows": 96261,
+      "sha256": "1cd5feaf0e6ee111f9d51b0db8d2fcf2b3020a1497572ba1230e4a2ed481b321",
       "states": [
         "Bihar",
         "Haryana",
@@ -3722,7 +3722,7 @@
     "provenance_level",
     "quality_flags"
   ],
-  "release": "v0.8.0",
+  "release": "v0.8.1",
   "schema_version": 5,
   "sibling_repos": [
     {
@@ -3818,10 +3818,10 @@
   ],
   "totals": {
     "candidate_rows": 2548718,
-    "master_rows": 2069820,
+    "master_rows": 2061558,
     "master_states": 16,
     "parsed_rows": 147126,
-    "supplemental_rows": 128506
+    "supplemental_rows": 120928
   },
   "written_by": "pyarrow 23.0.1"
 }
