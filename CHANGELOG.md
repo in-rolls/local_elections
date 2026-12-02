@@ -16,16 +16,13 @@ here is usually the thing that was wrong.
   tables retain 10,128 counts across 1,066 source rows. Two unopposed block seats
   in deferred districts have no published reservation.
 
-- **Bihar 2006**, from the State Election Commission's 2006 workbooks
-  (`local_elections_bihar` `data/release/2006/`). The member workbooks print
-  each seat's reservation: 87,847 ward member, 87,454 panch, 8,383 panchayat
-  samiti and 839 zila parishad seats in 32 districts, some only in part
-  (Gaya's ward sheet covers one block; Araria, East Champaran, Jehanabad,
-  Madhubani, Purnia and Sitamarhi are absent). The caste cell is typed 177
-  ways; the sibling's reading and `normalize.caste_of` never disagree where
-  both read it. The mukhiya (8,020) and sarpanch (6,494) workbooks profile the
-  winner - age, education, own category, income, occupation, children, kept
-  as extras - and print no reservation, so those seats carry none.
+- **Bihar 2006.** The State Election Commission workbooks contribute 209,523
+  records. The member tables cover 93,217 ward members, 92,046 panch seats,
+  8,913 block council seats, and 895 district council seats. The head tables
+  contribute 8,013 mukhiya and 6,439 sarpanch records and retain the reported
+  winner characteristics. A separate research roster from M. R. Sharan adds
+  8,262 mukhiya reservations. A gram panchayat can appear in both sources.
+  Filter by `source_path` before counting mukhiya seats.
 - **Bihar 2001**: 8,426 mukhiyas elected in 2001, from the SEC's division
   lists saved by the Wayback Machine (`data/release/2001/`). The lists are set
   in Akruti Dev and decoded with the new `in-rolls/legacy_devanagari`. They
@@ -38,10 +35,10 @@ here is usually the thing that was wrong.
 
 ### Known limits
 
-- About 400 of the new rows share a seat key with another, mostly seats the
+- Some records share a seat key, including seats the
   workbooks list twice (Kudra block's samiti seats) or mukhiyas printed
   without a panchayat name (Samastipur); they are in the collision ledger.
-- 18,929 panch and 5,979 ward seats print no winner (`----` or रिक्त).
+- 18,932 panch and 5,982 ward seats print no winner (`----` or रिक्त).
 
 ## v0.7.0 — 2026-10-25
 

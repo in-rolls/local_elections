@@ -608,6 +608,10 @@ def render_readme(rows, dropped, candidates, counts, written):
         out.append(f"| `{tier}` | {n:,} |")
     out += [
         "",
+        "Bihar's 2006 mukhiya data contain two overlapping sources. The SEC workbooks "
+        "contribute 8,013 records, and the Sharan roster contributes 8,262 reservations. "
+        "Select the source with `source_path` before counting distinct seats.",
+        "",
         "## Reading all seat events",
         "",
         "```python",

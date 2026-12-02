@@ -39,6 +39,8 @@ Rows are standardized at seat-event grain. Most sources identify an event by ele
 | `block_head` | 13 |
 | `block_vice_head` | 13 |
 
+Bihar's 2006 mukhiya data contain two overlapping sources. The SEC workbooks contribute 8,013 records, and the Sharan roster contributes 8,262 reservations. Select the source with `source_path` before counting distinct seats.
+
 ## Reading all seat events
 
 ```python
