@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "d3324f6b5b224a418a32a79440fb6429c6af5c1c",
+  "built_from_commit": "2a134a08a88169c51645d57b6e11f7ab6fcdc0a3",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,8 +43,8 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-11-13T22:16:52-08:00",
-  "dirty": true,
+  "committed_utc": "2026-12-01T18:12:24-08:00",
+  "dirty": false,
   "files": [
     {
       "bytes": 47968601,
@@ -338,11 +338,11 @@
       "sha256": "3a42eddd70cc930fb102a1776b46b869b2334cb7de43cc75e2079223af59bd90"
     },
     {
-      "bytes": 30894334,
+      "bytes": 31578143,
       "kind": "master",
       "path": "data/master/master_extras.parquet",
-      "rows": 10733940,
-      "sha256": "4bbc9b06178e33b7f2e079b47ceda69dbb21345bd6b62866e068a5395d3e5895"
+      "rows": 10893516,
+      "sha256": "ccdf27dc3105e30f8fae72fb641bd165827d3eddc242693405f12d18eb7ffb1c"
     },
     {
       "bytes": 89626,
@@ -629,34 +629,38 @@
       "sha256": "0cda0941cb0bc98c395aa62f453d599d5cf08c31931c52c15bb462031b806984"
     },
     {
-      "bytes": 4886649,
+      "bytes": 5792969,
       "dataset_ids": [
         "rajasthan/block_member/2005",
         "rajasthan/block_member/2010",
+        "rajasthan/block_member/2026",
         "rajasthan/gp_head/2005",
         "rajasthan/gp_head/2010",
         "rajasthan/gp_head/2015",
         "rajasthan/gp_head/2020",
         "rajasthan/gp_head/2021",
         "rajasthan/gp_head/2022",
+        "rajasthan/gp_head/2026",
         "rajasthan/gp_ward/2020",
         "rajasthan/gp_ward/2021",
         "rajasthan/gp_ward/2022",
         "rajasthan/zp_member/2005",
-        "rajasthan/zp_member/2010"
+        "rajasthan/zp_member/2010",
+        "rajasthan/zp_member/2026"
       ],
       "kind": "master",
       "listing_scopes": [
-        "all_seats"
+        "all_seats",
+        "partial"
       ],
       "path": "data/master/master_rajasthan.parquet",
       "provenance_level": [
         "dataset",
         "row"
       ],
-      "rows": 162502,
-      "rows_identifying_a_distinct_seat": 162495,
-      "sha256": "4f5cb625dad8331c07d63e4e3eebd254844afdee32b815429c78803fa13f7c72",
+      "rows": 185494,
+      "rows_identifying_a_distinct_seat": 185487,
+      "sha256": "ccedaeccad81bc3da2b137e2f7542d059f11c3d51b6b808d08bc09c44b33047e",
       "states": [
         "Rajasthan"
       ],
@@ -672,7 +676,8 @@
         2015,
         2020,
         2021,
-        2022
+        2022,
+        2026
       ]
     },
     {
@@ -853,6 +858,20 @@
       "years": [
         2018
       ]
+    },
+    {
+      "bytes": 19092,
+      "kind": "supplemental",
+      "path": "data/master/supplemental_rajasthan_council_party_counts_2026.parquet",
+      "rows": 10128,
+      "sha256": "465e5c1d1ec798b46b096967691f768a83c94064ee982ad555fabdcc25fc849b"
+    },
+    {
+      "bytes": 15233,
+      "kind": "supplemental",
+      "path": "data/master/supplemental_rajasthan_council_party_report_rows_2026.parquet",
+      "rows": 1066,
+      "sha256": "784d542dacbf3874e8e3cba56861bfd86f046c612abd605953f350cac8a1a1f9"
     },
     {
       "bytes": 252454,
@@ -3703,7 +3722,7 @@
     "provenance_level",
     "quality_flags"
   ],
-  "release": "",
+  "release": "v0.8.0",
   "schema_version": 5,
   "sibling_repos": [
     {
@@ -3747,8 +3766,8 @@
       "url": "https://github.com/in-rolls/local_elections_kerala"
     },
     {
-      "commit": "854c415c9a4bf3beef393c170419b1bf8f41b189",
-      "committed_utc": "2026-11-14T07:20:03-08:00",
+      "commit": "9a00724ff69f7f3677427681fc20bd9d7a337e55",
+      "committed_utc": "2026-12-01T17:56:54-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
@@ -3799,10 +3818,10 @@
   ],
   "totals": {
     "candidate_rows": 2548718,
-    "master_rows": 2046828,
+    "master_rows": 2069820,
     "master_states": 16,
     "parsed_rows": 147126,
-    "supplemental_rows": 117312
+    "supplemental_rows": 128506
   },
   "written_by": "pyarrow 23.0.1"
 }
