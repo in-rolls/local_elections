@@ -98,7 +98,7 @@ def stat_row(state, year, tier, rows, filenames):
     n = max(s.n, 1)
     spec = reference.published(state, year, tier)
     kind, value = reference.women_rule(state, year)
-    band = slice_checks.dictionary.ROW_BANDS.get((state, tier))
+    band = slice_checks.dictionary.row_band(state, year, tier)
 
     def blank(column):
         return round(1 - s.filled(column) / n, 4)

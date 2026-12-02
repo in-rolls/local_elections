@@ -7,9 +7,14 @@ is worse than one that does not change at all.
 Corrections are listed first in each release, not last. The most useful thing
 here is usually the thing that was wrong.
 
-## v0.8.0 — unreleased
+## v0.8.0 — 2026-12-01
 
 ### Added
+
+- **Rajasthan 2026.** The provisional November 20 results add 14,199 sarpanch,
+  7,522 block council and 1,271 district council winners. The two linked party-report
+  tables retain 10,128 counts across 1,066 source rows. Two unopposed block seats
+  in deferred districts have no published reservation.
 
 - **Bihar 2006**, from the State Election Commission's 2006 workbooks
   (`local_elections_bihar` `data/release/2006/`). The member workbooks print
@@ -29,7 +34,7 @@ here is usually the thing that was wrong.
   the 2011 winner reports: where the 2011 winner says they were mukhiya in
   2006, the profile names them 70.4% of the time; where they say no office,
   2.5%.
-- The pool holds 2,028,077 seat events, against 1,820,614 in v0.7.0.
+- The pool holds 2,069,820 seat events, against 1,820,614 in v0.7.0.
 
 ### Known limits
 

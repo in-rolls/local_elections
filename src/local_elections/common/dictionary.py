@@ -1119,3 +1119,16 @@ ROW_BANDS = {
 }
 
 ROMAN = re.compile(r"^[IVXLC]+$", re.I)
+
+
+def row_band(state, year, tier):
+    """Use contemporary bounds for the November 2026 Rajasthan snapshot."""
+    if (state, year) == ("Rajasthan", "2026"):
+        # The statewide page covers 7,543 block wards in the reporting districts
+        # and names two additional block winners in the deferred districts.
+        return {
+            "gp_head": (0, 14403),
+            "block_member": (0, 7543 + 2),
+            "zp_member": (0, 1275),
+        }.get(tier)
+    return ROW_BANDS.get((state, tier))

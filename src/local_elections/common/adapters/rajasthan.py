@@ -89,6 +89,9 @@ DECLARED = {
 }
 
 DECLARED_UNITS = {
+    ("gp_head", "2026"): 14199,
+    ("block_member", "2026"): 7522,
+    ("zp_member", "2026"): 1271,
     ("gp_head", "2005"): 9178,
     ("gp_head", "2010"): 9166,
     ("gp_head", "2015"): 9862,
@@ -931,6 +934,108 @@ def ward_slices(rows):
         }
 
 
+RESULT_2026 = "data/release/2026/"
+PARTY_REPORTS = ("council_party_report_rows", "council_party_counts")
+
+
+def result_slices_2026(root):
+    """Winners in the November snapshot, including two deferred-district wards."""
+    groups = collections.defaultdict(list)
+    for relative, tier in (
+        ("sarpanch_winners", "gp_head"),
+        ("council_ward_results", None),
+    ):
+        path = pathlib.Path(root) / RESULT_2026
+        records = pq.read_table(path / f"{relative}.parquet").to_pylist()
+        bodies = {}
+        if tier is None:
+            bodies = {
+                row["body_key"]: row
+                for row in pq.read_table(path / "council_bodies.parquet").to_pylist()
+            }
+        for record in records:
+            village = tier == "gp_head"
+            body = {} if village else bodies[record["body_key"]]
+            office = (
+                tier
+                if village
+                else (
+                    "block_member"
+                    if body["office"] == "panchayat_samiti"
+                    else "zp_member"
+                )
+            )
+            filename = record["source_file"] if village else body["source_file"]
+            collection = "sarpanch" if village else "councils"
+            locator = (
+                str(record["source_row"])
+                if village
+                else (f"{body['body_key']}:ward:{record['ward']}")
+            )
+            source = f"data/collections/chunavdata_{collection}_2026/raw/{filename}"
+            got = {
+                "state": STATE,
+                "year": "2026",
+                "tier": office,
+                "tier_local": {
+                    "gp_head": "sarpanch",
+                    "block_member": "panchayat_samiti_member",
+                    "zp_member": "zila_parishad_member",
+                }[office],
+                "election_type": "General Election",
+                "election_duration": "OCT-NOV 2026",
+                "listing_scope": "partial",
+                "district": record["district_raw"] if village else body["district"],
+                "winner": record["winner_name"],
+                "winner_basis": "published",
+                "votes": integer(record["winner_votes"]),
+                "runner_up": blank(record["runner_up_name"]),
+                "runner_up_votes": integer(record["runner_up_votes"]),
+                "unopposed": str(int(record["unopposed"])),
+                "source_path": source,
+                "source_record_id": f"{filename}:{locator}",
+                "source_locator": f"{filename}:{locator}",
+            }
+            if record["reserved_raw"]:
+                got.update(reservation(record["reserved_raw"]))
+            else:
+                got["gender_stated"] = "0"
+            if village:
+                got.update(
+                    block=place(record["samiti_raw"]),
+                    gram_panchayat=record["gp_raw"],
+                    total_candidates_stated=integer(record["candidate_count"]),
+                    electorate=integer(record["electors"]),
+                    votes_polled=integer(record["votes_polled"]),
+                    rejected_votes=integer(record["votes_rejected"]),
+                    valid_votes=integer(record["votes_valid"]),
+                    poll_percentage=str(record["poll_pct"]),
+                    nota_votes=integer(record["nota_votes"]),
+                    tendered_votes=integer(record["votes_tendered"]),
+                    winner_pledge_url=record["pledge_path"],
+                )
+            else:
+                got.update(
+                    body=body["body_name"],
+                    seat_no=integer(record["ward"]),
+                    party=record["winner_party"],
+                    margin=integer(record["margin"]),
+                )
+                if office == "block_member":
+                    got["block"] = place(body["body_name"])
+            groups[office].append(got)
+    for office in ("gp_head", "block_member", "zp_member"):
+        rows = groups[office]
+        check_units(office, "2026", rows)
+        yield {
+            "dataset_id": f"rajasthan/{office}/2026",
+            "state": STATE,
+            "rows": rows,
+            "provenance_level": "row",
+            "unit_of_observation": "seat",
+        }
+
+
 def slices(root):
     yield from old_panel_slices(root)
     yield from block_member_slices(root)
@@ -941,6 +1046,7 @@ def slices(root):
     yield from head_slices(root, candidates, winners, nominations)
     wards = read_table(root, WARD_FILE, DECLARED[WARD_FILE])
     yield from ward_slices(wards)
+    yield from result_slices_2026(root)
 
 
 def links(root):
@@ -991,6 +1097,12 @@ SUPPLEMENTAL_COLUMNS = [
     "source_path",
     "provenance_level",
 ]
+
+
+SUPPLEMENTAL_PARQUETS = {
+    f"supplemental_rajasthan_{name}_2026.parquet": f"{RESULT_2026}{name}.parquet"
+    for name in PARTY_REPORTS
+}
 
 
 def supplemental(root):

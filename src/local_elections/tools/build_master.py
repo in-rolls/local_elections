@@ -206,6 +206,13 @@ def sibling_supplemental(only=None):
             row["source_repo"] = adapter.REPO
             row["source_commit"] = commit
         yield table
+        for name, relative in getattr(adapter, "SUPPLEMENTAL_PARQUETS", {}).items():
+            data = pq.read_table(directory / relative)
+            metadata = dict(data.schema.metadata or {})
+            metadata.update(
+                source_repo=adapter.REPO, source_commit=commit, source_path=relative
+            )
+            yield {"name": name, "arrow_table": data.replace_schema_metadata(metadata)}
 
 
 def build(only=None):
@@ -382,7 +389,14 @@ def write(rows, extras, dropped, candidates, supplemental):
     )
 
     for table in supplemental:
-        written.append(write_parquet(table["name"], table["columns"], table["rows"]))
+        if "arrow_table" in table:
+            path = OUT / table["name"]
+            pq.write_table(table["arrow_table"], path, compression="zstd")
+            written.append((path, table["arrow_table"].num_rows))
+        else:
+            written.append(
+                write_parquet(table["name"], table["columns"], table["rows"])
+            )
 
     # These two stay CSV. Both are under 1 MB and neither is the published
     # product: they exist to be opened by a person chasing a defect, and a

@@ -93,7 +93,7 @@ def result(
 
 @check("rows_in_band", "declared")
 def rows_in_band(s):
-    band = dictionary.ROW_BANDS.get((s.state, s.tier))
+    band = dictionary.row_band(s.state, s.year, s.tier)
     if not band:
         return result(SKIP, s.n, "", "no row band declared for this state and tier")
     low, high = band
@@ -555,6 +555,14 @@ def plausible_vs_registry(s):
     proves nothing: Rajasthan reads 81% of the current count in 2005 and 100% in
     2020, which is the state growing. Falling short is reported, never failed.
     """
+    if (s.state, s.year, s.tier) == ("Rajasthan", "2026", "gp_head"):
+        return result(
+            SKIP,
+            s.n,
+            "",
+            "The election announcement supersedes the 2019-20 "
+            "registry. See coverage_vs_published for the 14,403-seat comparison.",
+        )
     counts = reference.registry(s.state, s.tier)
     if not counts:
         return result(

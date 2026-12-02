@@ -23,6 +23,13 @@ from local_elections.states.assam import controls_2025 as assam_controls
 
 # (state, year, tier) -> {"total": int|None, "basis": str, "source": str}
 PUBLISHED = {
+    ("Rajasthan", "2026", "gp_head"): {
+        "total": 14403,
+        "basis": "seats",
+        "unit": "seats",
+        "source": "Election announcement as reported in the ChunavData 2026 "
+        "sarpanch results collection, which lists 14,199 winners.",
+    },
     ("Rajasthan", "2005", "block_member"): {
         "total": 5257,
         "basis": "seats",
@@ -625,6 +632,9 @@ WOMEN_RULE = {
 #                  nomination-stage listings covering roughly half the wards
 #                  that 2012 covers
 LISTING_SCOPE = {
+    ("Rajasthan", "2026", "gp_head"): "partial",
+    ("Rajasthan", "2026", "block_member"): "partial",
+    ("Rajasthan", "2026", "zp_member"): "partial",
     ("Goa", "2017", "gp_ward"): "partial",
     ("Goa", "2022", "gp_ward"): "partial",
 }
@@ -822,6 +832,9 @@ DOCUMENT_STAGE = {
     ("Karnataka", "2002", "gp_head"): "pre_poll",
     ("Karnataka", "2005", "gp_head"): "pre_poll",
     ("Karnataka", "2007", "gp_head"): "pre_poll",
+    ("Rajasthan", "2026", "gp_head"): "result",
+    ("Rajasthan", "2026", "block_member"): "result",
+    ("Rajasthan", "2026", "zp_member"): "result",
     ("Rajasthan", "2005", "gp_head"): "result",
     ("Rajasthan", "2005", "block_member"): "result",
     ("Rajasthan", "2005", "zp_member"): "result",

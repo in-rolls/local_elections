@@ -127,7 +127,7 @@ SIBLINGS = {
     # caste_category and female_reserved are already separate columns.
     "Rajasthan": {
         "repo": "local_elections_rajasthan",
-        "years": "2005, 2010, 2015, 2020, 2021, 2022",
+        "years": "2005, 2010, 2015, 2020, 2021, 2022, 2026",
         "tiers": "gp_head, gp_ward, block_member, zp_member",
         "files": [
             "data/release/2005/panchayat_samiti_results.parquet",
@@ -142,9 +142,12 @@ SIBLINGS = {
             "data/release/sarpanch_winners.parquet",
             "data/release/ward_member_winners.parquet",
             "data/release/nomination_stats.parquet",
+            "data/release/2026/sarpanch_winners.parquet",
+            "data/release/2026/council_ward_results.parquet",
         ],
-        "standardized": "162,502 rural seat events, 68,202 candidates, and "
-        "13,473 GP-event nomination summaries are standardized",
+        "standardized": "185,494 rural seat events, 68,202 candidates, and "
+        "13,473 GP-event nomination summaries are standardized. "
+        "The 2026 results are provisional",
         "remaining": "the 2015 Panchayat Samiti book and the 2015 and 2020 "
         "Zila Parishad books remain unparsed; municipal material is held "
         "outside the rural master",

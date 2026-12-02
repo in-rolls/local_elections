@@ -1311,6 +1311,54 @@ Rajasthan,2022,gp_ward,reservation_constant_within_seat,internal,skip,,,"the sou
 Rajasthan,2022,gp_ward,plausible_vs_registry,external,skip,,,"the register counts bodies, and only a head tier has one seat per body"
 Rajasthan,2022,gp_ward,year_constant,internal,pass,2022,2022,
 Rajasthan,2022,gp_ward,provenance_resolves,internal,skip,,,"provenance_level is dataset: this source records no document, so there is no path to resolve"
+Rajasthan,2026,block_member,rows_in_band,declared,pass,7522,<= 7545 (event records),
+Rajasthan,2026,block_member,caste_scheme_respected,declared,pass,"BC,NONE,SC,ST","BC,NONE,SC,ST",sc_st_obc; 2 rows state no category
+Rajasthan,2026,block_member,blank_share_within_tolerance,declared,warn,caste_reservation 0%>0%; woman_reserved 0%>0%; reservation 0%>0%,,3 column(s) over tolerance
+Rajasthan,2026,block_member,coverage_vs_published,external,skip,7522,,no published total for this slice
+Rajasthan,2026,block_member,women_share_vs_statute,external,skip,3551/7522,,"the document is a partial listing, so its share is a property of the document rather than of the state"
+Rajasthan,2026,block_member,women_share_by_block,external,skip,,,only applies where the share is an exact split
+Rajasthan,2026,block_member,caste_share_vs_population,external,skip,0,,no population columns in this source
+Rajasthan,2026,block_member,label_agrees,internal,pass,0,0,"the label is written separately from the two fields it summarises, so they can disagree"
+Rajasthan,2026,block_member,winner_caste_is_not_the_seats,internal,skip,0,,this source states the seat's reservation only
+Rajasthan,2026,block_member,alias_family_exclusive,internal,pass,0,0,"one of ['gram_panchayat', 'halqa']"
+Rajasthan,2026,block_member,seat_key_unique,internal,pass,0,0,
+Rajasthan,2026,block_member,tier_local_maps_to_one_tier,internal,pass,panchayat_samiti_member,block_member,
+Rajasthan,2026,block_member,reservation_constant_within_seat,internal,skip,,,"the source is seat-level, so there is nothing to collapse"
+Rajasthan,2026,block_member,plausible_vs_registry,external,skip,,,"the register counts bodies, and only a head tier has one seat per body"
+Rajasthan,2026,block_member,year_constant,internal,pass,2026,2026,
+Rajasthan,2026,block_member,provenance_resolves,internal,pass,0,0,38 documents
+Rajasthan,2026,gp_head,rows_in_band,declared,pass,14199,<= 14403 (event records),
+Rajasthan,2026,gp_head,caste_scheme_respected,declared,pass,"BC,NONE,SC,ST","BC,NONE,SC,ST",sc_st_obc
+Rajasthan,2026,gp_head,blank_share_within_tolerance,declared,pass,,,0 column(s) over tolerance
+Rajasthan,2026,gp_head,coverage_vs_published,external,pass,14199 (99%),14403 seats,seats
+Rajasthan,2026,gp_head,women_share_vs_statute,external,skip,6857/14199,,"the document is a partial listing, so its share is a property of the document rather than of the state"
+Rajasthan,2026,gp_head,women_share_by_block,external,skip,,,only applies where the share is an exact split
+Rajasthan,2026,gp_head,caste_share_vs_population,external,skip,0,,no population columns in this source
+Rajasthan,2026,gp_head,label_agrees,internal,pass,0,0,"the label is written separately from the two fields it summarises, so they can disagree"
+Rajasthan,2026,gp_head,winner_caste_is_not_the_seats,internal,skip,0,,this source states the seat's reservation only
+Rajasthan,2026,gp_head,alias_family_exclusive,internal,pass,0,0,"one of ['gram_panchayat', 'halqa']"
+Rajasthan,2026,gp_head,seat_key_unique,internal,pass,0,0,
+Rajasthan,2026,gp_head,tier_local_maps_to_one_tier,internal,pass,sarpanch,gp_head,
+Rajasthan,2026,gp_head,reservation_constant_within_seat,internal,skip,,,"the source is seat-level, so there is nothing to collapse"
+Rajasthan,2026,gp_head,plausible_vs_registry,external,skip,14199,,"The election announcement supersedes the 2019-20 registry. See coverage_vs_published for the 14,403-seat comparison."
+Rajasthan,2026,gp_head,year_constant,internal,pass,2026,2026,
+Rajasthan,2026,gp_head,provenance_resolves,internal,pass,0,0,453 documents
+Rajasthan,2026,zp_member,rows_in_band,declared,pass,1271,<= 1275 (event records),
+Rajasthan,2026,zp_member,caste_scheme_respected,declared,pass,"BC,NONE,SC,ST","BC,NONE,SC,ST",sc_st_obc
+Rajasthan,2026,zp_member,blank_share_within_tolerance,declared,pass,,,0 column(s) over tolerance
+Rajasthan,2026,zp_member,coverage_vs_published,external,skip,1271,,no published total for this slice
+Rajasthan,2026,zp_member,women_share_vs_statute,external,skip,618/1271,,"the document is a partial listing, so its share is a property of the document rather than of the state"
+Rajasthan,2026,zp_member,women_share_by_block,external,skip,,,only applies where the share is an exact split
+Rajasthan,2026,zp_member,caste_share_vs_population,external,skip,0,,no population columns in this source
+Rajasthan,2026,zp_member,label_agrees,internal,pass,0,0,"the label is written separately from the two fields it summarises, so they can disagree"
+Rajasthan,2026,zp_member,winner_caste_is_not_the_seats,internal,skip,0,,this source states the seat's reservation only
+Rajasthan,2026,zp_member,alias_family_exclusive,internal,pass,0,0,"one of ['gram_panchayat', 'halqa']"
+Rajasthan,2026,zp_member,seat_key_unique,internal,pass,0,0,
+Rajasthan,2026,zp_member,tier_local_maps_to_one_tier,internal,pass,zila_parishad_member,zp_member,
+Rajasthan,2026,zp_member,reservation_constant_within_seat,internal,skip,,,"the source is seat-level, so there is nothing to collapse"
+Rajasthan,2026,zp_member,plausible_vs_registry,external,skip,,,"the register counts bodies, and only a head tier has one seat per body"
+Rajasthan,2026,zp_member,year_constant,internal,pass,2026,2026,
+Rajasthan,2026,zp_member,provenance_resolves,internal,pass,0,0,37 documents
 Tamil Nadu,2011,block_member,rows_in_band,declared,pass,6471,1000..7500,
 Tamil Nadu,2011,block_member,caste_scheme_respected,declared,pass,"NONE,SC,ST","NONE,SC,ST",sc_st_only
 Tamil Nadu,2011,block_member,blank_share_within_tolerance,declared,pass,,,0 column(s) over tolerance

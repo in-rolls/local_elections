@@ -48,7 +48,7 @@ are still in the legacy font they were printed in.
 | Karnataka | 2007 | `gp_head` | 5,322 | 33% | 27 | — | no winner published | [data/karnataka/](../data/karnataka/) |
 | Karnataka | 2016 | `block_member` | 3,478 | 51% | 30 | — | — | [data/karnataka/](../data/karnataka/) |
 | Karnataka | 2016 | `zp_member` | 888 | 48% | 26 | — | — | [data/karnataka/](../data/karnataka/) |
-| Maharashtra | 2012 | `ulb_ward` | 227 | 51% | 1 | — | — | [data/maharashtra/](../data/maharashtra/) |
+| Maharashtra | 2012 | `ulb_ward` | 227 | 50% | 1 | — | — | [data/maharashtra/](../data/maharashtra/) |
 | Maharashtra | 2017 | `ulb_ward` | 227 | 50% | 1 | — | — | [data/maharashtra/](../data/maharashtra/) |
 | West Bengal | 2018 | `zp_member` | 825 | 49% | 20 | — | no winner published | [data/west_bengal/](../data/west_bengal/) |
 
@@ -100,7 +100,7 @@ seats. The state readme linked in `Where` gives the file-level inventory.
 | Odisha | gp_head | 2017, 2022 | 13,434 | parsed | winners only, with no reservation per GP; no adapter, so nothing is pooled | [local_elections_odisha](https://github.com/in-rolls/local_elections_odisha) |
 | Puducherry | - | - | - | no parsed rows | the 2021 panchayat notification is a 60-page scan that needs OCR; the other held notification is municipal | [data/puducherry/](../data/puducherry/) - 1 digital-text, 1 scan |
 | Punjab | - | - | - | not held | acquire and assess a seat-level rural source | - |
-| Rajasthan | gp_head, gp_ward, block_member, zp_member | 2005, 2010, 2015, 2020, 2021, 2022 | 255,474 | parsed | 162,502 rural seat events, 68,202 candidates, and 13,473 GP-event nomination summaries are standardized; the 2015 Panchayat Samiti book and the 2015 and 2020 Zila Parishad books remain unparsed; municipal material is held outside the rural master | [local_elections_rajasthan](https://github.com/in-rolls/local_elections_rajasthan) |
+| Rajasthan | gp_head, gp_ward, block_member, zp_member | 2005, 2010, 2015, 2020, 2021, 2022, 2026 | 278,466 | parsed | 185,494 rural seat events, 68,202 candidates, and 13,473 GP-event nomination summaries are standardized. The 2026 results are provisional; the 2015 Panchayat Samiti book and the 2015 and 2020 Zila Parishad books remain unparsed; municipal material is held outside the rural master | [local_elections_rajasthan](https://github.com/in-rolls/local_elections_rajasthan) |
 | Sikkim | - | - | - | not held | acquire and assess a seat-level rural source | - |
 | Tamil Nadu | gp_head, gp_ward, block_member, zp_member | 2011, 2019, 2021 | 250,961 | parsed | the heads of the union and district panchayats are not collected; 2011 village ward sheets print winners only; the 2011 president reservation roster and the 2001 amendments are separate exports there, not pooled | [local_elections_tamil_nadu](https://github.com/in-rolls/local_elections_tamil_nadu) |
 | Telangana | gp_head, gp_ward | 2019, 2025 | 149,030 | parsed | 24,753 sarpanch seats (2019 and 2025), 49,823 2019 and 62,990 2025 ward seats, and 11,464 seat links are standardized; the commission publishes about 56% of 2025 wards and no 2025 women's ward reservation; 2020-21 municipal results are held in the sibling but not parsed | [local_elections_telangana](https://github.com/in-rolls/local_elections_telangana) |

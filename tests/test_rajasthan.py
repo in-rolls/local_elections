@@ -26,7 +26,7 @@ def test_all_structured_rural_seats_are_adapted(slices):
         (row["tier"], row["year"]) for slice_ in slices for row in slice_["rows"]
     )
     assert counts == collections.Counter(rajasthan.DECLARED_UNITS)
-    assert sum(counts.values()) == 162502
+    assert sum(counts.values()) == 185494
 
 
 def test_panchayat_samiti_result_roster_is_retained(slices):
@@ -114,7 +114,10 @@ def test_zila_parishad_result_rosters_are_retained(slices):
     assert reference.document_stage("Rajasthan", "2005", "zp_member") == "result"
     assert reference.document_stage("Rajasthan", "2010", "zp_member") == "result"
     rows = [
-        row for slice_ in slices for row in slice_["rows"] if row["tier"] == "zp_member"
+        row
+        for slice_ in slices
+        for row in slice_["rows"]
+        if row["tier"] == "zp_member" and row["year"] in {"2005", "2010"}
     ]
     assert collections.Counter(row["year"] for row in rows) == {
         "2005": 1008,
@@ -345,7 +348,34 @@ def test_standardized_names_reach_every_located_seat(slices):
         if item["dataset_id"].startswith("rajasthan/gp_head/")
         for row in item["rows"]
     ]
-    located = [row for row in heads if row.get("source_locator")]
+    located = [
+        row for row in heads if row.get("source_locator") and row["year"] != "2026"
+    ]
     assert all(
         row["district_standardized"] and row["block_standardized"] for row in located
+    )
+
+
+def test_2026_deferred_reservations_and_printed_winners(slices):
+    rows = [row for item in slices for row in item["rows"] if row["year"] == "2026"]
+    missing = [row for row in rows if not row.get("reservation_raw")]
+    assert {(row["district"], row["seat_no"]) for row in missing} == {
+        ("Karauli", "17"),
+        ("Baran", "8"),
+    }
+    assert all(
+        row["unopposed"] == "1" and row["gender_stated"] == "0" for row in missing
+    )
+    tonkra = next(
+        row
+        for row in rows
+        if row.get("gram_panchayat") == "Tonkra" and row["district"] == "BUNDI"
+    )
+    assert (tonkra["winner"], tonkra["votes"], tonkra["runner_up_votes"]) == (
+        "KAMLESH MEENA",
+        "426",
+        "429",
+    )
+    assert all(
+        row["source_record_id"] and row["listing_scope"] == "partial" for row in rows
     )

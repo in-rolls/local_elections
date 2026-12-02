@@ -78,7 +78,7 @@
     }
   },
   "local_elections_rajasthan": {
-    "ref": "854c415c9a4bf3beef393c170419b1bf8f41b189",
+    "ref": "9a00724ff69f7f3677427681fc20bd9d7a337e55",
     "files": {
       "data/release/2005/sarpanch_results.parquet": "bae4ca5e76815d6ee5f36c830f649abebf8128e42aba3a1a3e985d06b724e165",
       "data/release/2010/sarpanch_results.parquet": "7973ba96c001cc88e3188220ae1c3f83b5fdb740cc4d14886d220561fb58441f",
@@ -97,7 +97,12 @@
       "data/release/linkage/sarpanch_2015_2020.parquet": "077552570fefceca90ac8f9356267e2450b30b763be12944dd3fc76366d413ae",
       "data/release/sarpanch_source_records.parquet": "0b1c9997f26b4ad0fe62aa639d9692b24cb117dbfda73f7002b4dd5a4e40c855",
       "data/release/linkage/sarpanch_lgd.parquet": "55920c4dc5843f6e8521a00c66482ce2f129c47e60b1f04bdbecb6c8067d0517",
-      "data/release/2020/sarpanch_winner_events.parquet": "f33b1288167c9d6eb40b9a393edba91877b7a29c9c9e8b958918f4497c80e72b"
+      "data/release/2020/sarpanch_winner_events.parquet": "f33b1288167c9d6eb40b9a393edba91877b7a29c9c9e8b958918f4497c80e72b",
+      "data/release/2026/council_bodies.parquet": "5aeb816f0a22891567691e9251bd4f8ee9f9dbd74acecbe54f3c8f171abb5974",
+      "data/release/2026/council_party_counts.parquet": "83005bddb632b8f11f9642e31aaf6295d3f2d7fe1d80a06bbb4ea751b2be554c",
+      "data/release/2026/council_party_report_rows.parquet": "1ad37e4bdd035618e59d5dab3fab0613eca5714a1a20426fedee0ebc09fc1bab",
+      "data/release/2026/council_ward_results.parquet": "9d36a6c251a473f7946ef769bfbbbde7dbd7bf286458fedeac3e53983a80f961",
+      "data/release/2026/sarpanch_winners.parquet": "3f4f162a3c6c15f8b233d9438800b53c09f85ee3c8f3dec163f57fa5f6cf6854"
     }
   },
   "local_elections_bihar": {
