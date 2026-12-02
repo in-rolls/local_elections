@@ -19,6 +19,10 @@ Central reads a pinned, manifested state release. It does not silently consume
 a moving checkout or independently correct a state's substantive data. A
 correction belongs upstream, with the original value and evidence retained.
 
+For an election covered by both official returns and a research roster, the pooled
+seat table uses the official returns and preserves their missing fields. The
+state repository retains the alternate series and any reconciliation.
+
 ## Layout
 
 This table describes a state repository. In the central repository, state-owned

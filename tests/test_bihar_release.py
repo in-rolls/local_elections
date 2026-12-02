@@ -167,3 +167,23 @@ def test_release_reader_rejects_changed_source_bytes(tmp_path, monkeypatch):
         handle.write(b"changed")
     with pytest.raises(ValueError, match="checksum changed"):
         bihar.read_release(tmp_path)
+
+
+def test_pooled_2006_mukhiya_uses_official_returns():
+    master = Path(__file__).resolve().parents[1] / "data/master"
+    seats = pq.read_table(
+        master / "master_bihar.parquet",
+        filters=[("year", "=", 2006), ("tier", "=", "gp_head")],
+        columns=["source_path", "reserved_woman", "reserved_caste"],
+    )
+    assert seats.num_rows == 8013
+    assert set(seats["source_path"].to_pylist()) == {"data/release/2006/seats.parquet"}
+    assert (
+        seats["reserved_woman"].null_count == seats["reserved_caste"].null_count == 7622
+    )
+    links = pq.read_table(
+        master / "supplemental_seat_links.parquet",
+        filters=[("state", "=", "Bihar")],
+        columns=["source_path"],
+    )
+    assert all("2006_2016" not in path for path in links["source_path"].to_pylist())

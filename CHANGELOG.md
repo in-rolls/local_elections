@@ -7,6 +7,14 @@ is worse than one that does not change at all.
 Corrections are listed first in each release, not last. The most useful thing
 here is usually the thing that was wrong.
 
+## v0.8.1 — 2026-12-01
+
+Bihar's 2006 mukhiya series now uses the 8,013 official records. The 7,622
+SEC workbook records leave the seat reservation blank. Madhubani
+district notices state it for 391 records. The pooled total falls by 8,262 to 2,061,558
+seat-event records. The research roster and its 7,578 links to 2016 seats
+remain available in the [Bihar collection](https://github.com/in-rolls/local_elections_bihar/tree/93b4c40fdadeaf5d7804c216b6ddf76c3ceac9d1/data/release).
+
 ## v0.8.0 — 2026-12-01
 
 ### Added

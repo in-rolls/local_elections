@@ -175,11 +175,11 @@ Bihar,2006,block_member,reservation_constant_within_seat,internal,skip,,,"the so
 Bihar,2006,block_member,plausible_vs_registry,external,skip,,,"the register counts bodies, and only a head tier has one seat per body"
 Bihar,2006,block_member,year_constant,internal,pass,2006,2006,
 Bihar,2006,block_member,provenance_resolves,internal,pass,0,0,1 documents
-Bihar,2006,gp_head,rows_in_band,declared,fail,16275,<= 9500 (partial),
-Bihar,2006,gp_head,caste_scheme_respected,declared,pass,"BC,NONE,SC,ST","BC,NONE,SC,ST","sc_st_obc; 7,622 rows state no category"
-Bihar,2006,gp_head,blank_share_within_tolerance,declared,warn,caste_reservation 47%>0%; woman_reserved 47%>0%; reservation 47%>0%,,3 column(s) over tolerance
-Bihar,2006,gp_head,coverage_vs_published,external,skip,16275,,no published total for this slice
-Bihar,2006,gp_head,women_share_vs_statute,external,skip,3866/16275,,"the document is a partial listing, so its share is a property of the document rather than of the state"
+Bihar,2006,gp_head,rows_in_band,declared,pass,8013,<= 9500 (partial),
+Bihar,2006,gp_head,caste_scheme_respected,declared,pass,"BC,NONE,SC","BC,NONE,SC,ST","sc_st_obc; 7,622 rows state no category"
+Bihar,2006,gp_head,blank_share_within_tolerance,declared,warn,caste_reservation 95%>0%; woman_reserved 95%>0%; reservation 95%>0%,,3 column(s) over tolerance
+Bihar,2006,gp_head,coverage_vs_published,external,skip,8013,,no published total for this slice
+Bihar,2006,gp_head,women_share_vs_statute,external,skip,174/8013,,"the document is a partial listing, so its share is a property of the document rather than of the state"
 Bihar,2006,gp_head,women_share_by_block,external,skip,,,only applies where the share is an exact split
 Bihar,2006,gp_head,caste_share_vs_population,external,skip,0,,no population columns in this source
 Bihar,2006,gp_head,label_agrees,internal,pass,0,0,"the label is written separately from the two fields it summarises, so they can disagree"
@@ -188,9 +188,9 @@ Bihar,2006,gp_head,alias_family_exclusive,internal,pass,0,0,"one of ['gram_panch
 Bihar,2006,gp_head,seat_key_unique,internal,warn,159,0,"largest group 28 at ('Bihar', '2006', '', '', 'gp_head', 'समस्तीपुर', 'उजियारपुर', '', '', '', '', '', '')"
 Bihar,2006,gp_head,tier_local_maps_to_one_tier,internal,pass,mukhiya,gp_head,
 Bihar,2006,gp_head,reservation_constant_within_seat,internal,skip,,,"the source is seat-level, so there is nothing to collapse"
-Bihar,2006,gp_head,plausible_vs_registry,external,fail,194%,<=105%,"16,275 against 8,387 in the register (2019-20) - more than the state has, so some rows are not distinct bodies"
+Bihar,2006,gp_head,plausible_vs_registry,external,pass,96%,,"8,013 against 8,387 in the register (2019-20)"
 Bihar,2006,gp_head,year_constant,internal,pass,2006,2006,
-Bihar,2006,gp_head,provenance_resolves,internal,pass,0,0,2 documents
+Bihar,2006,gp_head,provenance_resolves,internal,pass,0,0,1 documents
 Bihar,2006,gp_ward,rows_in_band,declared,pass,93217,<= 125000 (partial),
 Bihar,2006,gp_ward,caste_scheme_respected,declared,pass,"BC,NONE,SC,ST","BC,NONE,SC,ST","sc_st_obc; 4,391 rows state no category"
 Bihar,2006,gp_ward,blank_share_within_tolerance,declared,warn,caste_reservation 5%>0%; woman_reserved 4%>0%; reservation 5%>0%,,3 column(s) over tolerance

@@ -10,7 +10,7 @@ Assam,2025,gp_ward,Gaon Panchayat Ward Member,1254,4,12,153,10,767,0.6116,0.0813
 Assam,2025,zp_member,Zilla Parishad Member,22,4,0,0,0,13,0.5909,0.0909,0.0455,0.0,0.8636,all_seats,latin,0.0,1.0,1.0,1.0,1.0,22,4,4,,,,,floor,0.3333333333333333,,assam/zp_member/2025
 Bihar,2001,gp_head,mukhiya,8426,37,528,8422,0,0,0.0,0.0,0.0,0.0,0.0,partial,devanagari,0.0,0.0,0.0,1.0,0.0042,8,1,29,,,,,floor,0.3333333333333333,6000..9500,bihar/gp_head/2001
 Bihar,2006,block_member,panchayat samiti member,8913,32,409,0,0,4133,0.4637,0.157,0.0075,0.1781,0.651,partial,devanagari,0.0,0.0,1.0,1.0,0.0026,151,1,1,,,,,floor,0.3333333333333333,8000..13000,bihar/block_member/2006
-Bihar,2006,gp_head,mukhiya,16275,76,1002,16157,0,3866,0.2375,0.0869,0.0042,0.0912,0.3494,partial,"devanagari,latin",0.0,0.0068,0.0046,1.0,0.5087,159,2,2,,,,,floor,0.3333333333333333,6000..9500,bihar/gp_head/2006
+Bihar,2006,gp_head,mukhiya,8013,38,470,7895,0,174,0.0217,0.0066,0.0,0.009,0.0332,partial,devanagari,0.0,0.0137,0.0094,1.0,0.0021,159,1,1,,,,,floor,0.3333333333333333,6000..9500,bihar/gp_head/2006
 Bihar,2006,gp_ward,ward member,93217,33,432,6922,24,39727,0.4262,0.1485,0.0066,0.1473,0.6506,partial,devanagari,0.0,0.0,0.0003,0.0004,0.0642,234,1,1,,,,,floor,0.3333333333333333,80000..125000,bihar/gp_ward/2006
 Bihar,2006,kachahari_head,sarpanch,6439,35,409,6413,0,155,0.0241,0.0073,0.0,0.0096,0.0359,partial,devanagari,0.0,0.0103,0.0028,1.0,0.0208,33,1,1,,,,,floor,0.3333333333333333,6000..9500,bihar/kachahari_head/2006
 Bihar,2006,kachahari_member,panch,92046,33,430,6841,31,36591,0.3975,0.1316,0.0053,0.1294,0.6024,partial,devanagari,0.0,0.0,0.0001,0.0001,0.2057,44,1,1,,,,,floor,0.3333333333333333,80000..125000,bihar/kachahari_member/2006

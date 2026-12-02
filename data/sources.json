@@ -128,9 +128,7 @@
       "data/release/2001/mukhiya_winners.parquet": "c17659ebc6ea7f9bd2e55afef4010edbbe17b753e48df118a380dc3f208916e4",
       "data/release/2006/MANIFEST.json": "35f7811f200f20643f098e727eb107aa51905e4cfce2fb8bf3ad37a620b28e63",
       "data/release/2006/seats.parquet": "796bc5ebf483ad0c559876c246d27a09415d0bd63bafce675c5aa39d83489134",
-      "data/release/2006/winner_profiles.parquet": "b9e0ded86b05eb9253421f2a5480e106ac5589007abf172355fbcd83de3afe19",
-      "data/release/2006/gp_head_reservations.parquet": "12e8f3c8fa31003db4d1c71a74d5092381865e742dab5c75d107e51fce35b328",
-      "data/release/linkage/mukhiya_2006_2016.parquet": "d12c83be64678532bbe1bca0ebca165efa1298aac6cd8b97f76e4a60fb92b9e2"
+      "data/release/2006/winner_profiles.parquet": "b9e0ded86b05eb9253421f2a5480e106ac5589007abf172355fbcd83de3afe19"
     }
   },
   "local_elections_haryana": {

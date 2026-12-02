@@ -29,11 +29,11 @@ of missing seats and must not be added together.
 
 | | Entries | Rows affected |
 |---|---|---|
-| [Open gaps](docs/worklist.md) | 101 | 144,891 |
+| [Open gaps](docs/worklist.md) | 100 | 137,269 |
 | [Blocked](docs/worklist.md) | 2 | 50,013 |
 | [Parked](docs/worklist.md) | 9 | 1,653 |
-| [Undetermined](docs/worklist.md) | 47 | 273,402 |
-| [Accepted properties of the sources](docs/worklist.md) | 25 | 149,456 |
+| [Undetermined](docs/worklist.md) | 46 | 256,878 |
+| [Accepted properties of the sources](docs/worklist.md) | 26 | 157,078 |
 
 <!-- worklist:end -->
 

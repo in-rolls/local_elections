@@ -127,6 +127,15 @@ def no_reservation_in_the_source(s):
         if (r.get("caste_reservation") or "").strip()
         or str(r.get("woman_reserved") or "").strip()
     )
+    if (s.state, s.year, s.tier) == ("Bihar", "2006", "gp_head"):
+        missing = s.n - stated
+        if missing:
+            return found(
+                missing,
+                "SEC mukhiya profile workbooks",
+                because="These workbooks describe the winner and omit the seat "
+                "reservation. The Madhubani notices state the reservation.",
+            )
     if stated:
         return None
     return found(s.n, "no row in this slice states a reservation")
@@ -197,6 +206,8 @@ def gender_not_stated(s):
     if "gender_stated" not in s.rows[0]:
         return None
     unstated = [r for r in s.rows if r.get("gender_stated") != "1"]
+    if (s.state, s.year, s.tier) == ("Bihar", "2006", "gp_head"):
+        unstated = [r for r in unstated if r.get("caste_reservation")]
     if not unstated:
         return None
     worst = collections.Counter(r.get("district", "") for r in unstated)

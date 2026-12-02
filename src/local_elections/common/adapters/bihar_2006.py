@@ -1,31 +1,10 @@
-"""Bihar 2006, from the sibling's release of the SEC's 2006 workbooks.
+"""Bihar 2006 results from official SEC workbooks and Madhubani district notices.
 
-Two kinds of workbook, and they say different things. The member workbooks
-(ward member, panch, samiti, zila parishad; 32 districts, some only in part -
-Gaya's ward sheet holds one block) print each seat's reservation: a caste cell
-and a महिला/अन्य cell. The mukhiya and sarpanch workbooks profile the winner -
-age, education, own category, income - and print no reservation, so those
-seats enter with the reservation blank. A blank there means unstated, not open.
-
-The sibling reads the caste cell's 177 spellings with ordered rules and leaves
-a cell blank when it names two categories or too little to tell. This adapter
-reads every cell again with normalize.caste_of and stops if the two readings
-ever disagree; where normalize cannot read a spelling, the sibling's reading
-stands.
-
-The mukhiya seat's reservation comes from a second producer, M. R. Sharan's
-research file (the sibling's gp_head_reservations.parquet): 8,262 gram
-panchayats with English names and no winner. It is not an SEC document and
-its origin in SEC records is undocumented, so its rows enter beside the
-workbook rows and are not merged into them: a 2006 gram panchayat can
-therefore appear twice under gp_head, once with a winner and once with a
-reservation. Its EBC is pooled as BC, as Bihar 2011's is, and stays distinct
-in caste_reservation_local. Each row's locator is `sharan/<ugp>`, which the
-sibling's 2006-2016 seat link names.
-
-The profile workbooks print no year; the sibling dates them to 2006 against
-the 2011 winner reports (its build/profile_year_check.py). Every slice is
-`partial`.
+Member records retain the seat reservation where printed. The mukhiya profile
+workbooks report attributes of the winner and omit the seat reservation.
+Madhubani's result notices identify both the winner and the seat reservation.
+The state repository dates the undated profile workbooks against 2011 winner
+reports and retains the separate research roster for source comparisons.
 """
 
 import hashlib
@@ -44,14 +23,10 @@ SHA256 = {
     "winner_profiles.parquet": (
         "b9e0ded86b05eb9253421f2a5480e106ac5589007abf172355fbcd83de3afe19"
     ),
-    "gp_head_reservations.parquet": (
-        "12e8f3c8fa31003db4d1c71a74d5092381865e742dab5c75d107e51fce35b328"
-    ),
 }
 DECLARED = {
     "seats.parquet": 209523,
     "winner_profiles.parquet": 14514,
-    "gp_head_reservations.parquet": 8262,
 }
 YEAR = "2006"
 STATE = "Bihar"
@@ -66,7 +41,6 @@ OFFICES = {
 WARD_TIERS = {"gp_ward", "kachahari_member"}
 NUMBERED_TIERS = {"block_member", "zp_member"}
 HEAD_TIERS = {"gp_head", "kachahari_head"}
-SHARAN_CASTE = {"NONE": "NONE", "SC": "SC", "ST": "ST", "EBC": "BC"}
 
 
 def read_release(root):
@@ -156,33 +130,6 @@ def convert(r, profile):
     return row
 
 
-def roster_row(r):
-    """A mukhiya seat as Sharan's file states it: place and reservation only."""
-    reserved = SHARAN_CASTE[r["reserved_caste"]]
-    return {
-        "state": STATE,
-        "year": YEAR,
-        "tier": "gp_head",
-        "tier_local": "mukhiya",
-        "district": text(r["district"]),
-        "block": text(r["block"]),
-        "gram_panchayat": text(r["gram_panchayat"]),
-        "listing_scope": "partial",
-        "caste_reservation": reserved,
-        "caste_reservation_local": text(r["reserved_caste"]),
-        "woman_reserved": int(r["reserved_woman"]),
-        "gender_stated": 1,
-        "reservation": label(reserved, bool(r["reserved_woman"])),
-        "winner": "",
-        "winner_basis": "",
-        "vacant": 0,
-        "source_path": f"{RELEASE}/gp_head_reservations.parquet",
-        "source_page": "",
-        "source_sha256": SHA256["gp_head_reservations.parquet"],
-        "source_locator": f"sharan/{r['ugp']}",
-    }
-
-
 def slices(root):
     tables = read_release(root)
     profiles = {locator(p): p for p in tables["winner_profiles.parquet"]}
@@ -190,9 +137,6 @@ def slices(root):
     for r in tables["seats.parquet"]:
         row = convert(r, profiles.get(locator(r)))
         by_tier.setdefault(row["tier"], []).append(row)
-    by_tier["gp_head"] += [
-        roster_row(r) for r in tables["gp_head_reservations.parquet"]
-    ]
     for tier, rows in by_tier.items():
         yield {
             "dataset_id": f"bihar/{tier}/{YEAR}",

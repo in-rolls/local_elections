@@ -81,13 +81,18 @@ SIBLINGS = {
     },
     "Bihar": {
         "repo": "local_elections_bihar",
-        "years": "2016, 2021",
+        "years": "2001, 2006, 2011, 2016, 2021",
         "tiers": "gp_head, gp_ward, block_member, zp_member, kachahari_head, kachahari_member",  # noqa: E501
+        "standardized": "the 2006 mukhiya series uses 8,013 official records",
         "remaining": (
             "30,764 seats of 2016 answer 'Record not Found' and print no "
             "reservation; 2021 winner education is transcribed for Arwal only"
         ),
         "files": [
+            "data/release/2001/mukhiya_winners.parquet",
+            "data/release/2006/seats.parquet",
+            "data/release/2006/winner_profiles.parquet",
+            "data/release/2011/mukhiya_reports/winner_records.parquet",
             "data/release/2016/seats.parquet",
             "data/release/2016/candidates.parquet",
             "data/release/2016/winners.parquet",
