@@ -128,17 +128,16 @@
       "release/mumbai/bmc_candidates_2012.csv",
       "release/mumbai/bmc_candidates_2017.csv",
       "release/mumbai/bmc_seats_2007.csv",
+      "release/mumbai/bmc_winners_2026.csv",
       "release/mumbai/praja_admin_ward_complaint_days_2013_2018.csv",
       "release/mumbai/praja_ward_ratings_2011_2018.csv",
       "release/mumbai/bhavnani_comparison_1997_2002.parquet",
       "release/mumbai/winner_sex_source_audit_2012_2017.parquet"
     ],
     "metadata": [
-      "raw/mumbai/bhavnani_2009/receipt.json",
       "release/mumbai/historical_dictionary.csv",
       "release/mumbai/historical_schema.json",
-      "release/mumbai/historical_sources.json",
-      "source_review.md"
+      "release/mumbai/historical_sources.json"
     ]
   },
   "puducherry": {

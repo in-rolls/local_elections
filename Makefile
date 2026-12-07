@@ -3,7 +3,7 @@ PY ?= uv run python
 OCR_PY ?= uv run --no-default-groups --group ocr python
 TABLE_OCR_PY ?= uv run --group table-ocr python
 
-.PHONY: help inventory probe assam assam-2025 assam-2025-extract assam-2025-ocr assam-harvest gujarat gujarat-ocr gujarat-harvest gujarat-validate goa jk jk-2010-extract jk-2016-extract ap karnataka maharashtra maharashtra-harvest wb validate test transliterate transliterate-muse coverage state-readmes stats worklist master manifest verify release-check expect dictionary contract naming layout
+.PHONY: help inventory probe assam assam-2025 assam-2025-extract assam-2025-ocr assam-harvest gujarat gujarat-ocr gujarat-harvest gujarat-validate goa jk jk-2010-extract jk-2016-extract ap karnataka maharashtra wb validate test transliterate transliterate-muse coverage state-readmes stats worklist master manifest verify release-check expect dictionary contract naming layout
 
 help:
 	@echo "make inventory   classify the source documents already in data/"
@@ -23,8 +23,7 @@ help:
 	@echo "make jk-2016-extract  extract J&K 2016 digital tables"
 	@echo "make ap          parse + validate Andhra Pradesh"
 	@echo "make karnataka   parse + validate Karnataka's held source series"
-	@echo "make maharashtra parse + validate Mumbai (BMC) ward seats"
-	@echo "make maharashtra-harvest  fetch the Karekurve-Ramachandra & Lee Dataverse deposit"
+	@echo "make maharashtra import published Mumbai municipal tables"
 	@echo "make wb          parse + validate West Bengal"
 	@echo "make validate    run every state validator without reparsing"
 	@echo "make coverage    regenerate the readme table and check every link"
@@ -120,11 +119,7 @@ karnataka:
 	$(PY) -m local_elections.states.karnataka.validate
 
 maharashtra:
-	$(PY) -m local_elections.states.maharashtra.parse
-	$(PY) -m local_elections.states.maharashtra.validate
-
-maharashtra-harvest:
-	$(PY) -m local_elections.states.maharashtra.harvest
+	$(PY) -m local_elections.tools.import_maharashtra
 
 wb:
 	$(PY) -m local_elections.states.wb.parse
@@ -194,7 +189,7 @@ validate:
 	$(PY) -m local_elections.states.gujarat.validate
 	$(PY) -m local_elections.states.jk.validate
 	$(PY) -m local_elections.states.karnataka.validate
-	$(PY) -m local_elections.states.maharashtra.validate
+	$(PY) -m local_elections.tools.import_maharashtra --check
 	$(PY) -m local_elections.states.wb.validate
 
 master:

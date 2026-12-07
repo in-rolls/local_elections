@@ -935,6 +935,18 @@ def build():
         target = DATA / directory / "readme.md"
         if directory == "chandigarh":
             out[target] = render_chandigarh()
+        elif directory == "maharashtra":
+            out[target] = (
+                "# Maharashtra municipal elections\n\n"
+                "The pooled release covers 227 Mumbai municipal wards in 2012 and "
+                "227 in 2017. [Release files](release/) include ward reservations, "
+                "candidate records, historical comparisons, and the 2026 winners.\n\n"
+                "The [Maharashtra repository](https://github.com/in-rolls/"
+                "local_elections_maharashtra/tree/main/data/maharashtra) maintains "
+                "the original documents, corrections, and boundary review. "
+                "Run `make maharashtra` to import the published files pinned in "
+                "[the source registry](../sources.json).\n"
+            )
         elif directory == "madhya_pradesh":
             out[target] = render_mp_urban()
         elif directory == "delhi":

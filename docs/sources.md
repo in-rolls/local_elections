@@ -129,7 +129,7 @@ need a second reading; [WORKLIST.md](worklist.md) records each one.
 - **Tamil Nadu's Gazette 326 is urban.** It concerns municipalities and
   corporations. Village panchayat president reservation comes from the TNRD
   gazettes, parsed in `local_elections_tamil_nadu`.
-- **Maharashtra is Mumbai only** — `data/maharashtra/raw/mumbai/`, BMC 1997–2017 plus the 2026 winner supplement.
+- **Maharashtra is Mumbai only** — [original Mumbai records](https://github.com/in-rolls/local_elections_maharashtra/tree/63e4ca8c5de8ed33db45dde29fc2ff7d4dfd5f20/data/maharashtra/raw/mumbai), BMC 1997–2017 plus the 2026 winner supplement.
   Two councils (2012, 2017) are parsed as `ulb_ward`; the ~28,000 rural GPs are
   absent entirely. And the one held sheet that states a reservation,
   `BMC-2007_raw.xlsx`, states the **2012** draw beside the 2007 winners: 115
