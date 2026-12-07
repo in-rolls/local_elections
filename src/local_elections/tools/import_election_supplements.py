@@ -1,4 +1,4 @@
-"""Import the published ward and chairperson tables used for urban comparisons."""
+"""Import published election supplements at the revisions in the national registry."""
 
 import shutil
 import tempfile
@@ -19,7 +19,9 @@ def main():
         for year in (2012, 2017)
         for office in ("municipal_council_chair", "nagar_panchayat_chair")
     ]
+    bihar = ["2006/gp_head_reservations.parquet", "linkage/mukhiya_2006_2016.parquet"]
     for provider, state, tables in [
+        ("local_elections_bihar", "bihar", bihar),
         ("local_elections_delhi", "delhi", delhi),
         ("local_elections_up", "uttar_pradesh", up),
     ]:

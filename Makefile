@@ -271,7 +271,11 @@ delhi-harvest:
 delhi:
 	$(PY) -m local_elections.states.delhi.parse --root data/delhi/interim/qualification_audit --gazette data/delhi/raw/delhi_2022.pdf
 	$(PY) -m local_elections.states.delhi.validate --release data/delhi/release
-	$(PY) -m local_elections.tools.import_urban_elections
+	$(MAKE) election-supplements
+
+.PHONY: election-supplements
+election-supplements:
+	$(PY) -m local_elections.tools.import_election_supplements
 
 .PHONY: audit
 audit:

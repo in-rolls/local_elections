@@ -483,6 +483,9 @@ def main():
     from local_elections.states.chandigarh import extension
 
     extension.write(extension.build_rows(panel), out)
+    from local_elections.states.chandigarh import outcomes_2021
+
+    outcomes_2021.write(winners, out)
     print(
         json.dumps(
             {
