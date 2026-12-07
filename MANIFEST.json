@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "2e7cd05918058f0517d964dcac9df6fe399027cf",
+  "built_from_commit": "2ee6e3b21012222cb647dd31c274b55dc2963e78",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T18:33:17-08:00",
+  "committed_utc": "2026-12-06T19:43:41-08:00",
   "dirty": false,
   "files": [
     {
@@ -1977,37 +1977,31 @@
       "sha256": "19147c7d65a76beb406b235a16e8a0d2d478e7fbee693795aff541e5ebd5c2a8"
     },
     {
-      "bytes": 1554,
-      "kind": "supplemental",
-      "path": "data/maharashtra/raw/mumbai/bhavnani_2009/receipt.json",
-      "sha256": "bc11985466dff81ab1440bf805385108e2ce14dda378359e527e110cc8fbb322"
-    },
-    {
-      "bytes": 13687,
+      "bytes": 13664,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/bhavnani_comparison_1997_2002.parquet",
       "rows": 227,
       "schema": {
-        "body": "string",
+        "body": "large_string",
         "controltreat_raw": "double",
-        "exclusion_reason": "string",
-        "geographic_basis": "string",
-        "groups_raw": "string",
+        "exclusion_reason": "large_string",
+        "geographic_basis": "large_string",
+        "groups_raw": "large_string",
         "is_eligible": "bool",
-        "prior_reserved_basis": "string",
+        "prior_reserved_basis": "large_string",
         "prior_reserved_woman": "int8",
         "prior_year": "int64",
-        "reserved_basis": "string",
-        "reserved_raw": "string",
+        "reserved_basis": "large_string",
+        "reserved_raw": "large_string",
         "reserved_woman": "int8",
-        "source_path": "string",
-        "ward_no": "string",
+        "source_path": "large_string",
+        "ward_no": "large_string",
         "winner_woman": "int8",
-        "winner_woman_basis": "string",
-        "winner_woman_raw": "string",
+        "winner_woman_basis": "large_string",
+        "winner_woman_raw": "large_string",
         "year": "int64"
       },
-      "sha256": "865af63472ce67d88be5a617bcdc882e66f37bcb9b143ca7749cdcda669fc8c1"
+      "sha256": "7e4d9ff1e90dcbc317c3200ec698132bcc0ec247efed229b4c26e2e2806511f3"
     },
     {
       "bytes": 254900,
@@ -2040,6 +2034,12 @@
       "sha256": "254322fd2578a57dab06b0163570a436c082ae0e749add0f53898b1c96ac09ce"
     },
     {
+      "bytes": 103736,
+      "kind": "supplemental",
+      "path": "data/maharashtra/release/mumbai/bmc_winners_2026.csv",
+      "sha256": "93e5e4c96018d115a480667571f7fb3adae4efcecadb851e02e339b8a90fc4c9"
+    },
+    {
       "bytes": 7131,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/historical_dictionary.csv",
@@ -2049,7 +2049,7 @@
       "bytes": 5314,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/historical_schema.json",
-      "sha256": "bda861f52c2eb53fc6500af82e410a748297efc9a5291fa35c76253df372e873"
+      "sha256": "31a081370d7c6301beafb14424a32644eb627a8d344ff0027b0bc0b5384041a4"
     },
     {
       "bytes": 784,
@@ -2064,44 +2064,38 @@
       "sha256": "1279e7d58bbdaa8d02a91ac5589624d53df94a752a3491e84e25d46d5166d0d5"
     },
     {
-      "bytes": 574007,
+      "bytes": 582147,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/praja_ward_ratings_2011_2018.csv",
-      "sha256": "4a42bc20ac4309d7477a43996d84ad10875f44e11efdc966266fe93c8e4c1fc2"
+      "sha256": "c01d8989787d771ee54181fab55727fb0663e623e2dfb8820ec5e1585ec732bf"
     },
     {
-      "bytes": 31945,
+      "bytes": 31911,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/winner_sex_source_audit_2012_2017.parquet",
       "rows": 454,
       "schema": {
-        "body": "string",
+        "body": "large_string",
         "identity_match": "bool",
-        "identity_match_method": "string",
-        "profile_name_raw": "string",
-        "profile_source_path": "string",
-        "profile_woman_raw": "string",
+        "identity_match_method": "large_string",
+        "profile_name_raw": "large_string",
+        "profile_source_path": "large_string",
+        "profile_woman_raw": "large_string",
         "profile_year": "int64",
-        "reserved_caste": "string",
-        "reserved_raw": "string",
-        "reserved_source_path": "string",
+        "reserved_caste": "large_string",
+        "reserved_raw": "large_string",
+        "reserved_source_path": "large_string",
         "reserved_woman": "int8",
-        "ward_no": "string",
-        "winner": "string",
-        "winner_basis": "string",
-        "winner_source_path": "string",
+        "ward_no": "large_string",
+        "winner": "large_string",
+        "winner_basis": "large_string",
+        "winner_source_path": "large_string",
         "winner_woman": "int8",
-        "winner_woman_basis": "string",
-        "winner_woman_raw": "string",
+        "winner_woman_basis": "large_string",
+        "winner_woman_raw": "large_string",
         "year": "int64"
       },
-      "sha256": "0f9130654566f4fdc15458260873e634ad78ed38e346e773b7e30c163b320d1d"
-    },
-    {
-      "bytes": 8780,
-      "kind": "supplemental",
-      "path": "data/maharashtra/source_review.md",
-      "sha256": "e1f4607501a9049b665819b59662eae99206af3419c3f1efc1b32076e0830e02"
+      "sha256": "6d7bf0a4f5db7aa9dcb683e7fce6e2c9deadfed3504e557b3f4051e5895da7b2"
     },
     {
       "bytes": 5831999,
@@ -3722,7 +3716,7 @@
     "provenance_level",
     "quality_flags"
   ],
-  "release": "v0.9.0",
+  "release": "",
   "schema_version": 5,
   "sibling_repos": [
     {
@@ -3764,6 +3758,16 @@
       "repo": "local_elections_kerala",
       "state": "Kerala",
       "url": "https://github.com/in-rolls/local_elections_kerala"
+    },
+    {
+      "commit": "c9dc9f17089e729e9bc77d75468ba5b2b5593dee",
+      "committed_utc": "2026-12-06T19:42:42-08:00",
+      "dirty": false,
+      "pinned": true,
+      "present": true,
+      "repo": "local_elections_maharashtra",
+      "state": "Maharashtra",
+      "url": "https://github.com/in-rolls/local_elections_maharashtra"
     },
     {
       "commit": "e86dcb7754dd9c591270c388b0f4ecfc5caad618",
