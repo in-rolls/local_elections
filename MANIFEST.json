@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "2ee6e3b21012222cb647dd31c274b55dc2963e78",
+  "built_from_commit": "83094bfc3ae1517823d73641d634e2a24700db93",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T19:43:41-08:00",
+  "committed_utc": "2026-12-06T20:37:50-08:00",
   "dirty": false,
   "files": [
     {
@@ -2070,6 +2070,12 @@
       "sha256": "c01d8989787d771ee54181fab55727fb0663e623e2dfb8820ec5e1585ec732bf"
     },
     {
+      "bytes": 102375,
+      "kind": "supplemental",
+      "path": "data/maharashtra/release/mumbai/ward_transitions.csv",
+      "sha256": "684218b1555ceff9ad14a09170447c1d047b92987b5e787d123851a59ccf60db"
+    },
+    {
       "bytes": 31911,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/winner_sex_source_audit_2012_2017.parquet",
@@ -3760,8 +3766,8 @@
       "url": "https://github.com/in-rolls/local_elections_kerala"
     },
     {
-      "commit": "c9dc9f17089e729e9bc77d75468ba5b2b5593dee",
-      "committed_utc": "2026-12-06T19:42:42-08:00",
+      "commit": "5354ca98d79aa57ed313241274a0bc4896fc8488",
+      "committed_utc": "2026-12-06T20:37:27-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
