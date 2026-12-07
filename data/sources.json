@@ -253,7 +253,11 @@
   "local_elections_delhi": {
     "ref": "d192fdbc41b168fdca9976070e3590a9cef5c4ff",
     "files": {
-      "data/release/persistence/ward_area_overlaps.csv": "1590988effe20579a0984082d880cd01aaab0873b6d818c234e158aba1ca03ad"
+      "data/release/persistence/ward_area_overlaps.csv": "1590988effe20579a0984082d880cd01aaab0873b6d818c234e158aba1ca03ad",
+      "data/release/persistence/wards_2007_2012.parquet": "379fb8663656fa8788b9941d1f935e754fe888429ddc147759f93edd5fe73f4a",
+      "data/release/2012/winners.parquet": "4043259dbfc9d1017784015991bec70841f5a71211970aa7a2807c4058afd8bf",
+      "data/release/2017/winners.parquet": "17dc09ffe21727ad9850860b68bc440ba75d3a1c3c3bf6cde9e3ad8498027ef9",
+      "data/release/2022/winners.parquet": "ac70d97371ee9ca2e3463aae91f616055183d7260efd78c412c333c97d121ce3"
     }
   }
 }
