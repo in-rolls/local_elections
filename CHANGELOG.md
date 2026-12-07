@@ -7,6 +7,10 @@ is worse than one that does not change at all.
 Corrections are listed first in each release, not last. The most useful thing
 here is usually the thing that was wrong.
 
+## v0.9.0 — 2026-12-06
+
+The Rajasthan crosswalk links 4,088 GP head offices across the 2020 and 2026 elections. It uses reviewed district and block pairs and retains both source record identifiers. Of these links, 295 resolve differences in vowel length, spacing, or hyphenation in unnumbered GP names.
+
 ## v0.8.1 — 2026-12-01
 
 Bihar's 2006 mukhiya series now uses the 8,013 official records. The 7,622
