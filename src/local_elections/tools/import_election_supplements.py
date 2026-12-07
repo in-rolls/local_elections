@@ -23,6 +23,7 @@ def main():
     for provider, state, tables in [
         ("local_elections_bihar", "bihar", bihar),
         ("local_elections_delhi", "delhi", delhi),
+        ("local_elections_maharashtra", "maharashtra", ["sarpanch_results.parquet"]),
         ("local_elections_up", "uttar_pradesh", up),
     ]:
         source, _ = resolve(provider)

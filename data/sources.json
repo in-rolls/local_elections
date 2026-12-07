@@ -247,7 +247,8 @@
       "data/maharashtra/release/ulb_ward_2017.csv": "d5355c0785a24f7716991b9259393915d82fe0cf01ec6b3dd8a2401aa950562d",
       "data/maharashtra/release/ulb_ward_2017.jsonl": "69eed0ed87f096d367f0496f18cf3612a367232796c356471c87953216c6b403",
       "data/maharashtra/release/mumbai/ward_transitions.csv": "684218b1555ceff9ad14a09170447c1d047b92987b5e787d123851a59ccf60db",
-      "data/maharashtra/release/mumbai/ward_crosswalk_2017_2026.csv": "e5aff60c751e78a091c4e14031b672c7bee9646de6a51aa87fbd848f865772e1"
+      "data/maharashtra/release/mumbai/ward_crosswalk_2017_2026.csv": "e5aff60c751e78a091c4e14031b672c7bee9646de6a51aa87fbd848f865772e1",
+      "data/release/sarpanch_results.parquet": "cde1e7278050a5c908e65df1b96884558d30a2df930da43b022ba41c3fc2ce69"
     }
   },
   "local_elections_delhi": {
