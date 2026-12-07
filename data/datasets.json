@@ -22,6 +22,13 @@
       "release/gp_roster_2025.csv"
     ]
   },
+  "bihar": {
+    "pooled": [],
+    "supplemental": [
+      "release/2006/gp_head_reservations.parquet",
+      "release/linkage/mukhiya_2006_2016.parquet"
+    ]
+  },
   "chandigarh": {
     "pooled": [],
     "supplemental": [
@@ -29,7 +36,9 @@
       "release/candidates_2011.parquet",
       "release/ward_panel_2006_2011.parquet",
       "release/winners.parquet",
-      "release/ward_panel_2011_2016.parquet"
+      "release/ward_panel_2011_2016.parquet",
+      "release/ward_links_2016_2021.csv",
+      "release/winner_outcomes_2021.csv"
     ],
     "metadata": [
       "manual/assignment_rules.json",
@@ -53,7 +62,12 @@
     "supplemental": [
       "release/coverage.csv",
       "release/winner_source_audit.parquet",
-      "release/winners.parquet"
+      "release/winners.parquet",
+      "release/wards_2007_2012.parquet",
+      "release/ward_area_overlaps.csv",
+      "release/2012/winners.parquet",
+      "release/2017/winners.parquet",
+      "release/2022/winners.parquet"
     ]
   },
   "goa": {
@@ -145,6 +159,15 @@
   "puducherry": {
     "pooled": [],
     "supplemental": []
+  },
+  "uttar_pradesh": {
+    "pooled": [],
+    "supplemental": [
+      "release/2012/municipal_council_chair_declared_winner.parquet",
+      "release/2012/nagar_panchayat_chair_declared_winner.parquet",
+      "release/2017/municipal_council_chair_declared_winner.parquet",
+      "release/2017/nagar_panchayat_chair_declared_winner.parquet"
+    ]
   },
   "west_bengal": {
     "pooled": [

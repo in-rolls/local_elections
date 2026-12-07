@@ -52,7 +52,8 @@ def write(winners, output):
     if (
         "Thirteen women have won the election." not in roster
         or "Thirteen women have won in the recent held municipal corporation"
-        " (MC) election, against the 12 reserved seats." not in corroboration
+        " (MC) election, against the 12 reserved seats."
+        not in corroboration
         or "Gurbax Rawat" not in corroboration
     ):
         raise ValueError("Reported winner totals or corroborating text changed")
