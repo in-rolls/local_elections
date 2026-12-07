@@ -227,7 +227,7 @@
     }
   },
   "local_elections_maharashtra": {
-    "ref": "c9dc9f17089e729e9bc77d75468ba5b2b5593dee",
+    "ref": "5354ca98d79aa57ed313241274a0bc4896fc8488",
     "files": {
       "data/maharashtra/release/mumbai/bhavnani_comparison_1997_2002.parquet": "7e4d9ff1e90dcbc317c3200ec698132bcc0ec247efed229b4c26e2e2806511f3",
       "data/maharashtra/release/mumbai/bmc_candidates_1997.csv": "69764f5c5d9bee17a5fbf18c282c21c4f77329d597f4799e63ae83f96d7b2ae5",
@@ -245,7 +245,8 @@
       "data/maharashtra/release/ulb_ward_2012.csv": "adcecd27cd514944de5740e45360f63ef60ce2867bb04c02aed8e6fbfca7899c",
       "data/maharashtra/release/ulb_ward_2012.jsonl": "cffe7abd627874cb63f5e04ddafd68965d78802fdd8cb2d7991cafc7f603e564",
       "data/maharashtra/release/ulb_ward_2017.csv": "d5355c0785a24f7716991b9259393915d82fe0cf01ec6b3dd8a2401aa950562d",
-      "data/maharashtra/release/ulb_ward_2017.jsonl": "69eed0ed87f096d367f0496f18cf3612a367232796c356471c87953216c6b403"
+      "data/maharashtra/release/ulb_ward_2017.jsonl": "69eed0ed87f096d367f0496f18cf3612a367232796c356471c87953216c6b403",
+      "data/maharashtra/release/mumbai/ward_transitions.csv": "684218b1555ceff9ad14a09170447c1d047b92987b5e787d123851a59ccf60db"
     }
   }
 }
