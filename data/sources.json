@@ -249,5 +249,11 @@
       "data/maharashtra/release/mumbai/ward_transitions.csv": "684218b1555ceff9ad14a09170447c1d047b92987b5e787d123851a59ccf60db",
       "data/maharashtra/release/mumbai/ward_crosswalk_2017_2026.csv": "e5aff60c751e78a091c4e14031b672c7bee9646de6a51aa87fbd848f865772e1"
     }
+  },
+  "local_elections_delhi": {
+    "ref": "d192fdbc41b168fdca9976070e3590a9cef5c4ff",
+    "files": {
+      "data/release/persistence/ward_area_overlaps.csv": "1590988effe20579a0984082d880cd01aaab0873b6d818c234e158aba1ca03ad"
+    }
   }
 }

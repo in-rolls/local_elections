@@ -1,0 +1,36 @@
+ward,prior_wards,relation,basis
+1,2,partial evidence,Khuda Lahora Colony was in 2. Other localities need a separate history.
+2,1,contained,Sectors 1 through 10 were all in 1. Sector 11 was also in 1.
+3,19,partial evidence,Sector 26 and the named Bapu Dham phases appear in 19. Compare ancillary areas.
+4,26,partial evidence,Indira Colony and IT Park appear in 26. Other localities need review.
+5,25|26,multiple,Old Manimajra and Thakur Dwara appear in 25. Pipli Wala and Motor Market appear in 26.
+6,24|25,multiple,Shivalik Enclave appears in 24. Modern Housing Complex and Shanti Nagar appear in 25.
+7,24,partial evidence,Charan Singh Colony and Vikas Nagar appear in 24. Check Ambedkar Colony alias.
+8,,unresolved,Check annexed villages and earlier municipal limits.
+9,20,mixed or annexed,Industrial Area Phase I and Sanjay Colony appear in 20. Daria requires separate review.
+10,18|20,multiple,Sectors 27 and 28 were in 18. Sector 29 was in 20.
+11,17,same listed extent,Both schedules specify sectors 18 19 and 21.
+12,2|3|4,multiple,Sector 15 was in 2. Sectors 16 and 17 were in 3. Sector 24 was in 4.
+13,1|2|5,multiple,Sector 11 was in 1. Sector 14 was in 2. Sector 25 was in 5. Verify ambiguous printed sector digit separately.
+14,5,partial evidence,The LIG Milkman and Aman Chaman Ambedkar colonies were in 5. Check the extent of Dhanas.
+15,,unresolved,Sarangpur and the rehabilitation colony require an annexation and settlement history.
+16,5,partial evidence,Sector 25 West appears in 5. Check the police complex and Bhaskar Colony.
+17,3|4,multiple,Sector 22 was in 3. Sector 23 was in 4.
+18,16|18,multiple,Sector 20 was in 16. Sector 30 was in 18.
+19,22|23,multiple,Industrial Area Phase II was in 22. Phase II Ramdarbar was in 23.
+20,23,partial evidence,Hallo Majra appears in 23. Check the extent of Behlana and the defence area.
+21,22|23,multiple,Sector 47 was in 22. Bair Majra and Faidan Burail were in 23.
+22,16|21|22,multiple,Sector 33 was in 16. Sector 32 was in 21. Sector 31 was in 22.
+23,12|15,multiple,Sector 43 was in 12. Sectors 34 and 35 were in 15.
+24,4|10|11,multiple,Sector 36 was in 4. Sector 42 was in 10. Nehru Colony was in 11.
+25,8,contained,Sectors 37 and 38 were in 8 which also included 38 West.
+26,6|8,multiple,Dadu Majra and Shah Pur were in 6. Sector 38 West was in 8.
+27,8|9,multiple,Sector 38 West was in 8. Sectors 39 and 40 were in 9.
+28,7,partial evidence,Maloya EWS and West of Sector 39 were in 7. Check named farms and colonies.
+29,11,partial evidence,Housing Board and Palsora appear in 11. Check the Sector 56 colonies.
+30,10,partial evidence,Sector 41 and Buterla appear in 10. Verify the extent of Badheri village.
+31,12,partial evidence,Sectors 52 and 61 and Kajheri were in 12. Check whether Karsan Colony is the Karson Colony in 23.
+32,13|15,multiple,Sector 44 was in 15. Sector 51 and Colony No. 5 were in 13.
+33,14,contained,Burail was in 14 which also included Sector 45.
+34,14|21,multiple,Sector 45 was in 14. Sector 46 was in 21.
+35,13|22,multiple,Sectors 49 50 and 63 were in 13. Sector 48 was in 22.

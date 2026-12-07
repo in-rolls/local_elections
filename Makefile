@@ -271,6 +271,7 @@ delhi-harvest:
 delhi:
 	$(PY) -m local_elections.states.delhi.parse --root data/delhi/interim/qualification_audit --gazette data/delhi/raw/delhi_2022.pdf
 	$(PY) -m local_elections.states.delhi.validate --release data/delhi/release
+	$(PY) -m local_elections.states.delhi.import_ward_overlaps
 
 .PHONY: audit
 audit:
@@ -282,6 +283,7 @@ audit:
 chandigarh:
 	$(PY) -m local_elections.states.chandigarh.parse
 	$(PY) -m local_elections.states.chandigarh.validate
+	$(PY) -m local_elections.states.chandigarh.link_2021
 
 kolkata:
 	$(PY) -m local_elections.states.wb.kolkata build
