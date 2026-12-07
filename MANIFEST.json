@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "ec883d74e7b1c0f2ce17087cbf6f337ef111153c",
+  "built_from_commit": "c0b6d1cea33c1b9419eb28ef3b4173d08b11c649",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T22:44:52-08:00",
+  "committed_utc": "2026-12-06T22:59:07-08:00",
   "dirty": false,
   "files": [
     {
