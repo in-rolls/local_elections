@@ -149,7 +149,8 @@
       "release/mumbai/winner_sex_source_audit_2012_2017.parquet",
       "release/mumbai/ward_transitions.csv",
       "release/mumbai/ward_crosswalk_2017_2026.csv",
-      "release/sarpanch_results.parquet"
+      "release/sarpanch_results.parquet",
+      "release/gp_link_candidates.parquet"
     ],
     "metadata": [
       "release/mumbai/historical_dictionary.csv",
