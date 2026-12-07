@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "d3fe70194a1ffbd29b7cbb90e7dc9ca0b5fece5e",
+  "built_from_commit": "db0c0fc9f4a5ff7c5bf12b1fdd50b450dce6500c",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T17:48:16-08:00",
+  "committed_utc": "2026-12-06T18:19:10-08:00",
   "dirty": false,
   "files": [
     {
@@ -897,11 +897,11 @@
       ]
     },
     {
-      "bytes": 2436423,
+      "bytes": 2452936,
       "kind": "supplemental",
       "path": "data/master/supplemental_seat_links.parquet",
-      "rows": 99301,
-      "sha256": "b1dc2e7c4cc3ac0a05cf93feef8c4a263f5744d40da0b18757df28a4a2532121",
+      "rows": 100054,
+      "sha256": "e1a4543fc894f51bc4170f50dc673a1c9bbfd02fc6f6b20f20b7ca808df110cc",
       "states": [
         "Bihar",
         "Haryana",
@@ -3766,8 +3766,8 @@
       "url": "https://github.com/in-rolls/local_elections_kerala"
     },
     {
-      "commit": "b06b48afe64bf1355461ff4a5e91b45e9926dab2",
-      "committed_utc": "2026-12-06T17:46:51-08:00",
+      "commit": "cd76cbbe1253cfa36292337162f02d814506dc43",
+      "committed_utc": "2026-12-06T18:18:43-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
@@ -3821,7 +3821,7 @@
     "master_rows": 2061558,
     "master_states": 16,
     "parsed_rows": 147126,
-    "supplemental_rows": 123968
+    "supplemental_rows": 124721
   },
   "written_by": "pyarrow 23.0.1"
 }
