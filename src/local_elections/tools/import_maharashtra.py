@@ -9,9 +9,11 @@ from pathlib import Path
 
 from local_elections.common import sources
 from local_elections.common.adapters.maharashtra import RELEASE, REPO
+from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
 
+@command("import", artifact="maharashtra_release")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
