@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "8205d3b5a10c31ddb2ede6cde40679d2bae263d6",
+  "built_from_commit": "01492c980d0a22cffab9aeb11ef2c4c049313aee",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T20:48:20-08:00",
+  "committed_utc": "2026-12-06T21:22:06-08:00",
   "dirty": false,
   "files": [
     {
@@ -2034,10 +2034,10 @@
       "sha256": "254322fd2578a57dab06b0163570a436c082ae0e749add0f53898b1c96ac09ce"
     },
     {
-      "bytes": 103736,
+      "bytes": 111443,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/bmc_winners_2026.csv",
-      "sha256": "93e5e4c96018d115a480667571f7fb3adae4efcecadb851e02e339b8a90fc4c9"
+      "sha256": "100e098c5fb44b02e87e7e79a4fe44a3a6bd487f25f16be92ae208227a4f8a02"
     },
     {
       "bytes": 7131,
@@ -2070,10 +2070,10 @@
       "sha256": "c01d8989787d771ee54181fab55727fb0663e623e2dfb8820ec5e1585ec732bf"
     },
     {
-      "bytes": 614575,
+      "bytes": 616613,
       "kind": "supplemental",
       "path": "data/maharashtra/release/mumbai/ward_crosswalk_2017_2026.csv",
-      "sha256": "57597ddec012a36594e0ee284305722ec51d2cee05687eeacad7d98e7fe6064a"
+      "sha256": "e5aff60c751e78a091c4e14031b672c7bee9646de6a51aa87fbd848f865772e1"
     },
     {
       "bytes": 102375,
@@ -3772,8 +3772,8 @@
       "url": "https://github.com/in-rolls/local_elections_kerala"
     },
     {
-      "commit": "1a8fc773485060a591d0131f0b3642ddb57dba28",
-      "committed_utc": "2026-12-06T20:47:56-08:00",
+      "commit": "8fe125c3fcacb2f58567e808495e11ede747a196",
+      "committed_utc": "2026-12-06T21:21:49-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
