@@ -78,7 +78,7 @@
     }
   },
   "local_elections_rajasthan": {
-    "ref": "b06b48afe64bf1355461ff4a5e91b45e9926dab2",
+    "ref": "cd76cbbe1253cfa36292337162f02d814506dc43",
     "files": {
       "data/release/2005/sarpanch_results.parquet": "bae4ca5e76815d6ee5f36c830f649abebf8128e42aba3a1a3e985d06b724e165",
       "data/release/2010/sarpanch_results.parquet": "7973ba96c001cc88e3188220ae1c3f83b5fdb740cc4d14886d220561fb58441f",
@@ -103,7 +103,7 @@
       "data/release/2026/council_party_report_rows.parquet": "1ad37e4bdd035618e59d5dab3fab0613eca5714a1a20426fedee0ebc09fc1bab",
       "data/release/2026/council_ward_results.parquet": "9d36a6c251a473f7946ef769bfbbbde7dbd7bf286458fedeac3e53983a80f961",
       "data/release/2026/sarpanch_winners.parquet": "3f4f162a3c6c15f8b233d9438800b53c09f85ee3c8f3dec163f57fa5f6cf6854",
-      "data/release/linkage/sarpanch_2020_2026.parquet": "4b320c196dbe6db2ceff981ee59b4e177680efffbd158d9ee644187f687549cd"
+      "data/release/linkage/sarpanch_2020_2026.parquet": "0cc173e9b06aafa299f27d9a9f30f581a59856f818eb04d62f473e2cb01a0aee"
     }
   },
   "local_elections_bihar": {
