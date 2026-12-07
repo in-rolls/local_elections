@@ -79,6 +79,7 @@ C = {
 # district, block and printed panchayat name on each side.
 LINKS = {
     ("2008", "2014"): "data/release/linkage/gp_2008_2014.parquet",
+    ("2010", "2015"): "data/release/linkage/gp_2010_2015.parquet",
     ("2014", "2019"): "data/release/linkage/gp_2014_2019.parquet",
 }
 
@@ -327,7 +328,7 @@ def links(root):
                 "to_locator": locator(
                     r[f"district_{b}"], r[f"block_{b}"], r[f"gram_panchayat_{b}"]
                 ),
-                "link_pass": "name",
+                "link_pass": "exact_name" if a == "2010" else "name",
                 "name_score": r["name_score"],
                 "source_path": relative,
             }
