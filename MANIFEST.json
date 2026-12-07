@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "59d864b61f82fff5ce2cf1aef89e5d63c111e01d",
+  "built_from_commit": "9635e859e34c686b421dc3fdaa6c11c11efd0204",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T23:19:45-08:00",
+  "committed_utc": "2026-12-06T23:22:31-08:00",
   "dirty": false,
   "files": [
     {
@@ -2237,6 +2237,26 @@
       "kind": "supplemental",
       "path": "data/madhya_pradesh/release/urban/winners.schema.json",
       "sha256": "19147c7d65a76beb406b235a16e8a0d2d478e7fbee693795aff541e5ebd5c2a8"
+    },
+    {
+      "bytes": 215424,
+      "kind": "supplemental",
+      "path": "data/maharashtra/release/gp_link_candidates.parquet",
+      "rows": 5285,
+      "schema": {
+        "block": "large_string",
+        "disposition": "large_string",
+        "district": "large_string",
+        "from_event_ids": "large_string",
+        "from_year": "int64",
+        "gram_panchayat": "large_string",
+        "intervening_by_election_ids": "large_string",
+        "intervening_general_ids": "large_string",
+        "to_event_ids": "large_string",
+        "to_year": "int64",
+        "uncertain_order_ids": "large_string"
+      },
+      "sha256": "e3de51fac82a4fd247865fa3e98daa1ab2b2af297cb4adf0f3ff342ad8579631"
     },
     {
       "bytes": 13664,
@@ -4641,8 +4661,8 @@
       "url": "https://github.com/in-rolls/local_elections_kerala"
     },
     {
-      "commit": "8fe125c3fcacb2f58567e808495e11ede747a196",
-      "committed_utc": "2026-12-06T21:21:49-08:00",
+      "commit": "b27a028a66b0793cda4b6f08942b573571eb9997",
+      "committed_utc": "2026-12-06T23:21:32-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
