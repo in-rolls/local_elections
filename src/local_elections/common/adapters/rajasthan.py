@@ -73,6 +73,7 @@ ZP_MEMBER_FILES = {
 LINKS = {
     ("2005", "2010"): "data/release/linkage/sarpanch_2005_2010.parquet",
     ("2010", "2015"): "data/release/linkage/sarpanch_2010_2015.parquet",
+    ("2020", "2026"): "data/release/linkage/sarpanch_2020_2026.parquet",
     ("2015", "2020"): "data/release/linkage/sarpanch_2015_2020.parquet",
 }
 
@@ -1060,12 +1061,19 @@ def links(root):
         for row in general(winners)
         if (located := contest_locator(contests, row))
     }
+    event_keys = contest_keys(root)
     for (first, second), relative in LINKS.items():
         for r in pq.read_table(root / relative).to_pylist():
             later = r[f"source_id_{second}"]
             yield {
                 "from_dataset_id": f"rajasthan/gp_head/{first}",
-                "from_locator": r[f"source_id_{first}"],
+                "from_locator": (
+                    event_keys[
+                        int(r["source_id_2020"].removeprefix("sarpanch_winners:"))
+                    ]
+                    if first == "2020"
+                    else r[f"source_id_{first}"]
+                ),
                 "to_dataset_id": "rajasthan/gp_head/"
                 + (contest_year.get(later, second) if second == "2020" else second),
                 "to_locator": later,

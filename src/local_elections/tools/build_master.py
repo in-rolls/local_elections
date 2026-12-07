@@ -252,6 +252,10 @@ def build(only=None):
             key = got["seat_key"]
             seen[key] += 1
             got["row_id"] = M.row_id(got, seen[key])
+            if row.get("source_event_key"):
+                located[(slice_["dataset_id"], row["source_event_key"])].append(
+                    got["row_id"]
+                )
             if row.get("source_locator"):
                 located[(slice_["dataset_id"], row["source_locator"])].append(
                     got["row_id"]
