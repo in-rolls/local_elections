@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "74f4ba6f683e074f9f95febd7f2c5b6b0211d2b2",
+  "built_from_commit": "59d864b61f82fff5ce2cf1aef89e5d63c111e01d",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T23:09:45-08:00",
+  "committed_utc": "2026-12-06T23:19:45-08:00",
   "dirty": false,
   "files": [
     {
@@ -897,11 +897,11 @@
       ]
     },
     {
-      "bytes": 2460291,
+      "bytes": 2466038,
       "kind": "supplemental",
       "path": "data/master/supplemental_seat_links.parquet",
-      "rows": 100349,
-      "sha256": "8ba99c0b2683b76e7ec6f5ecede9120211c3f54271630fff2145a406fd35db25",
+      "rows": 100619,
+      "sha256": "56940243f19e3f3bafb6eab3254fa558a39af9d16b26060ceec7856c8c6b618a",
       "states": [
         "Bihar",
         "Haryana",
@@ -4691,8 +4691,8 @@
       "url": "https://github.com/in-rolls/local_elections_up"
     },
     {
-      "commit": "ff4c37dc496a7c35a10ded035c666dbe2d2cf155",
-      "committed_utc": "2026-10-25T10:18:29-07:00",
+      "commit": "0dfe5c21e1c628fa6f2ca1b3c59e76c0faff9346",
+      "committed_utc": "2026-12-06T23:17:32-08:00",
       "dirty": false,
       "pinned": true,
       "present": true,
@@ -4706,7 +4706,7 @@
     "master_rows": 2061558,
     "master_states": 16,
     "parsed_rows": 147126,
-    "supplemental_rows": 125016
+    "supplemental_rows": 125286
   },
   "written_by": "pyarrow 23.0.1"
 }
