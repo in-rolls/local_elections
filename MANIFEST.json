@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "c0b6d1cea33c1b9419eb28ef3b4173d08b11c649",
+  "built_from_commit": "4340739781b730f2afb4f78cf04c18ea83734ae2",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T22:59:07-08:00",
+  "committed_utc": "2026-12-06T23:04:54-08:00",
   "dirty": false,
   "files": [
     {
@@ -1698,10 +1698,10 @@
       "sha256": "29d6710331fce58455e836f83001a0ab04ebb3a7265e57ac0f26d4057fd787f3"
     },
     {
-      "bytes": 16436,
+      "bytes": 18272,
       "kind": "supplemental",
       "path": "data/chandigarh/source_review.md",
-      "sha256": "c02793d55ceff9e62e2bdbd48966fd46f5f6b92c9f57c5020c0273ab4dabf7e4"
+      "sha256": "bdc85bd359f22baa78deef4fb95c866b856a8a262a14d9b96f8c736ad1a9d8b3"
     },
     {
       "bytes": 124,
