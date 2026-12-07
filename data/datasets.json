@@ -133,7 +133,8 @@
       "release/mumbai/praja_ward_ratings_2011_2018.csv",
       "release/mumbai/bhavnani_comparison_1997_2002.parquet",
       "release/mumbai/winner_sex_source_audit_2012_2017.parquet",
-      "release/mumbai/ward_transitions.csv"
+      "release/mumbai/ward_transitions.csv",
+      "release/mumbai/ward_crosswalk_2017_2026.csv"
     ],
     "metadata": [
       "release/mumbai/historical_dictionary.csv",
