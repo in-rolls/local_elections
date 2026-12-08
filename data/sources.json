@@ -1,6 +1,6 @@
 {
   "local_elections_up": {
-    "ref": "4c84846114cebddda944e0a4947eaae1aaec47ae",
+    "ref": "f9bea3b319b59c3ed4ee2ac07eaca2c9b75df58f",
     "files": {
       "data/release/1995/panchayat_samiti_head_seat_reservation.parquet": "ea15a93cce15d4ce0cf02327a47e20d0885ef7cb1225c1d7e70f77d207e7e2a3",
       "data/release/1995/zilla_parishad_member_seat_reservation.parquet": "e308b447046a8c49c2545d71e2d600497bc1676607b3662059b5cf1fe45a078a",
@@ -74,7 +74,7 @@
       "data/release/2023/nagar_panchayat_chair_seat_reservation.parquet": "4f8a46d1aa451c3aaadeee443d4912c5aad70f6732bf559af969f8875ff83039",
       "data/release/2023/nagar_panchayat_ward_member_seat_reservation.parquet": "0b7cccc25036bf39f8f83011fb56d045eb559e7e18e9afc1552e07a248e8fda1",
       "data/release/MANIFEST.json": "5d198ed868cc51bd95bf67af2537b356b5be000d2a76c9e0542a5adcc45094f4",
-      "data/release/linkage/gp_head_election_records.parquet": "4d8652a1947a5d5b687ef10acaf8a45ce371f22e59a92f62bb8ef7f93bf3c195"
+      "data/release/linkage/gp_head_election_records.parquet": "bb8a0f22e7e8fd54592e158cca55dee2f8e2926f74473a4fd6687b5207442773"
     }
   },
   "local_elections_rajasthan": {

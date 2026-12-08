@@ -167,6 +167,14 @@ def test_all_sarpanch_candidates_are_retained(slices):
     assert members[0]["candidate_marital_status"]
     ambiguous = [row for row in heads if row.get("winner_candidate_ambiguous")]
     assert len(ambiguous) == 175
+    ambiguous_2020 = [
+        row
+        for row in ambiguous
+        if row["year"] == "2020" and row.get("source_event_key")
+    ]
+    assert len(ambiguous_2020) == 172
+    assert sum(bool(row.get("winner_gender_raw")) for row in ambiguous_2020) == 170
+    assert all(not row.get("winner_age") for row in ambiguous_2020)
 
 
 def test_result_and_roster_limits_are_explicit(slices):

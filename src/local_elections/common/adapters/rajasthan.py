@@ -699,11 +699,22 @@ def head_row(candidate_rows, winner, nomination):
             ),
             {},
         )
+        winner_gender_raw = winning_member.get("candidate_gender", "")
+        if not winner_gender_raw and winner_matches > 1:
+            # Ambiguous winner names still fix winner sex when every matching
+            # candidate shares the same recorded gender; person fields stay blank.
+            matched_genders = {
+                member.get("candidate_gender", "")
+                for member in got["seat_members"]
+                if normalized(member.get("candidate_name")) == normalized(got["winner"])
+            }
+            if len(matched_genders) == 1:
+                winner_gender_raw = next(iter(matched_genders))
         got.update(
             {
-                "winner_gender_raw": winning_member.get("candidate_gender", ""),
+                "winner_gender_raw": winner_gender_raw,
                 "winner_gender_basis": "winning_candidate_record"
-                if winning_member.get("candidate_gender")
+                if winner_gender_raw
                 else "",
                 "winner_caste": winning_member.get("candidate_caste", ""),
                 "winner_age": winning_member.get("candidate_age", ""),
