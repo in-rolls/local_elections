@@ -133,6 +133,13 @@ The [catalog](year_first_catalog.csv) covers the state releases in
 and a full checkout of each state. The national project supplies the exporter
 and pins PyArrow 23.0.1. The exporter reads local files and does no fetching.
 
+Maharashtra's historical sarpanch table records reservation rounds. Use the
+[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/7016c7c8e0b32ec411c80fd6ec461051e34f8bec/data/README.md#coverage-and-workbook-additions)
+to link local body IDs to observed rounds. The reference list cannot establish
+which councils existed in earlier years. Use the SEC seat result for the
+reservation applied at election time. A roster entry and an election return
+can describe the same place and period.
+
 From the national repository with Python 3.12+ and the pinned PyArrow installed,
 run the following for a single state or a collection. Supply an unused destination
 outside the state release. Replace the example state paths with your checkouts.
