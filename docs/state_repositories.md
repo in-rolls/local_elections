@@ -55,9 +55,8 @@ creating independently maintained copies.
 ## Naming
 
 Use descriptive lowercase snake_case names. Functions are actions:
-`fetch_sources`, `parse_gp_heads`, `read_reservations`. Tables describe their
-contents and grain: `gp_head_candidates_2021.parquet`,
-`gp_head_winner_records_2021.parquet`, `seat_reservations.parquet`.
+`fetch_sources`, `parse_gp_heads`, `read_reservations`. The year-first release rules below apply to election tables. Source tables keep
+their names and original values.
 
 Use ISO dates for runs and zero-padded numbers only when script ordering is
 meaningful: `2026-09-10/`, `01_fetch_sources.R`, `02_parse_results.R`.
@@ -75,6 +74,57 @@ These conventions follow the practical naming principles in the
 [object naming guide](https://style.tidyverse.org/syntax.html#object-names).
 The directory and provenance contract here is our project policy, not a
 claim that the Tidyverse prescribes this repository layout.
+
+## Year-first releases
+
+State repositories build `data/release/YYYY/<office>_<records>.parquet` and
+`data/release/catalog.csv`. A year is the election year. An indirect election can
+follow the general election that formed the body. If a state groups those records
+by cycle, supply a separate `cycle_year` for the directory and retain the actual
+`year` in the catalog. For example, UP's 2005 cycle includes block officials
+elected in 2006. Never infer a polling date from a gazette date. Use
+`historical/` for undated series such as reservation rounds and `linkage/`
+for relationships across years. Leave the catalog year blank in both.
+
+Each catalog row describes one table. Include state, body_type, tier, record_type,
+year, coverage (geography and scope), n_rows, path relative to the release, and
+sha256. Keep local office names in tier_local where available. Split mixed offices
+using the state's documented mappings. A ward can have several seats. Include
+the election identifier, seat number and general or by-election distinction
+where supported by the source. Document record keys and unknowns in the dictionary.
+
+| body_type | tier and filename prefix |
+| --- | --- |
+| gram_panchayat | gp_head, gp_vice_head, gp_ward |
+| panchayat_samiti | block_head, block_vice_head, block_member |
+| zilla_parishad | zp_head, zp_member |
+| gram_kachahari | kachahari_head, kachahari_member |
+| municipal_corporation, municipal_council, nagar_panchayat | ulb_head or ulb_ward. Replace ulb with the body type in filenames |
+
+The singular record_type determines the plural filename suffix. A seat identifies
+a position, a reservation its category in one round, a nomination a submitted
+application and a candidate a contest entry. A result describes the seat outcome,
+a winner the person elected, and an officeholder the person documented in office.
+An affidavit is a filed declaration. A link_candidate is a possible match across
+periods. Preserve local distinctions such as senior and junior deputies for review
+before pooling. Never turn a missing winner or a NOTA tally into a person's name.
+
+Run the following in the national repository with its environment active.
+
+```sh
+python -m local_elections.tools.check_state_catalog ../local_elections_maharashtra/data/release
+python -m local_elections.tools.inventory_state_tables ../local_elections_bihar ../local_elections_up
+```
+
+The [migration inventory](state_table_inventory.csv) covers existing Parquet
+files under data/release at the recorded Git revisions across 12 state repositories.
+It excludes CSV files and other roots, including the old Mumbai tree. It is a
+snapshot before migration. Rerun the second command with the desired state paths
+and use --ref to select a revision. Blank year or tier values mean the scanned
+columns yielded no non-null values. A different year flags a review, not a
+correction. National checks compare the catalog to paths, hashes, counts and
+available data columns. States must also reconcile the rows with the originals,
+including exclusions, before switching their consumers.
 
 ## Provenance is part of the data
 
