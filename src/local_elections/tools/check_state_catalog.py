@@ -33,7 +33,7 @@ RECORDS = {
 }
 
 
-def check_table(root, row):
+def check_entry(row):
     path = Path(row["path"])
     body, tier, kind = row["body_type"], row["tier"], row["record_type"]
     if tier not in TIER or tier not in OFFICES.get(body, ()) or kind not in RECORDS:
@@ -47,9 +47,17 @@ def check_table(root, row):
     if year and (not year.isdecimal() or len(year) != 4 or kind == "link_candidate"):
         raise ValueError(f"Invalid year: {path}")
     expected = Path(folder) / f"{office}_{kind}s.parquet"
-    if path != expected or not (root / path).resolve().is_relative_to(root.resolve()):
+    if row["path"] != expected.as_posix():
         raise ValueError(f"Expected {expected}, got {path}")
+    return path
+
+
+def check_table(root, row):
+    path = check_entry(row)
+    year = row["year"]
     file = root / path
+    if not file.resolve().is_relative_to(root.resolve()):
+        raise ValueError(f"Outside release: {path}")
     with file.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != row["sha256"]:
             raise ValueError(f"Checksum mismatch: {path}")

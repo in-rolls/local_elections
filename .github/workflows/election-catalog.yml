@@ -1,0 +1,41 @@
+name: Election catalog
+on:
+  pull_request:
+    paths: &inputs
+      - '.github/workflows/election-catalog.yml'
+      - 'docs/year_first_*.csv'
+      - 'src/local_elections/common/canon.py'
+      - 'src/local_elections/common/dictionary.py'
+      - 'src/local_elections/tools/*state_catalog.py'
+      - 'src/local_elections/tools/build_year_first.py'
+      - 'tests/test_*state_catalog.py'
+  push:
+    branches: [main, standard/year-first]
+    paths: *inputs
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /pyproject.toml
+            /src/
+            /tests/test_*state_catalog.py
+            /docs/year_first_*.csv
+            data/sources.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pyarrow==23.0.1 requests pytest
+      - run: python -m pytest -q tests/test_state_catalog.py tests/test_export_state_catalog.py
+        env:
+          PYTHONPATH: src

@@ -1,13 +1,14 @@
 import csv
 import hashlib
 import json
+from collections import Counter
 
 import pyarrow as pa
 import pyarrow.parquet as pq
 import pytest
 
 from local_elections.paths import ROOT
-from local_elections.tools.check_state_catalog import validate
+from local_elections.tools.check_state_catalog import check_entry, validate
 from local_elections.tools.import_maharashtra import RELEASE, REPO, destination
 
 
@@ -50,6 +51,7 @@ def test_state_contract(tmp_path):
     for change in [
         {"body_type": "gram_kachahari"},
         {"tier": "ulb_ward"},
+        {"record_type": "results"},
         {"sha256": "0" * 64},
         {"year": "2018"},
         {"n_rows": 2},
@@ -71,3 +73,24 @@ def test_state_contract(tmp_path):
         )
         == 1
     )
+
+
+def test_published_catalog():
+    with (ROOT / "docs/year_first_revisions.csv").open(encoding="utf-8") as stream:
+        pins = list(csv.DictReader(stream))
+    tables = Counter()
+    records = Counter()
+    seen = set()
+    with (ROOT / "docs/year_first_catalog.csv").open(encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            state = row["state"]
+            prefix = state.lower().replace(" ", "_") + "/"
+            assert row["path"].startswith(prefix)
+            assert row["path"] not in seen
+            seen.add(row["path"])
+            check_entry(row | {"path": row["path"].removeprefix(prefix)})
+            tables[state] += 1
+            records[state] += int(row["n_rows"])
+    assert pins and len(pins) == len(tables)
+    assert tables == {p["state"]: int(p["tables"]) for p in pins}
+    assert records == {p["state"]: int(p["records"]) for p in pins}
