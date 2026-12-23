@@ -4,6 +4,12 @@ Reservation and election-result data for India's local bodies. Coverage varies
 by state, year, and tier; consult the [coverage tables](docs/coverage.md) before
 combining records.
 
+For state-level records, the [year-first catalog](docs/year_first_catalog.csv)
+lists each table with its record type, office, coverage, row count and source.
+See the [export instructions](docs/state_repositories.md#building-the-year-first-collection)
+and [state revisions](docs/year_first_revisions.csv). These tables retain each
+state's columns. The pooled release below has its own harmonized schema.
+
 Visit the [dataset site](https://in-rolls.github.io/local_elections/) to download
 the published edition, check seat coverage by state, year, and office, and copy
 its citation.

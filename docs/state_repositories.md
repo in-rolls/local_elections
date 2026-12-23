@@ -126,6 +126,57 @@ correction. National checks compare the catalog to paths, hashes, counts and
 available data columns. States must also reconcile the rows with the originals,
 including exclusions, before switching their consumers.
 
+## Building the year-first collection
+
+The [catalog](year_first_catalog.csv) covers the state releases in
+[the revision list](year_first_revisions.csv). Use the indicated Git commit
+and a full checkout of each state. The national project supplies the exporter
+and pins PyArrow 23.0.1. The exporter reads local files and does no fetching.
+
+From the national repository with Python 3.12+ and the pinned PyArrow installed,
+run the following for a single state or a collection. Supply an unused destination
+outside the state release. Replace the example state paths with your checkouts.
+
+```sh
+export PYTHONPATH="$PWD/src"
+python3 -m local_elections.tools.export_state_catalog /tmp/one-state /path/to/local_elections_bihar
+python3 -m local_elections.tools.export_state_catalog /tmp/two-states /path/to/local_elections_bihar /path/to/local_elections_kerala
+```
+
+For the complete edition, set STATE_ROOT to a directory containing the state
+checkouts named in the revision list and OUT to a fresh output path. This
+example fails on a wrong revision or source catalog before building the collection.
+
+```sh
+python3 -m local_elections.tools.build_year_first "$STATE_ROOT" "$OUT"
+```
+
+Each state also provides `make year-first OUT=/path/to/new-directory` in the
+same Python environment. One state produces a catalog and annual folders.
+Multiple states produce a state directory for each with a combined catalog
+at the root. The catalog path points into the export. The source_table path is
+relative to the corresponding state repository. Do not append the originals to
+these tables. Candidates, seats and winners can all concern the same election.
+
+For Maharashtra the annual tables are checked in. Other states keep a small
+rebuild recipe in their catalog so an export cannot overwrite a state parser's
+inputs. Each JSON where clause requires all fields to match, accepting any of
+the listed literal values for each field. An empty object takes every row.
+Changing a state's source requires review of its selections and an explicit
+single-state export with --refresh to replace hashes and counts. Review
+supplements.csv independently. The exporter refuses source gaps, overlapping
+selections, or changed cells. A different local tier is preserved as tier_source.
+State-specific columns and original missing values remain. Review sensitive
+fields such as personal contact information before redistributing any extract.
+
+The [migration inventory](state_table_inventory.csv) enumerated 250 original
+Parquet files. The common export uses 156 of those and eight Mumbai CSVs.
+The other 94 remain inventoried as supplements in the state repositories.
+They include linkage, alternative evidence, mixed urban bodies and historical
+records without a reliable election date. Maharashtra's nine undated sarpanch
+events remain in its source table. Coverage measures refer to individual
+collections. Summing row counts across record types cannot count distinct seats.
+
 ## Provenance is part of the data
 
 Every released record must resolve through the following chain:
