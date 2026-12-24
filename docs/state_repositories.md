@@ -149,9 +149,16 @@ The [catalog](year_first_catalog.csv) covers the state releases in
 and a full checkout of each state. The national project supplies the exporter
 and pins PyArrow 23.0.1. The exporter reads local files and does no fetching.
 
+For Maharashtra, the [Thane gazette](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/raw/rti/thane_2017_gazette_62_redacted.pdf)
+supports 52 district and 104 block reservations. The [Majalgaon schedule](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/raw/rti/majalgaon_2018_wards_redacted.pdf)
+supports 80 member entries across 30 wards in eight councils. Both public
+copies omit names. Use the source page and table row in the Parquet files.
+The schedules cover specific places and rounds. Missing serials and
+dates that differ from SEC records are documented in the state release.
+
 Maharashtra's historical sarpanch table records reservation rounds. Use the
-[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/afa0e1cef872a3183b154167eeb481a489cc9238/data/README.md#coverage-and-workbook-additions)
-to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/afa0e1cef872a3183b154167eeb481a489cc9238/data/sec_expiry.md#council-history)
+[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/README.md#coverage-and-workbook-additions)
+to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/sec_expiry.md#council-history)
 adds dated SEC and Local Government Directory evidence. Its 2021 candidates
 require further verification before classifying the election method. The reference list cannot establish
 which councils existed in earlier years. Use the SEC seat result for the
