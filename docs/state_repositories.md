@@ -158,7 +158,7 @@ dates that differ from SEC records are documented in the state release.
 
 The [state guide](https://github.com/in-rolls/local_elections_maharashtra/blob/c85e4b06833fdbb202991aa26b48a429cc366586/data/README.md#thane-member-register)
 also covers the Thane register, Hingoli returns and Loha notices. Thane has
-159 member entries and 156 observed categories. [Hingoli](https://github.com/in-rolls/local_elections_maharashtra/blob/{revision}/data/README.md#hingoli-district-divisions)
+159 member entries and 156 observed categories. [Hingoli](https://github.com/in-rolls/local_elections_maharashtra/blob/c85e4b06833fdbb202991aa26b48a429cc366586/data/README.md#hingoli-district-divisions)
 has 202 district seats and 197 observed categories across four rounds,
 plus 100 block seats in 2012. The 2017 district reservation table also
 contains Thane. Filter on district and check conflicting seat numbers
