@@ -149,16 +149,24 @@ The [catalog](year_first_catalog.csv) covers the state releases in
 and a full checkout of each state. The national project supplies the exporter
 and pins PyArrow 23.0.1. The exporter reads local files and does no fetching.
 
-For Maharashtra, the [Thane gazette](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/raw/rti/thane_2017_gazette_62_redacted.pdf)
-supports 52 district and 104 block reservations. The [Majalgaon schedule](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/raw/rti/majalgaon_2018_wards_redacted.pdf)
+For Maharashtra, the [Thane gazette](https://github.com/in-rolls/local_elections_maharashtra/blob/aaad03377e1c9a74e0bf279831acb40c386bfe52/data/raw/rti/thane_2017_gazette_62_redacted.pdf)
+supports 52 district and 104 block reservations. The [Majalgaon schedule](https://github.com/in-rolls/local_elections_maharashtra/blob/aaad03377e1c9a74e0bf279831acb40c386bfe52/data/raw/rti/majalgaon_2018_wards_redacted.pdf)
 supports 80 member entries across 30 wards in eight councils. Both public
 copies omit names. Use the source page and table row in the Parquet files.
 The schedules cover specific places and rounds. Missing serials and
 dates that differ from SEC records are documented in the state release.
 
+The [state guide](https://github.com/in-rolls/local_elections_maharashtra/blob/aaad03377e1c9a74e0bf279831acb40c386bfe52/data/README.md#thane-member-register)
+also covers the Thane register, Hingoli returns and Loha notices. Thane has
+159 member entries and 156 observed categories. Hingoli has 50 district
+seats and 49 observed categories, plus 100 block seats. Loha has 256 ward
+seats across 32 councils. Four seats in two wards have conflicting readings.
+Count each office and record type separately. A seat and its reservation
+can refer to the same election.
+
 Maharashtra's historical sarpanch table records reservation rounds. Use the
-[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/README.md#coverage-and-workbook-additions)
-to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/f3d6a9c7a29b0a93acedb89babb0771edd8cf8f6/data/sec_expiry.md#council-history)
+[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/aaad03377e1c9a74e0bf279831acb40c386bfe52/data/README.md#coverage-and-workbook-additions)
+to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/aaad03377e1c9a74e0bf279831acb40c386bfe52/data/sec_expiry.md#council-history)
 adds dated SEC and Local Government Directory evidence. Its 2021 candidates
 require further verification before classifying the election method. The reference list cannot establish
 which councils existed in earlier years. Use the SEC seat result for the
