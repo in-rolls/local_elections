@@ -150,8 +150,8 @@ and a full checkout of each state. The national project supplies the exporter
 and pins PyArrow 23.0.1. The exporter reads local files and does no fetching.
 
 Maharashtra's historical sarpanch table records reservation rounds. Use the
-[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/bbb39ed4e1bdc6afbf397c9436777fcf01845c33/data/README.md#coverage-and-workbook-additions)
-to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/bbb39ed4e1bdc6afbf397c9436777fcf01845c33/data/sec_expiry.md#council-history)
+[coverage table and join instructions](https://github.com/in-rolls/local_elections_maharashtra/blob/afa0e1cef872a3183b154167eeb481a489cc9238/data/README.md#coverage-and-workbook-additions)
+to link local body IDs to observed rounds. The [council history table](https://github.com/in-rolls/local_elections_maharashtra/blob/afa0e1cef872a3183b154167eeb481a489cc9238/data/sec_expiry.md#council-history)
 adds dated SEC and Local Government Directory evidence. Its 2021 candidates
 require further verification before classifying the election method. The reference list cannot establish
 which councils existed in earlier years. Use the SEC seat result for the
