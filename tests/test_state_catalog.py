@@ -26,7 +26,13 @@ def test_national_paths():
 def test_state_contract(tmp_path):
     path = tmp_path / "2017/gp_head_results.parquet"
     path.parent.mkdir()
-    pq.write_table(pa.table({"year": [2017], "tier": ["gp_head"]}), path)
+    fields = dict(
+        state=["Maharashtra"],
+        body_type=["gram_panchayat"],
+        tier=["gp_head"],
+        record_type=["result"],
+    )
+    pq.write_table(pa.table(dict(year=[2017], **fields)), path)
     record = {
         "state": "Maharashtra",
         "year": "2017",
@@ -48,6 +54,20 @@ def test_state_contract(tmp_path):
         return validate(tmp_path)
 
     assert check() == 1
+    for bad_path in (
+        "gp_head_results.parquet",
+        "2017/gp_head_results_final.parquet",
+        "2017/GP_head_results.parquet",
+        "2017/gp_head_results.csv",
+    ):
+        with pytest.raises(ValueError, match="Expected"):
+            check(path=bad_path)
+    extra = tmp_path / "latest" / "copy.parquet"
+    extra.parent.mkdir()
+    extra.write_bytes(path.read_bytes())
+    with pytest.raises(ValueError, match="Uncataloged"):
+        check()
+    extra.unlink()
     for change in [
         {"body_type": "gram_kachahari"},
         {"tier": "ulb_ward"},
@@ -61,10 +81,20 @@ def test_state_contract(tmp_path):
             ValueError, match=r"Unknown office|Checksum|Expected|Row count"
         ):
             check(**change)
-    pq.write_table(pa.table({"year": [2016]}), path)
+    for column in [*fields, "year"]:
+        data = dict(year=[2017], **fields)
+        del data[column]
+        pq.write_table(pa.table(data), path)
+        with pytest.raises(ValueError, match="Missing"):
+            check(sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    for bad_year in (2017.0, True):
+        pq.write_table(pa.table(dict(year=[bad_year], **fields)), path)
+        with pytest.raises(ValueError, match="year type"):
+            check(sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    pq.write_table(pa.table(dict(year=[2016], **fields)), path)
     with pytest.raises(ValueError, match="Unexpected year"):
         check(sha256=hashlib.sha256(path.read_bytes()).hexdigest())
-    pq.write_table(pa.table({"election_year": [2018]}), path)
+    pq.write_table(pa.table(dict(year=[2018], election_year=[2018], **fields)), path)
     assert (
         check(
             year="2018",

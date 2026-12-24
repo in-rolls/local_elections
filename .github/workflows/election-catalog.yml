@@ -1,17 +1,18 @@
 name: Election catalog
 on:
   pull_request:
-    paths: &inputs
+    branches: [main]
+  push:
+    branches: [main, standard/year-first]
+    paths:
       - '.github/workflows/election-catalog.yml'
+      - 'data/sources.json'
       - 'docs/year_first_*.csv'
       - 'src/local_elections/common/canon.py'
       - 'src/local_elections/common/dictionary.py'
       - 'src/local_elections/tools/*state_catalog.py'
       - 'src/local_elections/tools/build_year_first.py'
       - 'tests/test_*state_catalog.py'
-  push:
-    branches: [main, standard/year-first]
-    paths: *inputs
   workflow_dispatch:
 
 permissions:
@@ -19,6 +20,7 @@ permissions:
 
 jobs:
   check:
+    name: Election catalog validation
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

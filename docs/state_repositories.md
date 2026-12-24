@@ -86,6 +86,22 @@ elected in 2006. Never infer a polling date from a gazette date. Use
 `historical/` for undated series such as reservation rounds and `linkage/`
 for relationships across years. Leave the catalog year blank in both.
 
+The final Parquet files follow one naming rule. Use the office code and
+plural record type in lowercase, separated by an underscore. For municipal
+offices spell out the institution in place of `ulb`. An extra file such as
+`latest/copy.parquet` fails validation. A state can keep its original
+source tables under their original names. The common export is a separate
+directory. For example, UP exports
+`2005/panchayat_samiti_head_elected_official.parquet` as
+`2005/block_head_officeholders.parquet` with election year 2006.
+
+Every final table must have unique column names and four nonempty text
+columns matching its catalog entry on every row. The columns are `state`, `body_type`,
+`tier` and `record_type`. Dated tables also require `year`. Integer years
+and four-digit text are accepted to preserve printed values. If present,
+`election_year` must agree. A catalog entry needs a positive row count and
+a SHA-256 checksum. Preserve state-specific fields and missing values.
+
 Each catalog row describes one table. Include state, body_type, tier, record_type,
 year, coverage (geography and scope), n_rows, path relative to the release, and
 sha256. Keep local office names in tier_local where available. Split mixed offices
