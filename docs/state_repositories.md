@@ -313,3 +313,77 @@ manifest and statewide tracking, not a second mutable copy of those bundles.
 Existing UP releases remain in `data/fin/` until the four-wave import contract,
 2021 winner conflict, and existing document/page lineage are handled together.
 Haryana's active production OCR files remain in place until a safe handoff.
+
+## Linking councils across sources or elections
+
+A link is a claim about the same local body in two specified snapshots.
+Start with the complete list on each side. Keep the source ID, printed names,
+dates, block and district, including records that remain unmatched. Comparing
+two election lists is different from attaching a current directory code to
+a historical seat. Splits and mergers need dated geographic evidence.
+
+1. Review the district and block crosswalk first. A block key must be unique
+   statewide, such as a district and block pair or a verified block code.
+   Give split blocks a common comparison group only with documented evidence.
+   Exclude unmapped blocks from automatic matches and count them separately.
+2. Combine aliases only with evidence that they denote one council. Preserve
+   the original rows. Use common administrative IDs only when both sources
+   actually use the same coding system. Then accept unambiguous exact names
+   within the block, subject to the same number and qualifier checks below.
+3. Compare the remaining councils in both directions. A pair must be each
+   other's unique first choice and beat both runners-up by a specified
+   margin, including rivals below the score cutoff. Require the same
+   geographic evidence when applying the rule to all candidates.
+4. Compare section numbers in the printed labels before accepting any
+   spelling match. A different number or a conflicting qualifier blocks
+   the link. A qualifier or number on just one side requires review.
+   A rejected first choice cannot promote a runner-up. Review village
+   membership across years when several village names form a council label.
+5. Preserve scores, codes, evidence, competing proposals, decisions and
+   reasons. Report both linked and unlinked counts at the council and record
+   levels by year and district. Check disagreements against the source pages
+   and a reviewed sample, including close alternatives and missing targets.
+   Candidate names and vote totals stay out of any link used to validate them.
+
+### Shared implementation
+
+Use [council_linkage.py](../src/local_elections/common/council_linkage.py)
+with [preclink at f2b8087](https://github.com/finite-sample/preclink/commit/f2b80871df9dde54f802ec72044847abdc78c401)
+or a release with reciprocal margins. Pin the dependency for each build.
+The module is optional. It does not rebuild or reclassify state releases.
+
+Supply one row per council per side, indexed by that source's unique ID.
+Use columns `block` (reviewed group), `name` (printed name without report
+serial numbers), `key` (local spelling key), and `qualifier` (canonical local
+distinction, empty string if none, null if unknown). Keep an unmodified copy
+of the source text. Use separate scoring fields for additional scripts.
+The following values illustrate a sensitivity check.
+
+```python
+from preclink import StringComparison
+from local_elections.common.council_linkage import propose_councils
+
+proposals = propose_councils(
+    left, right,
+    comparisons=[StringComparison("key", algorithm="jaro_winkler")],
+    min_score=0.90, margin=0.05,
+)
+```
+
+`candidate` means the pair passed this screen. `review` means information is
+missing on one side. `conflict` means the two records disagree. Unselected
+inputs do not appear in the proposals. Join back by source ID for coverage.
+For exact links, pass the same paired fields with `_left` and `_right` suffixes
+and columns `left_index` and `right_index` to `check_council_pairs`.
+
+States own spelling variants, directions, settlement suffixes, number
+conventions and validation thresholds. Decimal digits compare across scripts.
+Enable `roman=True` only where standalone I through X designate sections.
+For example, an initial I can abbreviate a place name. An abbreviation
+containing a printed zero can also require local review. Calibrate on local
+records before using any threshold in a release.
+
+For example, the [UP 2021 crosswalk](https://github.com/in-rolls/local_elections_up/blob/15618681f8498482549af87a048b97e24b7d8f2b/data/manual/crosswalks/active/up_2021_lgd_gp_xwalk.parquet)
+links `up2021__51060` (मंझरिया 1, Bharohiya block) to 66566 (Manjharia2).
+The spelling score is 0.944. The different numbers warrant source review
+before accepting the link or changing either printed name.

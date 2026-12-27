@@ -1,0 +1,95 @@
+"""Check the places that look alike even when the section is different."""
+
+import pandas as pd
+import pytest
+
+from local_elections.common.council_linkage import check_council_pairs, section_numbers
+
+
+def test_read_numbers_before_fold():
+    assert section_numbers("नगर (०२)", roman=False) == (2,)
+    assert section_numbers("Khera-I", roman=True) == (1,)
+    assert section_numbers("V Nagar", roman=False) == ()
+    assert section_numbers("Xavier IV", roman=True) == (4,)
+    assert section_numbers("ग्राम ३ / ४", roman=False) == (3, 4)
+
+
+def proposals():
+    return pd.DataFrame(
+        {
+            "left_index": range(6),
+            "right_index": range(10, 16),
+            "block_left": "A",
+            "block_right": "A",
+            "name_left": ["Khera II", "Khera 1", "Mali 1", "A Bu", "A २", "X"],
+            "name_right": ["Khera २", "Khera 2", "Mali", "A Kh", "A 2", "X"],
+            "qualifier_left": ["", "", "", "budruk", "east", None],
+            "qualifier_right": ["", "", "", "khurd", "", ""],
+        }
+    )
+
+
+def test_missing_is_different_from_disagreement():
+    result = check_council_pairs(proposals(), roman=True)
+    assert result.decision.tolist() == [
+        "candidate",
+        "conflict",
+        "review",
+        "conflict",
+        "review",
+        "review",
+    ]
+    assert result.name_left.tolist() == proposals().name_left.tolist()
+
+
+def test_reject_reused_destination_and_bad_blocks():
+    with pytest.raises(ValueError, match="one proposal"):
+        check_council_pairs(proposals().assign(right_index=1))
+    with pytest.raises(ValueError, match="crosses"):
+        check_council_pairs(proposals().assign(block_left="B"))
+    with pytest.raises(ValueError, match="Missing"):
+        check_council_pairs(proposals().assign(block_left=None))
+
+
+def test_no_shared_block_keeps_output_schema():
+    empty = check_council_pairs(proposals().iloc[:0])
+    assert empty.empty
+    assert {"numbers_left", "numbers_right", "decision"} <= set(empty.columns)
+
+
+def test_numeric_conflict_survives_an_unknown_qualifier():
+    pair = proposals().iloc[[1]].assign(qualifier_left=None)
+    assert check_council_pairs(pair).decision.item() == "conflict"
+
+
+def test_section_comparison_on_parquet_strings():
+    sample = proposals().astype(
+        {"name_left": "string[pyarrow]", "name_right": "string[pyarrow]"}
+    )
+    assert check_council_pairs(sample, roman=True).decision.tolist() == [
+        "candidate",
+        "conflict",
+        "review",
+        "conflict",
+        "review",
+        "review",
+    ]
+
+
+def test_review_existing_up_number_conflict():
+    # Gorakhpur / Bharohiya in the 2021 council crosswalk.
+    pair = pd.DataFrame(
+        [
+            {
+                "left_index": "up2021__51060",
+                "right_index": 66566,
+                "name_left": "मंझरिया 1",
+                "name_right": "Manjharia2",
+                "block_left": 277620,
+                "block_right": 277620,
+                "qualifier_left": "",
+                "qualifier_right": "",
+            }
+        ]
+    )
+    assert check_council_pairs(pair).decision.item() == "conflict"
