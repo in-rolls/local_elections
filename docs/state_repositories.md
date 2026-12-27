@@ -572,10 +572,13 @@ Read each row as a comparison to review. The table uses three comparisons.
 | Sources A and B | Identifiers and geography | Result |
 |---|---|---|
 | Election and election | Label IDs within the same printed state, district and block | 17 pairs across Bihar elections |
-| Election and LGD | Election row ID and LGD code in a mapped district and block | 26 previously unmatched rows pointing to 18 codes |
+| Election and LGD | Election row ID and LGD code in a mapped district and block | 30 previously unmatched rows pointing to 19 codes |
 | LGD and LGD | Two LGD codes in the same directory district and block | One collision in Khagaria, Bihar |
 
 The election-to-LGD check uses the published block crosswalk for GP heads.
+Ignore capitalization and outer spaces in the administrative keys, e.g.,
+PATNA and patna. Normalize Unicode to NFC to compare equivalent encodings
+of letters such as ड़. Keep the original strings in the table.
 The district and block columns contain LGD codes when LGD is involved.
 The directory year refers to its snapshot. The `contested` fields flag
 more than one ID with the same key in the same geography and year.
@@ -583,9 +586,16 @@ more than one ID with the same key in the same geography and year.
 checks whether any accepted link already claims the proposed code in
 that election year. Blank fields are inapplicable.
 
-The 26 proposals cover Bihar in 2001 (11), 2006 (4), 2011 (2) and
+The 30 proposals cover Bihar in 2001 (12), 2006 (5), 2011 (4) and
 2021 (8), plus Andhra Pradesh in 2020 (1). All proposed codes were free
 in the relevant year. Thirteen proposals rely on approximate block names.
-Treat these as leads. The directory itself assigns different codes to
+The directory itself assigns different codes to
 मरर उत्तर (96727) and उत्तर मरर (96740) in block 1818. The comparison
 leaves both entries intact and never updates a link.
+
+The LGD build applies direction reordering only after its earlier passes.
+It counts distinct source IDs and directory codes before removing occupied
+entries. A unique pair must also have two free endpoints. Compare
+`code_a` and `code_b` on election-to-LGD rows with the bridge's
+`row_id` and `lgd_gp_code` for `unique_direction_order_within_block`.
+The 17 cross-year comparisons are outside that bridge.

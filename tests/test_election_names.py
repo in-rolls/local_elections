@@ -171,3 +171,11 @@ def test_direction_order_keeps_stem_and_direction():
         "South 2",
     ]:
         assert direction_parts(name, words) is None
+
+
+def test_direction_order_normalizes_equivalent_devanagari_spellings():
+    words = {"पूर्वी"}
+    left = direction_parts("पूर्वी पहाड़पुर", words)
+    right = direction_parts("पहाड़पुर पूर्वी", words)
+    assert left[:2] == right[:2]
+    assert left[2] != right[2]

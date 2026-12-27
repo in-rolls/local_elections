@@ -23,6 +23,7 @@ Bihar,212,1949,सकसोहरा,पूर्वी,,election,2001,1f093ba34
 Bihar,212,1949,सकसोहरा,पूर्वी,,election,2006,22045afec2c0,सकसोहरा पूर्वी,last,False,lgd,2026,98826,पूर्वी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,212,1949,सकसोहरा,पश्चिमी,,election,2006,2a574a89b31d,सकसोहरा पश्चिमी,last,False,lgd,2026,98825,पश्चिमी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,213,1985,सरेया,पूर्वी,,election,2021,4dff5c8e4094,पूर्वी सरेया,first,False,lgd,2026,244446,सरेया पूर्वी,last,False,rejected_above_threshold,False,jaro_block_within_district,False
+Bihar,212,1949,सकसोहरा,पूर्वी,,election,2011,5187f976bb15,सकसोहरा पूर्वी,last,False,lgd,2026,98826,पूर्वी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,212,1949,सकसोहरा,पश्चिमी,,election,2021,56643714689c,सकसोहरा पश्चिमी,last,False,lgd,2026,98825,पश्चिमी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,190,1651,कोझी,उत्तरी,,election,2001,5a3ff6bc67e8,कोझी उत्तरी,last,False,lgd,2026,94190,उत्तरी कोझी,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,193,1691,गुण्डी,पूर्वी,,election,2011,5a7d39147b4d,पूर्वी गुण्डी,first,False,lgd,2026,94785,गुण्डी पूर्वी,last,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
@@ -31,13 +32,16 @@ Bihar,218,2064,परसा,दक्षिणी,,election,2006,6ceb53a90015,�
 Bihar,213,1992,संग्रामपुर,पूर्वी,,election,2021,6cf8b176eadd,पूर्वी संग्रामपुर,first,False,lgd,2026,244461,संग्रामपुर पूर्वी,last,False,rejected_source_tie,False,aliased_or_jaro_dist_exact_block,False
 Bihar,213,1993,सुगांव,दक्षिण,,election,2001,7311fbd377a9,दक्षिण सुगांव,first,False,lgd,2026,99452,सुगांव दक्षिण,last,False,rejected_above_threshold,False,unique_block_in_state,False
 Bihar,213,1992,मधुबनी,पूर्वी,,election,2021,8241fbeb25d7,पूर्वी मधुबनी,first,False,lgd,2026,244465,मधुबनी पूर्वी,last,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
+Bihar,224,2149,पहाड़पुर,पूर्वी,,election,2006,902eafbdac8d,पूर्वी पहाड़पुर,first,False,lgd,2026,101906,पहाड़पुर पूर्वी,last,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Bihar,218,2064,परसा,दक्षिणी,,election,2011,9cae82072759,परसा दक्षिणी,last,False,lgd,2026,100604,दक्षिणी परसा,first,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Bihar,201,1812,लालगंज,दक्षिणी,,election,2001,a92b3d0cfe87,लालगंज दक्षिणी,last,False,lgd,2026,96623,दक्षिणी लालगंज,first,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Bihar,224,2149,राघोपुर,पूर्वी,,election,2006,b9483312b4b4,पूर्वी राघोपुर,first,False,lgd,2026,101908,राघोपुर पूर्वी,last,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Bihar,212,1949,सकसोहरा,पूर्वी,,election,2021,beed64f03d6b,सकसोहरा पूर्वी,last,False,lgd,2026,98826,पूर्वी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,212,1949,सकसोहरा,पश्चिमी,,election,2001,c59602e31a2e,सकसोहरा पश्चिमी,last,False,lgd,2026,98825,पश्चिमी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
+Bihar,224,2149,पहाड़पुर,पूर्वी,,election,2001,c704a57050d6,पूर्वी पहाड़पुर,first,False,lgd,2026,101906,पहाड़पुर पूर्वी,last,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Andhra Pradesh,515,5389,gudladona,west,,election,2020,c7405cc9bd8a,West Gudladona,first,False,lgd,2026,208591,Gudladona West,last,False,rejected_source_tie,False,unique_block_in_state,False
 Bihar,218,2064,परसा,दक्षिणी,,election,2021,db3622a043b3,परसा दक्षिणी,last,False,lgd,2026,100604,दक्षिणी परसा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
+Bihar,212,1949,सकसोहरा,पश्चिमी,,election,2011,dc48c36647a9,सकसोहरा पश्चिमी,last,False,lgd,2026,98825,पश्चिमी सकसोहरा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,217,2048,धमौन,उत्तरी,,election,2001,e92d2e33fb44,धमौन उत्तरी,last,False,lgd,2026,100295,उत्तरी धमौन,first,False,rejected_above_threshold,False,aliased_or_jaro_dist_exact_block,False
 Bihar,218,2064,परसा,दक्षिणी,,election,2001,f55f6020f53b,परसा दक्षिणी,last,False,lgd,2026,100604,दक्षिणी परसा,first,False,rejected_above_threshold,False,jaro_block_within_district,False
 Bihar,190,1649,कटसकरा,पूर्वी,,election,2001,f9b7f1a6df1e,कटसकरा पूर्वी,last,False,lgd,2026,94153,पूर्वी कटसकरा,first,False,rejected_source_tie,False,aliased_or_jaro_dist_exact_block,False

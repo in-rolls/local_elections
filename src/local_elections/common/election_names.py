@@ -1,6 +1,7 @@
 """Resolve short endings from original election labels, before spelling comparison."""
 
 import re
+import unicodedata
 from collections import defaultdict
 
 from local_elections.common.council_linkage import (
@@ -143,7 +144,7 @@ def compare_labels(left, right, *, keys=None):
 
 def direction_parts(name, directions):
     """Keep the stem intact and tag one printed compass word at either edge."""
-    text = _fold(name)
+    text = _fold(unicodedata.normalize("NFC", name))
     if text.count(",") > 1 or any(c in text for c in "()/;+"):
         return None
     if "," in text:

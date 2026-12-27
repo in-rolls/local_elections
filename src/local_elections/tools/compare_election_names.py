@@ -220,6 +220,10 @@ def direction_pairs(labels, register, lookup, bridge, lgd, admin):
         linked[field[0] + "_raw"] = (
             linked[field + "_latin"].replace("", pd.NA).fillna(linked[field])
         )
+    # Each LGD block key stores one observed spelling, e.g. patna for PATNA.
+    for frame in (blocks, linked):
+        for column in ("d_raw", "b_raw"):
+            frame[column] = frame[column].str.strip().str.casefold()
     linked = linked.merge(
         blocks, on=["state", "d_raw", "b_raw"], validate="m:1"
     ).dropna(subset=["lgd_district_code", "lgd_block_code"])
