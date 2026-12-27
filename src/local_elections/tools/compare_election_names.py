@@ -11,7 +11,11 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from local_elections.common.council_qualifiers import name_table
-from local_elections.common.election_names import compare_labels, expand_elections
+from local_elections.common.election_names import (
+    compare_labels,
+    direction_parts,
+    expand_elections,
+)
 from local_elections.paths import ROOT
 
 LGD = "e1042d9261256ed8d217b8c12dc76b4a35d1b6ed"
@@ -37,7 +41,7 @@ def _read(repo, rev, path, columns, digest=None):
 
 def election_register(files):
     """Group repeated observations of a printed label without inferring identity."""
-    tables, pointers, counts = [], [], []
+    tables, pointers, counts, admin = [], [], [], []
     for path, digest in sorted(files.items()):
         if (
             not path.startswith("data/master/master_")
@@ -45,7 +49,9 @@ def election_register(files):
             or path.endswith("master_extras.parquet")
         ):
             continue
-        source = _read(ROOT, "HEAD", path, ["row_id", "tier", *LABEL], digest)
+        fields = ["row_id", "district_latin", "block_latin"]
+        source = _read(ROOT, "HEAD", path, [*fields, "tier", *LABEL], digest)
+        admin.append(source.loc[source.tier.eq("gp_head"), fields])
         (state,) = source.state.unique()
         eligible = source[source.tier.isin(TIERS)]
         rows = eligible[eligible.gram_panchayat.fillna("").str.strip().ne("")].copy()
@@ -63,7 +69,7 @@ def election_register(files):
         raise ValueError("Nonunique source row ID")
     labels = pd.concat(tables, ignore_index=True).sort_values("label_id")
     counts = pd.DataFrame(counts, columns=["state", "source_rows", "missing_name"])
-    return labels, lookup, counts
+    return labels, lookup, counts, pd.concat(admin, ignore_index=True)
 
 
 def vocabulary(name):
@@ -74,6 +80,7 @@ def directory(lgd):
     cols = [
         "lgd_gp_code",
         "state_code",
+        "state_name",
         "district_code",
         "block_code",
         "gp_name",
@@ -127,7 +134,123 @@ def check_pairs(pairs):
     return pairs
 
 
-def replay(output, lgd, files):
+def direction_pairs(labels, register, lookup, bridge, lgd, admin):
+    """Compare exact stems, within each register and across mapped blocks."""
+    rules = vocabulary("council_qualifiers.csv")
+    compass = rules[rules.code.isin(["north", "south", "east", "west"])]
+    directions = set("|".join([*compass.english, *compass.local]).split("|"))
+
+    def extract(data, field, section):
+        parsed = (
+            data[field]
+            .fillna("")
+            .map(lambda text: direction_parts(text, directions))
+            .dropna()
+        )
+        rows = data.loc[parsed.index].copy()
+        rows[["stem", "direction", "position"]] = pd.DataFrame(
+            parsed.tolist(), index=rows.index
+        )
+        rows["name"] = rows[field]
+        rows["numbers"] = rows[section]
+        return rows.reset_index()
+
+    elections = extract(labels, "expanded_name", "section_key")
+    elections = elections[elections.district.ne("") & elections.block.ne("")].copy()
+    elections["code"] = elections.label_id
+
+    elections["source"] = "election"
+    directory = pd.concat(
+        [
+            extract(register, "expanded_name", "section_key"),
+            extract(register, "expanded_local", "local_section_key"),
+        ]
+    ).drop_duplicates(["id", "name"])
+    directory = directory[directory.block_code.fillna("").ne("")].copy()
+    directory["code"] = directory.id
+    directory["source"] = "lgd"
+    directory["year"] = "2026"
+    directory["state"] = directory.state_name.replace(
+        {"Jammu And Kashmir": "Jammu & Kashmir"}
+    )
+    directory["district"] = directory.district_code
+    directory["block"] = directory.block_code
+
+    key = ["state", "district", "block", "stem", "direction", "numbers"]
+    show = ["source", "year", "code", "name", "position", "contested"]
+
+    def flag(frame):
+        frame = frame[key + show[:-1]].drop_duplicates()
+        frame["contested"] = (
+            frame.groupby([*key, "year"]).code.transform("nunique").gt(1)
+        )
+        return frame
+
+    def reversals(a, b):
+        hits = a.merge(b, on=key, suffixes=("_a", "_b"))
+        return hits[hits.position_a.ne(hits.position_b)]
+
+    def within(frame):
+        scoped = flag(frame)
+        return reversals(
+            scoped[scoped.position.eq("first")], scoped[scoped.position.eq("last")]
+        )
+
+    # Use the published block mapping even for councils with no accepted LGD
+    # link. Latin district and block fields reproduce the bridge's input keys.
+    blocks = _read(
+        lgd,
+        LGD,
+        "data/release/election_block_lgd_crosswalk.parquet",
+        [
+            "state",
+            "d_raw",
+            "b_raw",
+            "lgd_district_code",
+            "lgd_block_code",
+            "block_match_method",
+        ],
+    )
+    linked = (
+        bridge.join(lookup, on="row_id")
+        .merge(elections, on="label_id", suffixes=("_bridge", ""), validate="m:1")
+        .merge(admin, on="row_id", validate="1:1")
+    )
+    for field in ["district", "block"]:
+        linked[field[0] + "_raw"] = (
+            linked[field + "_latin"].replace("", pd.NA).fillna(linked[field])
+        )
+    linked = linked.merge(
+        blocks, on=["state", "d_raw", "b_raw"], validate="m:1"
+    ).dropna(subset=["lgd_district_code", "lgd_block_code"])
+    linked["district"] = linked.lgd_district_code
+    linked["block"] = linked.lgd_block_code
+    linked["code"] = linked.row_id
+    across = reversals(flag(linked), flag(directory))
+    history = linked[["code", "link_method", "is_accepted", "block_match_method"]]
+    across = across.merge(
+        history.rename(columns={"code": "code_a"}), on="code_a", validate="m:1"
+    )
+    # Only count prior claims in the election year, never across years.
+    claimed = bridge.loc[
+        bridge.is_accepted, ["state", "year", "lgd_gp_code"]
+    ].drop_duplicates()
+    claimed = claimed.astype({"year": str}).rename(
+        columns={"year": "year_a", "lgd_gp_code": "code_b"}
+    )
+    across = across.merge(
+        claimed,
+        on=["state", "year_a", "code_b"],
+        how="left",
+        validate="m:1",
+        indicator=True,
+    )
+    across["target_in_use"] = across.pop("_merge").eq("both")
+    pairs = pd.concat([within(elections), within(directory), across], ignore_index=True)
+    return pairs.sort_values(["source_a", "source_b", "code_a", "code_b"])
+
+
+def replay(output, lgd, files, admin):
     labels = pd.read_parquet(output / "election_names.parquet").set_index("label_id")
     lookup = pd.read_parquet(output / "election_name_rows.parquet").label_id
     register = pd.read_parquet(output / "directory_names.parquet").set_index("id")
@@ -141,6 +264,8 @@ def replay(output, lgd, files):
         "data/release/election_lgd_bridge.parquet",
         ["state", "year", "row_id", "lgd_gp_code", "is_accepted", "link_method"],
     )
+    directions = direction_pairs(labels, register, lookup, bridge, lgd, admin)
+    directions.to_csv(output / "direction_pairs.csv", index=False)
     accepted = bridge.loc[bridge.is_accepted].copy()
     used = accepted.duplicated(["state", "year", "lgd_gp_code"], keep=False)
     audit = (
@@ -227,7 +352,7 @@ def main():
         x["path"]: x["sha256"]
         for x in json.loads((ROOT / "MANIFEST.json").read_text())["files"]
     }
-    labels, lookup, counts = election_register(files)
+    labels, lookup, counts, admin = election_register(files)
     names = expand_elections(labels, vocabulary("election_suffixes.csv"))
     names.to_parquet(output / "election_names.parquet", index=False)
     lookup.to_parquet(output / "election_name_rows.parquet")
@@ -249,7 +374,7 @@ def main():
     )
     totals.to_csv(output / "election_name_counts.csv", index=False)
     directory(args.lgd).to_parquet(output / "directory_names.parquet", index=False)
-    replay(output, args.lgd, files)
+    replay(output, args.lgd, files, admin)
 
 
 if __name__ == "__main__":

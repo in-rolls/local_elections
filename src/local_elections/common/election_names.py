@@ -139,3 +139,28 @@ def compare_labels(left, right, *, keys=None):
         return "marker_review"
     edits = word_edits(base_words(a), base_words(b), min_length=5)
     return {0: "same", 1: "one_edit", None: "other"}[edits]
+
+
+def direction_parts(name, directions):
+    """Keep the stem intact and tag one printed compass word at either edge."""
+    text = _fold(name)
+    if text.count(",") > 1 or any(c in text for c in "()/;+"):
+        return None
+    if "," in text:
+        head, tail = map(str.strip, text.split(","))
+    else:
+        head, _, tail = text.partition(" ")
+        if head not in directions:
+            head, _, tail = text.rpartition(" ")
+    if not head or not tail:
+        return None
+    if head in directions:
+        stem, direction, position = tail, head, "first"
+    elif tail in directions:
+        stem, direction, position = head, tail, "last"
+    else:
+        return None
+    words = base_words(stem)
+    if directions.intersection(words) or not any(c.isalpha() for c in stem):
+        return None
+    return stem, direction, position

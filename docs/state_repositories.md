@@ -555,3 +555,37 @@ diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
 - `dist/reused_lgd_codes.csv` lists both source rows for each of the
   3,984 accepted codes reused within a state and year in the pinned
   bridge. This check is independent of any spelling change.
+
+### Does a direction change position?
+
+The same command writes [direction_pairs.csv](direction_pairs.csv).
+It compares `South, Delhi`, `Delhi, South` and `South Delhi` as the same
+stem (delhi) and direction (south). It keeps the order of every other
+word and requires identical numbers. It accepts one compass word at an
+edge from the English, Hindi or Tamil forms in
+[council_qualifiers.csv](council_qualifiers.csv). It does not translate
+between languages or guess what an initial means. Only opposite word
+orders enter the table.
+
+Read each row as a comparison to review. The table uses three comparisons.
+
+| Sources A and B | Identifiers and geography | Result |
+|---|---|---|
+| Election and election | Label IDs within the same printed state, district and block | 17 pairs across Bihar elections |
+| Election and LGD | Election row ID and LGD code in a mapped district and block | 26 previously unmatched rows pointing to 18 codes |
+| LGD and LGD | Two LGD codes in the same directory district and block | One collision in Khagaria, Bihar |
+
+The election-to-LGD check uses the published block crosswalk for GP heads.
+The district and block columns contain LGD codes when LGD is involved.
+The directory year refers to its snapshot. The `contested` fields flag
+more than one ID with the same key in the same geography and year.
+`is_accepted` describes the election row's existing link. `target_in_use`
+checks whether any accepted link already claims the proposed code in
+that election year. Blank fields are inapplicable.
+
+The 26 proposals cover Bihar in 2001 (11), 2006 (4), 2011 (2) and
+2021 (8), plus Andhra Pradesh in 2020 (1). All proposed codes were free
+in the relevant year. Thirteen proposals rely on approximate block names.
+Treat these as leads. The directory itself assigns different codes to
+मरर उत्तर (96727) and उत्तर मरर (96740) in block 1818. The comparison
+leaves both entries intact and never updates a link.

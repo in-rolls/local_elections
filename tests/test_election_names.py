@@ -3,7 +3,11 @@
 import pandas as pd
 import pytest
 
-from local_elections.common.election_names import compare_labels, expand_elections
+from local_elections.common.election_names import (
+    compare_labels,
+    direction_parts,
+    expand_elections,
+)
 from local_elections.tools.compare_election_names import vocabulary
 
 
@@ -144,3 +148,26 @@ def test_saved_keys_control_comparison_before_word_edits():
     forms = expand("Haryana", names)
     assert forms.expanded_name.unique().tolist() == ["Kairu No Two"]
     assert forms.section_key.unique().tolist() == ["2"]
+
+
+def test_direction_order_keeps_stem_and_direction():
+    words = {"north", "south", "east", "west", "उत्तर"}
+    for name in ["South, Delhi", "Delhi, South", "south delhi", "Delhi South"]:
+        assert direction_parts(name, words)[:2] == ("delhi", "south")
+    assert direction_parts("North Delhi", words)[:2] == ("delhi", "north")
+    assert direction_parts("South A. Kodur", words)[0] == "a. kodur"
+    assert (
+        direction_parts("मरर उत्तर", words)[:2]
+        == direction_parts("उत्तर मरर", words)[:2]
+    )
+    for name in [
+        "Delhi (S)",
+        "South West Delhi",
+        "New South Delhi",
+        "Delhi",
+        "West, A, Delhi",
+        "Southwest Delhi",
+        "North-East Delhi",
+        "South 2",
+    ]:
+        assert direction_parts(name, words) is None
