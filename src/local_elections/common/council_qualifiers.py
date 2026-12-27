@@ -1,0 +1,273 @@
+"""Read state-specific council suffixes before comparing spelling.
+
+A name in a second column can repeat the English label. Require a local
+script token and a distinct local base. Keep raw labels on every row.
+"""
+
+import re
+import unicodedata
+
+import pandas as pd
+
+from local_elections.common.council_linkage import section_numbers
+
+# A parenthesis inside a joint name may qualify only one settlement.
+_ENDING = re.compile(r"([^(),/;+]+?)(?:\s*\(([^()]+)\)|\s+([^\s()]+))\s*\.?$")
+
+
+def _token(text):
+    return unicodedata.normalize("NFC", text.strip().casefold().rstrip("."))
+
+
+def _split(label):
+    match = _ENDING.fullmatch(label.strip())
+    if not match:
+        return label, ""
+    base, bracket, word = match.groups()
+    return base.strip(), _token(bracket or word)
+
+
+def _lookup(rules, field):
+    result = {}
+    for code, forms in zip(rules.code, rules[field], strict=True):
+        for value in forms.split("|") if forms else []:
+            key = _token(value)
+            if not key or key in result:
+                raise ValueError(f"Repeated or empty {field} form: {value}")
+            result[key] = code
+    return result
+
+
+def parentheticals(frame):
+    """Preserve repeated, embedded and malformed parentheses for manual review."""
+    result = frame.copy()
+    result["parenthetical"] = False
+    for label in ("english", "local"):
+        names = result[label].fillna("")
+        result["parenthetical"] |= names.str.contains(r"[()]")
+        result[label + "_parentheses"] = names.str.findall(r"\(([^()]*)\)").str.join(
+            "|"
+        )
+    return result
+
+
+def _parse(english, local, en, native, conditional):
+    base, token = _split(english)
+    local_base, other = _split(local)
+    code = en.get(token, conditional.get(token))
+    second = native.get(other)
+    if token in conditional and code != second:
+        status = "ambiguous"
+    elif not (code or second):
+        status = "unresolved"
+    elif not (code and second):
+        status = "one_script"
+    elif code != second:
+        status = "conflict"
+    elif not any(c.isalpha() for c in base) or not any(
+        c.isalpha() and not c.isascii() for c in local_base
+    ):
+        status = "missing_script"
+    else:
+        return base, local_base, code, "confirmed"
+    return "", "", "", status
+
+
+def parse_qualifiers(frame, rules):
+    """Use one state's vocabulary on that state's two printed name fields."""
+    columns = ["state_code", "code", "expansion", "english", "local", "evidence"]
+    if (
+        rules.empty
+        or rules[columns].isna().any().any()
+        or (
+            rules[columns]
+            .astype(str)
+            .apply(lambda col: col.str.strip().eq(""))
+            .any()
+            .any()
+        )
+    ):
+        raise ValueError("Incomplete qualifier rules")
+    if rules.code.duplicated().any() or rules.state_code.nunique() != 1:
+        raise ValueError("Use unique qualifier codes from one state")
+    state = str(rules.state_code.iloc[0])
+    if (
+        frame.state_code.isna().any()
+        or not frame.state_code.astype(str).eq(state).all()
+    ):
+        raise ValueError("State does not match qualifier vocabulary")
+    en = _lookup(rules, "english")
+    native = _lookup(rules, "local")
+    conditional = _lookup(rules.fillna(""), "conditional")
+    if en.keys() & conditional.keys() or any(key.isascii() for key in native):
+        raise ValueError("Check ambiguous English forms and local script")
+    out = parentheticals(frame)
+    values = [
+        _parse(a, b, en, native, conditional)
+        for a, b in zip(out.english.fillna(""), out.local.fillna(""), strict=True)
+    ]
+    fields = ["base_en", "base_local", "qualifier", "status"]
+    out[fields] = pd.DataFrame(values, index=out.index, columns=fields)
+    out["expansion"] = out.qualifier.map(rules.set_index("code").expansion)
+    return out
+
+
+def base_words(value):
+    # Preserve vowel signs in the comparison, without counting them as letters.
+    text = unicodedata.normalize("NFC", value.casefold())
+    text = text.replace("\u200c", "").replace("\u200d", "")
+    return tuple(
+        "".join(
+            c if c.isalnum() or unicodedata.category(c).startswith("M") else " "
+            for c in text
+        ).split()
+    )
+
+
+def word_edits(left, right, *, min_length):
+    """Return 0 or 1 edits in aligned words, or None for a withheld pair."""
+    from rapidfuzz.distance import Levenshtein
+
+    if not left or len(left) != len(right):
+        return None
+    changes = [(a, b) for a, b in zip(left, right, strict=True) if a != b]
+    if not changes:
+        return 0
+    if len(changes) > 1:
+        return None
+    a, b = changes[0]
+    if min(sum(c.isalpha() for c in word) for word in (a, b)) < min_length:
+        return None
+    return 1 if Levenshtein.distance(a, b, score_cutoff=1) == 1 else None
+
+
+def qualified_bases(parsed, *, roman=False):
+    """Keep confirmed bases and protect sections before choosing a nearest name."""
+    out = parsed.loc[parsed.status.eq("confirmed")].copy()
+    for suffix in ("en", "local"):
+        base = out["base_" + suffix]
+        out["key_" + suffix] = base.map(base_words)
+        out["numbers_" + suffix] = base.map(
+            lambda name: section_numbers(name, roman=roman)
+        )
+    return out
+
+
+def propose_qualified(left, right, *, min_length, roman=False):
+    """Require an exact base in one script and at most one edit in the other.
+
+    Each side has unique IDs and reviewed district and block keys. Retain
+    every plausible rival and withhold all contested claims. Call separately
+    for each comparable pair of snapshots. Never use missing names as keys.
+    """
+    if min_length < 1:
+        raise ValueError("A positive minimum length is required")
+    keys = [
+        "state_code",
+        "district",
+        "block",
+        "qualifier",
+        "numbers_en",
+        "numbers_local",
+    ]
+    scripts = ["key_en", "key_local"]
+
+    def prepare(frame):
+        if not frame.id.is_unique or frame.id.isna().any():
+            raise ValueError("Require unique council IDs on each side")
+        out = qualified_bases(frame, roman=roman)
+        for column in [*keys[:4], *scripts, "id"]:
+            if (
+                out[column].isna().any()
+                or out[column].astype(str).str.strip().eq("").any()
+            ):
+                raise ValueError(f"Missing {column} for a qualified council")
+        return out[[*keys, *scripts, "id"]]
+
+    a, b = prepare(left), prepare(right)
+    if a.empty or b.empty:
+        return pd.DataFrame(
+            columns=[
+                "left_index",
+                "right_index",
+                "english_edits",
+                "local_edits",
+                "contested",
+            ]
+        )
+    # A match in either script supplies the exact anchor. Keep ties until
+    # both candidate sets have been combined, including cross-script ties.
+    hits = []
+    for anchor, other in (scripts, scripts[::-1]):
+        pairs = a.merge(b, on=[*keys, anchor], suffixes=("_left", "_right"))
+        x, y = pairs[other + "_left"], pairs[other + "_right"]
+        edits = pd.Series(
+            [
+                word_edits(i, j, min_length=min_length)
+                for i, j in zip(x, y, strict=True)
+            ],
+            index=pairs.index,
+            dtype="Int64",
+        )
+        pairs[anchor + "_edits"] = 0
+        pairs[other + "_edits"] = edits
+        hits.append(
+            pairs.loc[
+                edits.notna(),
+                ["id_left", "id_right", "key_en_edits", "key_local_edits"],
+            ]
+        )
+    result = (
+        pd.concat(hits, ignore_index=True)
+        .drop_duplicates()
+        .rename(
+            columns={
+                "id_left": "left_index",
+                "id_right": "right_index",
+                "key_en_edits": "english_edits",
+                "key_local_edits": "local_edits",
+            }
+        )
+    )
+    result["contested"] = result.left_index.duplicated(
+        False
+    ) | result.right_index.duplicated(False)
+    return result
+
+
+def inventory_lgd(source, output):
+    """Keep the full denominator and every original row containing parentheses."""
+    columns = [
+        "state_code",
+        "state_name",
+        "district_code",
+        "district_name",
+        "block_code",
+        "block_name",
+        "lgd_gp_code",
+        "gp_name",
+        "gp_name_local",
+    ]
+    directory = pd.read_parquet(source, columns=columns)
+    if directory.lgd_gp_code.isna().any() or not directory.lgd_gp_code.is_unique:
+        raise ValueError("Expected one row per LGD council")
+    labels = parentheticals(
+        directory.rename(columns={"gp_name": "english", "gp_name_local": "local"})
+    )
+    summary = labels.groupby(["state_code", "state_name"], dropna=False).agg(
+        councils=("lgd_gp_code", "size"), with_parentheses=("parenthetical", "sum")
+    )
+    output.mkdir(exist_ok=True, parents=True)
+    labels.loc[labels.parenthetical].to_csv(output / "parentheticals.csv", index=False)
+    summary.to_csv(output / "parentheticals_by_state.csv")
+
+
+if __name__ == "__main__":
+    import argparse
+    from pathlib import Path
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("source", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    inventory_lgd(args.source, args.output)

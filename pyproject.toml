@@ -55,7 +55,11 @@ dev = [
     { include-group = "test" },
     "ruff",
 ]
-test = ["pytest", { include-group = "table-ocr" }]
+test = [
+    "pytest",
+    "rapidfuzz==4.0.1",
+    { include-group = "table-ocr" },
+]
 
 # Reading the scans. Apple Silicon only; Savitr's MLX runtime has no CPU
 # fallback. Kept separate so parser-only work does not install the model stack.

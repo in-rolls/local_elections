@@ -387,3 +387,72 @@ For example, the [UP 2021 crosswalk](https://github.com/in-rolls/local_elections
 links `up2021__51060` (मंझरिया 1, Bharohiya block) to 66566 (Manjharia2).
 The spelling score is 0.944. The different numbers warrant source review
 before accepting the link or changing either printed name.
+
+### What is in parentheses?
+
+Keep the printed labels. A single letter can identify a direction, a
+settlement, a section or another place. In the Local Government Directory
+(LGD), Bihar's Andhratharhi (N), code 97147, has उत्तर in the Hindi label.
+Maharashtra's Bori(N), code 180306, has नाईक in Marathi. The former means
+North. The latter is Naik. Never expand N across an entire state by default.
+
+See the [expansions by council](qualifier_expansions.csv) and [dated village receipts](qualifier_villages.csv).
+The [state rules](council_qualifiers.csv) require an English form and a
+corresponding local form. The [individual expansions](council_expansions.csv)
+bind one LGD code to both printed labels and a village receipt. These rows
+were selected by reading the local suffix and checking its longer spelling
+against the village name. Each must still have the same village ID and
+spelling in all five annual maps. A village name alone is insufficient.
+
+Reproduce with the [LGD register](https://github.com/in-rolls/lgd/blob/e1042d9261256ed8d217b8c12dc76b4a35d1b6ed/data/release/lgd_gram_panchayats.parquet)
+and the [village panel](https://github.com/in-rolls/village_gp_panel/tree/13b5464910a76ba7ecd083081b0e3582de93ca44).
+The panel Parquet SHA-256 is
+`1768b2af9dc96fd4eb97994cae106202062bdea88cd1a3ecac55bfec0206cbd1`.
+
+```sh
+mkdir -p dist
+git -C ../lgd show e1042d9261256ed8d217b8c12dc76b4a35d1b6ed:data/release/lgd_gram_panchayats.parquet > dist/lgd.parquet
+PYTHONPATH=src python -m local_elections.common.council_qualifiers dist/lgd.parquet dist
+PYTHONPATH=src python -m local_elections.tools.expand_council_qualifiers \
+    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_panel.parquet
+cmp dist/qualifier_expansions.csv docs/qualifier_expansions.csv
+cmp dist/qualifier_villages.csv docs/qualifier_villages.csv
+```
+
+- `parentheticals_by_state.csv` counts all 258,778 distinct councils in
+  the file. `parentheticals.csv` preserves 4,353 with a parenthesis in
+  either label, including malformed examples.
+- `qualifier_expansions.csv` is keyed by LGD code. It covers 2,289 English
+  labels ending in a single parenthesis group with one to three Latin
+  letters after ignoring spaces and periods. Some are already words.
+  `local_label` (364) indicates a supported state rule and
+  `local_and_village` (20) a reviewed individual expansion. All other
+  rows have a blank expansion. Keep ambiguous, conflicting, unmatched
+  and single-script forms available for review.
+- `qualifier_villages.csv` gives dated evidence, including competing forms.
+  We search for a village under the same council with an identical folded
+  English stem and a longer last word containing the letters in order,
+  starting with the same initial. A `village_lead` (281) needs review.
+  `review` flags a disagreement between a state rule and the village
+  evidence. These comparisons cannot establish a historical election link.
+
+### Comparing qualified names
+
+Use `parse_qualifiers` in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
+with one state's rules and columns `state_code, district, block, id, english, local`.
+Supply reviewed geographic keys and one row per council per snapshot. The
+parser recognizes terminal forms with and without parentheses. An unknown,
+compound or conflicting ending stays out of this comparison. The local
+column must have a local-script base and suffix. Duplicated English cannot
+supply the second reading.
+
+Run `propose_qualified(left, right, min_length=5)` on the parsed frames with
+RapidFuzz 4.0.1. The state, district, block, qualifier and printed numbers
+must agree before spelling is compared. At least one base must match
+word for word. In the other script allow at most one edit to one word,
+and only when both versions of that word have at least five letters.
+Vowel signs count when computing edits but do not increase the letter count.
+Word boundaries are preserved. A change from Pa to Ka fails even after a
+long identical stem. Every proposal that shares either endpoint with
+another proposal is marked contested. Retain the inputs to count unmatched
+councils. This optional comparison does not modify any state crosswalk.
