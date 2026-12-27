@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from local_elections.common.council_qualifiers import parse_qualifiers
+from local_elections.common.council_qualifiers import name_table, parse_qualifiers
 from local_elections.paths import ROOT
 
 RULES = ROOT / "docs/council_qualifiers.csv"
@@ -132,6 +132,11 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("inventory", type=Path)
     parser.add_argument("panel", type=Path)
+    parser.add_argument(
+        "--register",
+        type=Path,
+        help="Original LGD register for the all-council name table",
+    )
     args = parser.parse_args()
     source = pd.read_csv(args.inventory, dtype=str, keep_default_na=False)
     rules = pd.read_csv(RULES, dtype=str, keep_default_na=False)
@@ -152,6 +157,27 @@ def main():
     table, receipts = expand(source, rules, panel, reviewed)
     table.to_csv(args.inventory.with_name("qualifier_expansions.csv"), index=False)
     receipts.to_csv(args.inventory.with_name("qualifier_villages.csv"), index=False)
+
+    if args.register:
+        labels = pd.read_parquet(
+            args.register,
+            columns=[
+                "state_code",
+                "district_code",
+                "block_code",
+                "lgd_gp_code",
+                "gp_name",
+                "gp_name_local",
+            ],
+        ).rename(
+            columns={
+                "lgd_gp_code": "id",
+                "gp_name": "english",
+                "gp_name_local": "local",
+            }
+        )
+        expanded = name_table(labels, rules, reviewed=table)
+        expanded.to_csv(args.inventory.with_name("council_names.csv"), index=False)
 
 
 if __name__ == "__main__":

@@ -9,21 +9,74 @@ import unicodedata
 
 import pandas as pd
 
-_ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
-_PART = re.compile(r"\d+|(?<!\w)(?:VIII|VII|III|VI|IV|IX|II|X|V|I)(?!\w)")
+_ROMAN = {
+    label: i
+    for i, label in enumerate(
+        [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI",
+            "VII",
+            "VIII",
+            "IX",
+            "X",
+            "XI",
+            "XII",
+            "XIII",
+            "XIV",
+            "XV",
+            "XVI",
+            "XVII",
+            "XVIII",
+            "XIX",
+            "XX",
+        ],
+        start=1,
+    )
+}
+_PART = re.compile(r"\d+|(?<!\w)(?:[ivxIVX]+|[A-Za-z])(?!\w)")
+
+
+def _parts(label):
+    for match in _PART.finditer(unicodedata.normalize("NFKC", label)):
+        token = match.group().upper()
+        if token.isdecimal() or len(token) == 1 or token in _ROMAN:
+            yield token
 
 
 def section_numbers(label, *, roman):
-    """Read decimal digits in any script and optionally standalone Roman I–X.
-
-    The input is the place label after removing report serial numbers.
-    States decide whether a lone Roman token can denote a section.
-    """
-    label = unicodedata.normalize("NFC", label).upper()
+    """Read decimal digits and, where attested, standalone Roman I–XX."""
     return tuple(
-        int(token) if token.isdecimal() else _ROMAN.index(token) + 1
-        for token in _PART.findall(label)
-        if roman or token.isdecimal()
+        int(token) if token.isdecimal() else _ROMAN[token]
+        for token in _parts(label)
+        if token.isdecimal() or (roman and token in _ROMAN)
+    )
+
+
+def canonical_sections(label, *, roman=False):
+    """Standardize numeral spellings without expanding unverified initials."""
+
+    def replace(match):
+        token = match.group().upper()
+        if token.isdecimal():
+            return str(int(token))
+        if roman and token in _ROMAN:
+            return str(_ROMAN[token])
+        return match.group()
+
+    return _PART.sub(replace, unicodedata.normalize("NFKC", label))
+
+
+def protected_letters(label):
+    """Protect standalone letters and unexpanded Roman-looking labels."""
+    letters = tuple(t for t in _parts(label) if not t.isdecimal())
+    # A longer unexpanded parenthetical can distinguish two councils too.
+    raw = (part.strip().upper() for part in re.findall(r"\(([^()]*)\)", label))
+    return letters + tuple(
+        p for p in raw if len(p) > 1 and not p.isdecimal() and p not in _ROMAN
     )
 
 
@@ -39,6 +92,8 @@ def check_council_pairs(pairs, *, roman=False):
         return result.assign(
             numbers_left=pd.Series(dtype=object),
             numbers_right=pd.Series(dtype=object),
+            letters_left=pd.Series(dtype=object),
+            letters_right=pd.Series(dtype=object),
             decision=pd.Series(dtype=str),
         )
     review = pd.Series(False, index=result.index)
@@ -51,15 +106,20 @@ def check_council_pairs(pairs, *, roman=False):
             values = result[f"{field}_{side}"]
             if values.isna().any() or values.astype(str).str.strip().eq("").any():
                 raise ValueError(f"Missing {field} on the {side}")
+        labels = result.get(f"expanded_name_{side}", result[f"name_{side}"])
+        labels = labels.map(lambda s: canonical_sections(s, roman=roman))
+        result[f"letters_{side}"] = pd.Series(
+            [protected_letters(x) for x in labels], index=result.index, dtype=object
+        )
         # Arrow list arrays can report equal numeric sequences as unequal.
         result[f"numbers_{side}"] = pd.Series(
-            [section_numbers(name, roman=roman) for name in result[f"name_{side}"]],
+            [section_numbers(name, roman=roman) for name in labels],
             index=result.index,
             dtype=object,
         )
     if not result.block_left.eq(result.block_right).all():
         raise ValueError("Proposal crosses the reviewed block mapping")
-    for field in ("qualifier", "numbers"):
+    for field in ("qualifier", "numbers", "letters"):
         left = result[f"{field}_left"]
         right = result[f"{field}_right"]
         both = left.map(_present).astype(bool) & right.map(_present).astype(bool)
@@ -77,7 +137,16 @@ def _present(value):
     return bool(value) if isinstance(value, (tuple, str)) else False
 
 
-def propose_councils(left, right, *, comparisons, min_score, margin, roman=False):
+def propose_councils(
+    left,
+    right,
+    *,
+    comparisons,
+    min_score,
+    margin,
+    roman=False,
+    spelling_key=str.casefold,
+):
     """Compare unresolved councils within reviewed blocks using optional preclink.
 
     Each index is a unique council ID within one source and snapshot. Retain
@@ -85,10 +154,12 @@ def propose_councils(left, right, *, comparisons, min_score, margin, roman=False
     """
     from preclink import Pipeline
 
-    for frame in (left, right):
+    def prepare(frame):
+        if "name" not in frame and "english" in frame:
+            frame = frame.rename(columns={"english": "name"})
         if frame.index.hasnans or not frame.index.is_unique:
             raise ValueError("Supply one row per known council ID")
-        for field in ("block", "name"):
+        for field in ("block", "name", "expanded_name"):
             if (
                 frame[field].isna().any()
                 or frame[field].astype(str).str.strip().eq("").any()
@@ -96,16 +167,27 @@ def propose_councils(left, right, *, comparisons, min_score, margin, roman=False
                 raise ValueError(f"Missing {field} in council input")
         if "qualifier" not in frame:
             raise ValueError("Supply the state qualifier column")
+        if "status" in frame:
+            frame = frame[
+                frame.status.isin(["literal", "confirmed", "number", "unchanged"])
+            ]
+        names = frame.expanded_name.map(lambda s: canonical_sections(s, roman=roman))
+        return frame.assign(
+            key=names.map(spelling_key),
+            sections=[section_numbers(s, roman=False) for s in names],
+            letters=[protected_letters(s) for s in names],
+        )
+
     if not (0 < min_score <= 1 and 0 < margin <= 1):
         raise ValueError("Require a positive score and margin no greater than one")
     # Mutual unique winners already form a one-to-one assignment.
     result = (
         Pipeline()
-        .block(on="block")
+        .block(on=["block", "sections", "letters", "qualifier"])
         .score(comparisons)
         .filter(min_score=min_score, margin=margin, reciprocal=True)
         .decide(method="greedy")
         .build()
-        .link(left, right)
+        .link(prepare(left), prepare(right))
     )
     return check_council_pairs(result.matches, roman=roman)

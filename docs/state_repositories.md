@@ -352,12 +352,16 @@ with [preclink at f2b8087](https://github.com/finite-sample/preclink/commit/f2b8
 or a release with reciprocal margins. Pin the dependency for each build.
 The module is optional. It does not rebuild or reclassify state releases.
 
-Supply one row per council per side, indexed by that source's unique ID.
-Use columns `block` (reviewed group), `name` (printed name without report
-serial numbers), `key` (local spelling key), and `qualifier` (canonical local
-distinction, empty string if none, null if unknown). Keep an unmodified copy
-of the source text. Use separate scoring fields for additional scripts.
-The following values illustrate a sensitivity check.
+Build and save the name table first using the steps below. Read the
+table with `dtype=str, keep_default_na=False`. Supply one row per council
+per side, indexed by the source ID, with the printed `english` or `name`,
+`expanded_name`, and `qualifier`. Supply a reviewed `block` key unique
+within the comparison. Keep the original ID, state, district, block and
+snapshot. The preclink wrapper generates `key` from `expanded_name`.
+Pass `spelling_key=` to apply a local spelling fold after expansion.
+Preclink groups by block, qualifier, numbers and literal letters before
+scoring. Unknown or conflicting interpretations stay out of automatic
+expansion. The following values illustrate a sensitivity check.
 
 ```python
 from preclink import StringComparison
@@ -378,7 +382,7 @@ and columns `left_index` and `right_index` to `check_council_pairs`.
 
 States own spelling variants, directions, settlement suffixes, number
 conventions and validation thresholds. Decimal digits compare across scripts.
-Enable `roman=True` only where standalone I through X designate sections.
+Enable `roman=True` only where standalone I through XX designate sections.
 For example, an initial I can abbreviate a place name. An abbreviation
 containing a printed zero can also require local review. Calibrate on local
 records before using any threshold in a release.
@@ -414,7 +418,7 @@ mkdir -p dist
 git -C ../lgd show e1042d9261256ed8d217b8c12dc76b4a35d1b6ed:data/release/lgd_gram_panchayats.parquet > dist/lgd.parquet
 PYTHONPATH=src python -m local_elections.common.council_qualifiers dist/lgd.parquet dist
 PYTHONPATH=src python -m local_elections.tools.expand_council_qualifiers \
-    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_panel.parquet
+    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_panel.parquet --register dist/lgd.parquet
 cmp dist/qualifier_expansions.csv docs/qualifier_expansions.csv
 cmp dist/qualifier_villages.csv docs/qualifier_villages.csv
 ```
@@ -438,7 +442,19 @@ cmp dist/qualifier_villages.csv docs/qualifier_villages.csv
 
 ### Comparing qualified names
 
-Use `parse_qualifiers` in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
+The command with `--register` writes `dist/council_names.csv`. Each of
+258,778 rows retains the original English and local labels, source code,
+expansion, evidence, and the actual `expanded_name` to compare. It also
+covers standalone suffixes outside parentheses. The Hindi labels चमथा-१,
+चमथा-२ and चमथा-३ corroborate Chamatha-1, Chamatha-2 and Chamatha-3.
+Only convert Roman sections automatically when the local decimal sequence
+agrees. There are 37 such records. A literal I remains distinct from II
+even where the reading is unknown. Preserve A and B in A. Kodur and
+B. Kodur. Likewise Delhi (S) and Delhi (N) cannot compete. An absent
+marker on one side requires review. A missing expansion is not permission
+to delete the marker.
+
+For another register use `name_table` in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
 with one state's rules and columns `state_code, district, block, id, english, local`.
 Supply reviewed geographic keys and one row per council per snapshot. The
 parser recognizes terminal forms with and without parentheses. An unknown,
@@ -446,7 +462,12 @@ compound or conflicting ending stays out of this comparison. The local
 column must have a local-script base and suffix. Duplicated English cannot
 supply the second reading.
 
-Run `propose_qualified(left, right, min_length=5)` on the parsed frames with
+Save one table per source and read it back with strings and empty fields
+intact. For LGD only, pass the reviewed table filtered to that register
+as `reviewed=`. Its IDs and both printed labels must agree. The SEC uses
+its own namespace. Identical numbers across registers imply no link.
+
+Run `propose_qualified(left, right, min_length=5)` on the saved rows with
 RapidFuzz 4.0.1. The state, district, block, qualifier and printed numbers
 must agree before spelling is compared. At least one base must match
 word for word. In the other script allow at most one edit to one word,

@@ -9,7 +9,11 @@ import unicodedata
 
 import pandas as pd
 
-from local_elections.common.council_linkage import section_numbers
+from local_elections.common.council_linkage import (
+    canonical_sections,
+    protected_letters,
+    section_numbers,
+)
 
 # A parenthesis inside a joint name may qualify only one settlement.
 _ENDING = re.compile(r"([^(),/;+]+?)(?:\s*\(([^()]+)\)|\s+([^\s()]+))\s*\.?$")
@@ -112,6 +116,79 @@ def parse_qualifiers(frame, rules):
     return out
 
 
+def expanded_names(parsed):
+    """Materialize a source ID's expansion before computing any distances."""
+    out = parsed.copy()
+    approved = out.status.eq("confirmed")
+    labels = out.english.where(~approved, out.base_en + " " + out.expansion.fillna(""))
+    converted = []
+    numeric = []
+    for label, local in zip(labels, out.local.fillna(""), strict=True):
+        numbers = section_numbers(label, roman=True)
+        confirmed = numbers != section_numbers(
+            label, roman=False
+        ) and numbers == section_numbers(local, roman=False)
+        numeric.append(confirmed)
+        converted.append(canonical_sections(label, roman=confirmed))
+    out["expanded_name"] = converted
+    out["numeric_evidence"] = numeric
+    return out
+
+
+def name_table(frame, rules, *, reviewed=None):
+    """Build one expansion row per source ID. Reviewed overrides are LGD only."""
+    if not frame.id.is_unique or frame.id.isna().any():
+        raise ValueError("Expected a unique ID for each council in one register")
+    frame = frame.reset_index(drop=True)
+    out = parentheticals(frame)
+    for field in ["base_en", "base_local", "qualifier", "expansion"]:
+        out[field] = ""
+    out["status"] = "unresolved"
+    for state, vocab in rules.groupby("state_code"):
+        subset = frame[frame.state_code.astype(str).eq(str(state))]
+        if not subset.empty:
+            parsed = parse_qualifiers(subset, vocab)
+            for field in ["base_en", "base_local", "qualifier", "expansion", "status"]:
+                out.loc[subset.index, field] = parsed[field].fillna("")
+    if reviewed is not None:
+        checks = reviewed.rename(columns={"lgd_gp_code": "id"}).set_index("id")
+        if not checks.index.is_unique:
+            raise ValueError("Repeated reviewed LGD code")
+        if not checks.index.isin(out.id).all():
+            raise ValueError("An LGD expansion has no corresponding source ID")
+        dated = out.id.isin(checks.index)
+        anchors = checks.loc[out.loc[dated, "id"]].set_axis(out.index[dated])
+        for col in ["english", "local"]:
+            if not anchors[col].fillna("").eq(out.loc[dated, col].fillna("")).all():
+                raise ValueError("Printed LGD name changed since the expansion review")
+        out.loc[dated, "status"] = anchors.status
+        out.loc[dated, "expansion"] = anchors.expansion.fillna("")
+        individual = anchors.index[anchors.status.eq("local_and_village")]
+        for field, label in (("base_en", "english"), ("base_local", "local")):
+            out.loc[individual, field] = anchors.loc[individual, label].map(
+                lambda text: _split(text)[0]
+            )
+        out.loc[individual, "qualifier"] = anchors.loc[
+            individual, "expansion"
+        ].str.casefold()
+        out.loc[out.expansion.eq(""), "qualifier"] = ""
+    out["evidence"] = out.status.replace({"confirmed": "state_rule"})
+    out.loc[out.status.isin(["local_label", "local_and_village"]), "status"] = (
+        "confirmed"
+    )
+    out = expanded_names(out)
+    bare = out.status.eq("unresolved")
+    tagged = out.english.str.contains(r"[()]") | out.english.map(
+        lambda x: bool(protected_letters(x))
+    )
+    out.loc[bare & ~tagged, "status"] = "unchanged"
+    out.loc[bare & tagged, "status"] = "literal"
+    out.loc[bare, "evidence"] = "as_printed"
+    out.loc[out.numeric_evidence & bare, "status"] = "number"
+    out.loc[out.numeric_evidence & bare, "evidence"] = "local_digits"
+    return out
+
+
 def base_words(value):
     # Preserve vowel signs in the comparison, without counting them as letters.
     text = unicodedata.normalize("NFC", value.casefold())
@@ -145,7 +222,9 @@ def qualified_bases(parsed, *, roman=False):
     """Keep confirmed bases and protect sections before choosing a nearest name."""
     out = parsed.loc[parsed.status.eq("confirmed")].copy()
     for suffix in ("en", "local"):
-        base = out["base_" + suffix]
+        base = out.expanded_name if suffix == "en" else out.base_local
+        base = base.map(lambda text: canonical_sections(text, roman=roman))
+        out["letters_" + suffix] = base.map(protected_letters)
         out["key_" + suffix] = base.map(base_words)
         out["numbers_" + suffix] = base.map(
             lambda name: section_numbers(name, roman=roman)
@@ -169,6 +248,8 @@ def propose_qualified(left, right, *, min_length, roman=False):
         "qualifier",
         "numbers_en",
         "numbers_local",
+        "letters_en",
+        "letters_local",
     ]
     scripts = ["key_en", "key_local"]
 

@@ -4,6 +4,7 @@ import pandas as pd
 import pytest
 
 from local_elections.common.council_qualifiers import (
+    name_table,
     parentheticals,
     parse_qualifiers,
     propose_qualified,
@@ -27,7 +28,7 @@ def directions():
 
 def bihar(rows):
     data = pd.DataFrame(rows, columns=["id", "english", "local"])
-    return parse_qualifiers(
+    return name_table(
         data.assign(state_code=10, district=207, block=1872), directions()
     )
 
@@ -149,3 +150,34 @@ def test_local_label_and_village_must_not_be_interchangeable():
     assert accepted.expansion.tolist() == ["North", "Naik", ""]
     with pytest.raises(ValueError, match="changed evidence"):
         expand(labels, rules, maps.iloc[1:], reviewed)
+
+
+def test_saved_expansions_drive_matching(tmp_path):
+    from local_elections.common.council_qualifiers import name_table
+
+    labels = pd.DataFrame(
+        {
+            "id": [94248, 94249, 94250, 181412],
+            "english": ["Chamatha-I", "Chamatha-Ii", "Chamatha-Iii", "Chikhali (E)"],
+            "local": ["चमथा-१", "चमथा-२", "चमथा-३", "चिखली ई"],
+            "state_code": [10, 10, 10, 27],
+        }
+    )
+    table = name_table(labels.astype({"english": "string[pyarrow]"}), directions())
+    assert table.expanded_name.tolist() == [
+        "Chamatha-1",
+        "Chamatha-2",
+        "Chamatha-3",
+        "Chikhali (E)",
+    ]
+    assert table.numeric_evidence.tolist() == [True, True, True, False]
+    assert table.english.tolist() == labels.english.tolist()
+    path = tmp_path / "councils.csv"
+    bihar([(1, "Indrukh E.", "इन्दरुख पूर्वी")]).to_csv(path, index=False)
+    saved = pd.read_csv(path, dtype=str, keep_default_na=False)
+    target = bihar([(97578, "Indrukh(East)", "इन्दरुख (पूर्वी)")]).astype(str)
+    assert saved.expanded_name.item() == "Indrukh East"
+    assert len(propose_qualified(saved, target, min_length=5)) == 1
+    assert propose_qualified(
+        saved.assign(expanded_name="Different East"), target, min_length=5
+    ).empty

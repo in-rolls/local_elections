@@ -93,3 +93,21 @@ def test_review_existing_up_number_conflict():
         ]
     )
     assert check_council_pairs(pair).decision.item() == "conflict"
+
+
+@pytest.mark.parametrize(
+    ("left", "right", "decision"),
+    [
+        ("A. Kodur", "B. Kodur", "conflict"),
+        ("Const (a)", "Const (b)", "conflict"),
+        ("Delhi (s)", "Delhi (N)", "conflict"),
+        ("Delhi (N)", "Delhi", "review"),
+        ("Chamatha-I", "Chamatha-II", "conflict"),
+        ("Sippi-XIII", "Sippi-XIV", "conflict"),
+        ("Sippi-XIV", "Sippi-१४", "candidate"),
+        ("Chamatha-Ⅰ", "Chamatha-1", "candidate"),
+    ],
+)
+def test_exact_designators(left, right, decision):
+    pair = proposals().iloc[:1].assign(name_left=left, name_right=right)
+    assert check_council_pairs(pair, roman=True).decision.item() == decision
