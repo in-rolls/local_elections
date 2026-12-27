@@ -1,0 +1,102 @@
+state,left_id,right_id,source,left_before,right_before,left_after,right_after,collision,used_other_endpoint,year,right_year,before,after
+Haryana,68f55f23a2ae,af89273e5e6c,election,DHANANA-1,Dhanana I,DHANANA-1,Dhanana 1,False,False,2000,2005,number_review,same
+Haryana,7996af61ffb4,1062ccb89bce,election,JHINVREHRI -1,Jhivarheri-I,JHINVREHRI -1,Jhivarheri 1,False,False,2000,2005,number_review,other
+Haryana,217bc6c7f372,bbb15795a4e2,election,JHINVERHERHI - 2,Jhivarheri-II,JHINVERHERHI - 2,Jhivarheri 2,False,False,2000,2005,number_review,other
+Haryana,3d89b2e847bb,30c8e3f7d41c,election,JALALPUR-II,JALLPUR II,JALALPUR 2,JALLPUR II,False,False,2000,2005,one_edit,number_review
+Haryana,094eb95455af,c529a6eddd93,election,JALALPUR-I,JALAPUR - I,JALALPUR 1,JALAPUR - I,False,False,2000,2005,one_edit,number_review
+Haryana,7c147b4f6eb0,9bea14465bd6,election,MANAKPUR - 1,Manakpur-I,MANAKPUR - 1,Manakpur 1,False,False,2000,2005,number_review,same
+Haryana,56dfe3ab90fd,9875e3015531,election,MANAK PUR-2,Manakpur -Ii,MANAK PUR-2,Manakpur 2,False,False,2000,2005,number_review,other
+Haryana,bec540cf6428,f34f42dda839,election,KARERA KHURD-I,Karhera Khurd-1,KARERA KHURD 1,Karhera Khurd-1,False,False,2000,2005,number_review,one_edit
+Haryana,6a7ca287fddf,7d61bc25367b,election,KARERA KHURD-II,Karhera Khurd-Ii,KARERA KHURD 2,Karhera Khurd 2,False,False,2000,2005,one_edit,one_edit
+Haryana,304c9b17d1ad,1767691b6dba,election,Rahroda Kl.,Rahroda Kalan,Rahroda Kalan,Rahroda Kalan,False,True,2005,2010,other,same
+Haryana,af89273e5e6c,f5a6936133b8,election,Dhanana I,Dhanana I,Dhanana 1,Dhanana 1,False,False,2005,2010,same,same
+Haryana,e38969f10536,8f8563bbff87,election,Dhanana-II,Dhanana ii,Dhanana 2,Dhanana 2,False,False,2005,2010,same,same
+Haryana,be575143808a,91edd3748946,election,Dhanana-III,Dhanana III,Dhanana 3,Dhanana 3,False,False,2005,2010,same,same
+Haryana,ffd5bf995e33,4debaa35f331,election,Bamla,Bamla I,Bamla,Bamla 1,False,False,2005,2010,marker_review,number_review
+Haryana,33a0e800feda,42f5d4fc9cd8,election,Bamla II,Bamla ii,Bamla II,Bamla 2,False,False,2005,2010,same,asymmetric_expansion
+Haryana,ec487a34bfd4,ac484f578e88,election,Kairu (K),Kairu-I,Kairu (K),Kairu 1,False,False,2005,2010,marker_review,number_review
+Haryana,3b75f5b9181c,aa9b8d8100be,election,Kairu (Kh),Kairu-Ii,Kairu (Kh),Kairu 2,False,False,2005,2010,marker_review,number_review
+Haryana,e495177f35a6,df1ab123364e,election,Mahmadpur Rohi-1,MohmadPur Rohi I,Mahmadpur Rohi-1,MohmadPur Rohi 1,False,False,2005,2010,number_review,one_edit
+Haryana,b55fc03e66c9,bd9424a0ab0a,election,Mahmadpur Rohi-II,MohmadPur Rohi II,Mahmadpur Rohi 2,MohmadPur Rohi 2,False,False,2005,2010,one_edit,one_edit
+Haryana,1062ccb89bce,d7908ef734e5,election,Jhivarheri-I,Jhinwheri-1,Jhivarheri 1,Jhinwheri-1,False,False,2005,2010,number_review,other
+Haryana,bbb15795a4e2,74339e9b68a8,election,Jhivarheri-II,Jhinwheri-2,Jhivarheri 2,Jhinwheri-2,False,False,2005,2010,number_review,other
+Haryana,30c8e3f7d41c,eed3aad12ac7,election,JALLPUR II,Jallalpur-Ii,JALLPUR II,Jallalpur 2,False,False,2005,2010,other,number_review
+Haryana,a1f94c557de9,0052fce519b4,election,SISANA-I,Sisana,SISANA 1,Sisana,False,False,2005,2010,marker_review,number_review
+Haryana,c9eb3cfa7744,3086a6274d62,election,SISANA-II,Sisana 2,SISANA 2,Sisana 2,False,False,2005,2010,number_review,same
+Haryana,9bea14465bd6,c69eea62aae9,election,Manakpur-I,Manakpur-1,Manakpur 1,Manakpur-1,False,False,2005,2010,number_review,same
+Haryana,f34f42dda839,747abae8db6b,election,Karhera Khurd-1,Karera Khurd-I,Karhera Khurd-1,Karera Khurd 1,False,False,2005,2010,number_review,one_edit
+Haryana,7d61bc25367b,c8b4c2ff818b,election,Karhera Khurd-Ii,Karera Khurd- Ii,Karhera Khurd 2,Karera Khurd 2,False,False,2005,2010,one_edit,one_edit
+Haryana,f5a6936133b8,bd3dd1e35c57,election,Dhanana I,Dhanana -I,Dhanana 1,Dhanana 1,False,False,2010,2016,same,same
+Haryana,8f8563bbff87,9d7e75c9ce40,election,Dhanana ii,Dhanana -II,Dhanana 2,Dhanana 2,False,False,2010,2016,same,same
+Haryana,91edd3748946,b41d364784af,election,Dhanana III,Dhanana -III,Dhanana 3,Dhanana 3,False,False,2010,2016,same,same
+Haryana,4debaa35f331,fab7595c8d82,election,Bamla I,Bamla - I,Bamla 1,Bamla 1,False,False,2010,2016,same,same
+Haryana,42f5d4fc9cd8,197c5bc0ab49,election,Bamla ii,Bamla -II,Bamla 2,Bamla 2,False,False,2010,2016,same,same
+Haryana,aa9b8d8100be,6ef491403bc1,election,Kairu-Ii,Kairu-2,Kairu 2,Kairu-2,False,False,2010,2016,number_review,same
+Haryana,df1ab123364e,cbcb46163d34,election,MohmadPur Rohi I,Mohmadpur Rohi-1,MohmadPur Rohi 1,Mohmadpur Rohi-1,False,False,2010,2016,number_review,same
+Haryana,bd9424a0ab0a,385bf5e17e90,election,MohmadPur Rohi II,Mohmmadpur Rohi 2,MohmadPur Rohi 2,Mohmmadpur Rohi 2,False,False,2010,2016,number_review,one_edit
+Haryana,eed3aad12ac7,376c8afc4783,election,Jallalpur-Ii,Jalajpur-2,Jallalpur 2,Jalajpur-2,False,False,2010,2016,number_review,other
+Haryana,747abae8db6b,a8c4ac667177,election,Karera Khurd-I,Karera Khurd-1,Karera Khurd 1,Karera Khurd-1,False,False,2010,2016,number_review,same
+Haryana,c8b4c2ff818b,173cade736f6,election,Karera Khurd- Ii,Karera Khurd-2,Karera Khurd 2,Karera Khurd-2,False,False,2010,2016,number_review,same
+Haryana,bd3dd1e35c57,989843721cb4,election,Dhanana -I,Dhanana-I,Dhanana 1,Dhanana 1,False,False,2016,2022,same,same
+Haryana,9d7e75c9ce40,4710f73786d6,election,Dhanana -II,Dhanana-II,Dhanana 2,Dhanana 2,False,False,2016,2022,same,same
+Haryana,b41d364784af,80c800e80b93,election,Dhanana -III,Dhanana-III,Dhanana 3,Dhanana 3,False,False,2016,2022,same,same
+Haryana,fab7595c8d82,8c99b886d255,election,Bamla - I,Bamla-I,Bamla 1,Bamla 1,False,False,2016,2022,same,same
+Haryana,197c5bc0ab49,543974a55d18,election,Bamla -II,Bamla-II,Bamla 2,Bamla 2,False,False,2016,2022,same,same
+Haryana,0a0359171e0f,fa5b1d5d5f80,election,Bighar I,Bighar I,Bighar 1,Bighar 1,False,False,2016,2022,same,same
+Haryana,74407e871ac3,ca38c6f68ebf,election,Bighar II,Bighar Ii,Bighar 2,Bighar 2,False,False,2016,2022,same,same
+Haryana,2d7e557757c3,f362395a5e0a,election,Juan-2,Juan-Ii,Juan-2,Juan 2,False,False,2016,2022,number_review,same
+Jharkhand,1457be5364b6,d2c610455229,election,लीलातरी-II,लीलातरी-II,लीलातरी 2,लीलातरी 2,False,False,2015,2022,same,same
+Jharkhand,0cb538d39600,82bf7b432a0f,election,लीलातरी-I,लीलातरी-I,लीलातरी 1,लीलातरी 1,False,False,2015,2022,same,same
+Rajasthan,d2d71422efdb,07a3d4432b76,election,DAULATPURA - I,DAULATPURA - I,DAULATPURA 1,DAULATPURA 1,False,False,2010,2015,same,same
+Rajasthan,b2c82852b0c3,332630e2f90d,election,DAULATPURA - II,DAULATPURA - II,DAULATPURA 2,DAULATPURA 2,False,False,2010,2015,same,same
+Uttarakhand,c985b8e0f2e7,a9f646911763,election,5-मजेड़ातल्ला,मजेडा त0,5-मजेड़ातल्ला,मजेडा तल्ला,False,False,2014,2019,number_review,number_review
+Uttarakhand,a0ca5ce09dbe,b66e3420bd3e,election,66-किनाथ म०,किनाथ म0,66-किनाथ म०,किनाथ मल्ला,False,False,2014,2019,number_review,number_review
+Uttarakhand,fc21dadf2481,4a81b1d76e08,election,84-नलाई म०,नलाई म0,84-नलाई म०,नलाई मल्ली,False,False,2014,2019,number_review,number_review
+Uttarakhand,ebcee6c9caa6,9f5536c3648a,election,27-खनेता त०,खनेता त0,27-खनेता त०,खनेता तल्ला,False,False,2014,2019,number_review,number_review
+Uttarakhand,707f71c3f132,118d427c9f25,election,51-ग्वीन म०,ग्वीन म0,51-ग्वीन म०,ग्वीन मल्ला,False,False,2014,2019,number_review,number_review
+Uttarakhand,7592420f5918,5a6f7bf87bd2,election,97-सीली त०,सीली म0,97-सीली त०,सीली मल्ली,False,False,2014,2019,number_review,number_review
+Andhra Pradesh,430c6cb278b9,208268,lgd,Devarayapalli - Bil -Ii,Devarayapalli Bit-Ii,Devarayapalli - Bil -Ii,Devarayapalli Bit-2,False,False,2020,2026,other,number_review
+Andhra Pradesh,afd36ebad498,198755,lgd,Madhavaram 1,Madhavaram -I,Madhavaram 1,Madhavaram -1,False,False,2020,2026,number_review,same
+Bihar,df1f0d4daa8d,97558,lgd,करहरिया पू0,करहरिया (दक्षिण),करहरिया पूर्वी,करहरिया (दक्षिण),True,False,2006,2026,number_review,marker_review
+Bihar,05b757efa9ee,94436,lgd,07 - MATIHANI-2,Matihani - I,07 - MATIHANI-2,Matihani - 1,False,False,2016,2026,number_review,number_review
+Haryana,6a7ca287fddf,33381,lgd,KARERA KHURD-II,Karera Khurd-Ii,KARERA KHURD 2,Karera Khurd 2,False,False,2000,2026,same,same
+Haryana,bec540cf6428,33380,lgd,KARERA KHURD-I,Karera Khurd-I,KARERA KHURD 1,Karera Khurd 1,False,False,2000,2026,same,same
+Haryana,094eb95455af,31879,lgd,JALALPUR-I,Jalalpur-I,JALALPUR 1,Jalalpur 1,False,False,2000,2026,same,same
+Haryana,3d89b2e847bb,31880,lgd,JALALPUR-II,Jalalpur-Ii,JALALPUR 2,Jalalpur 2,False,False,2000,2026,same,same
+Haryana,7d61bc25367b,33381,lgd,Karhera Khurd-Ii,Karera Khurd-Ii,Karhera Khurd 2,Karera Khurd 2,False,False,2005,2026,one_edit,one_edit
+Haryana,9bea14465bd6,33340,lgd,Manakpur-I,Manakpur 1,Manakpur 1,Manakpur 1,False,False,2005,2026,number_review,same
+Haryana,a1f94c557de9,32998,lgd,SISANA-I,Sisana-I,SISANA 1,Sisana 1,False,False,2005,2026,same,same
+Haryana,c9eb3cfa7744,32999,lgd,SISANA-II,Sisana-Ii,SISANA 2,Sisana 2,False,False,2005,2026,same,same
+Haryana,30c8e3f7d41c,31880,lgd,JALLPUR II,Jalalpur-Ii,JALLPUR II,Jalalpur 2,False,False,2005,2026,one_edit,number_review
+Haryana,9875e3015531,33340,lgd,Manakpur -Ii,Manakpur 1,Manakpur 2,Manakpur 1,False,False,2005,2026,number_review,number_review
+Haryana,c529a6eddd93,31879,lgd,JALAPUR - I,Jalalpur-I,JALAPUR - I,Jalalpur 1,False,False,2005,2026,one_edit,number_review
+Haryana,747abae8db6b,33380,lgd,Karera Khurd-I,Karera Khurd-I,Karera Khurd 1,Karera Khurd 1,False,False,2010,2026,same,same
+Haryana,aa9b8d8100be,28495,lgd,Kairu-Ii,Kairu-Ii,Kairu 2,Kairu 2,False,False,2010,2026,same,same
+Haryana,c8b4c2ff818b,33381,lgd,Karera Khurd- Ii,Karera Khurd-Ii,Karera Khurd 2,Karera Khurd 2,False,False,2010,2026,same,same
+Haryana,ac484f578e88,28495,lgd,Kairu-I,Kairu-Ii,Kairu 1,Kairu 2,False,False,2010,2026,marker_review,number_review
+Haryana,eed3aad12ac7,31880,lgd,Jallalpur-Ii,Jalalpur-Ii,Jallalpur 2,Jalalpur 2,False,False,2010,2026,one_edit,one_edit
+Haryana,0a0359171e0f,265524,lgd,Bighar I,Bighar I,Bighar 1,Bighar 1,False,False,2016,2026,same,same
+Haryana,34e7fdd417ed,31879,lgd,Jalalpur-1,Jalalpur-I,Jalalpur-1,Jalalpur 1,False,False,2016,2026,number_review,same
+Haryana,6ef491403bc1,28495,lgd,Kairu-2,Kairu-Ii,Kairu-2,Kairu 2,False,False,2016,2026,number_review,same
+Haryana,74407e871ac3,265525,lgd,Bighar II,Bighar II,Bighar 2,Bighar 2,False,False,2016,2026,same,same
+Haryana,ca38c6f68ebf,265525,lgd,Bighar Ii,Bighar II,Bighar 2,Bighar 2,False,False,2022,2026,same,same
+Haryana,f362395a5e0a,33119,lgd,Juan-Ii,Juan-Ii,Juan 2,Juan 2,False,False,2022,2026,same,same
+Haryana,fa5b1d5d5f80,265524,lgd,Bighar I,Bighar I,Bighar 1,Bighar 1,False,False,2022,2026,same,same
+Jammu & Kashmir,20f8cf053132,239757,lgd,Jatwal-IV,Jatwal,Jatwal 4,Jatwal,False,False,2016,2026,marker_review,number_review
+Jammu & Kashmir,3a81ff4fd401,239753,lgd,Ghagwal-III,Ghagwal,Ghagwal 3,Ghagwal,False,False,2016,2026,marker_review,number_review
+Jammu & Kashmir,46598d2ff2f4,239767,lgd,Sangwali-II,Sangwali,Sangwali 2,Sangwali,False,False,2016,2026,marker_review,number_review
+Jammu & Kashmir,5f35d2517895,240442,lgd,Rehmbal Lower,Rehmbal Lower I,Rehmbal Lower,Rehmbal Lower 1,False,False,2016,2026,marker_review,number_review
+Jammu & Kashmir,a01ca395ba1d,239763,lgd,Patyari Kattlian-II,Patyari Katal,Patyari Kattlian 2,Patyari Katal,False,False,2016,2026,marker_review,number_review
+Jammu & Kashmir,4a4098297124,7107,lgd,Pochal-A-1,Pochhal-A-I,Pochal-A-1,Pochhal-A 1,False,False,2016,2026,number_review,one_edit
+Jammu & Kashmir,e4e8f875e4fb,7108,lgd,Pochal-B-1,Pochhal-B-I,Pochal-B-1,Pochhal-B 1,False,False,2016,2026,number_review,one_edit
+Telangana,248db8242a6b,281480,lgd,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,44e82e8f0df3,281054,lgd,Garkampet-I,Garkampet - I,Garkampet-I,Garkampet - 1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,8f0e449b8487,278563,lgd,Gokhul (T),Gokul (T),Gokhul (T),Gokul Thanda,False,False,2019,2026,one_edit,marker_review
+Telangana,9eb5ba257697,281482,lgd,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,0d7aa8056f4f,278563,lgd,Gokhul (T),Gokul (T),Gokhul (T),Gokul Thanda,False,False,2025,2026,one_edit,marker_review
+Telangana,5c523815f41f,281054,lgd,GARKAMPET -I,Garkampet - I,GARKAMPET -I,Garkampet - 1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,85abc64f1ac7,281480,lgd,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,b2dd26fc7319,281482,lgd,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,fdf9f913adf0,278561,lgd,Sajja Nayak Thanda,Sajja Nayak T,Sajja Nayak Thanda,Sajja Nayak Thanda,False,False,2025,2026,marker_review,same
+Uttarakhand,9f5536c3648a,24919,lgd,खनेता त0,Khaneta Talla,खनेता तल्ला,Khaneta Talla,False,False,2019,2026,different_scripts,different_scripts
+Uttarakhand,a9f646911763,24656,lgd,मजेडा त0,Manjeda Talla,मजेडा तल्ला,Manjeda Talla,False,False,2019,2026,different_scripts,different_scripts

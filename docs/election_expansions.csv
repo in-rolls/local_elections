@@ -1,0 +1,199 @@
+label_id,state,year,election_type,district,block,gp_no,gram_panchayat,expanded_name,rule,support_id,support_year,support_name,collision
+049d59a334f6,Bihar,2006,,कटिहार,कटिहार,,दलन पू0,दलन पू0,unconfirmed,,,,False
+1212a12d6ba8,Bihar,2006,,कटिहार,कटिहार,,सिरनियाँ पू0,सिरनियाँ पू0,unconfirmed,,,,False
+06f1a6b5042f,Bihar,2006,,कटिहार,कटिहार,,सिरनियाॅ पू0,सिरनियाॅ पू0,unconfirmed,,,,False
+2fe6f9c73ef4,Bihar,2006,,पटना,मनेर,,किता चौहत्तर म0,किता चौहत्तर म0,unconfirmed,,,,False
+0e7cc101f148,Bihar,2006,,पूर्णिया,रूपौली,,कोयली सिमड़ा पू0,कोयली सिमड़ा पू0,unconfirmed,,,,False
+ad00cb845390,Bihar,2006,,पूर्वी चम्पारण,कोटवा,,बड़हरवा कला पू0,बड़हरवा कला पू0,unconfirmed,,,,False
+4f4c3a6fc5ed,Bihar,2006,,पूर्वी चम्पारण,ढाका,,पचरूखा म0,पचरूखा म0,unconfirmed,,,,False
+8321ded1b953,Bihar,2006,,पूर्वी चम्पारण,बंजरिया,,पचरूखा म0,पचरूखा म0,unconfirmed,,,,False
+014bbea4691c,Bihar,2006,,बेगूसराय,सा0 कमाल,,सनहा पू0,सनहा पूर्वी,printed_in_block,325d7a4078e6,2006,सनहा पूर्वी,True
+325d7a4078e6,Bihar,2006,,बेगूसराय,सा0 कमाल,,सनहा पूर्वी,सनहा पूर्वी,as_printed,,,,True
+02a97646c91c,Bihar,2006,,बेगूसराय,सा0 कमाल,,सा0 कमाल पू0,सा0 कमाल पू0,unconfirmed,,,,False
+0316649ca159,Bihar,2006,,बेगूसराय,सा0 कमाल,,सादपुर पू0,सादपुर पूर्वी,printed_in_block,e8691658acc4,2006,सादपुर पूर्वी,True
+e8691658acc4,Bihar,2006,,बेगूसराय,सा0 कमाल,,सादपुर पूर्वी,सादपुर पूर्वी,as_printed,,,,True
+df1f0d4daa8d,Bihar,2006,,मुंगेर,बरियारपुर,,करहरिया पू0,करहरिया पूर्वी,printed_in_block,090d574e5e1d,2006,करहरिया पूर्वी,True
+090d574e5e1d,Bihar,2006,,मुंगेर,बरियारपुर,,करहरिया पूर्वी,करहरिया पूर्वी,as_printed,,,,True
+28a9d3b63fcd,Bihar,2006,,मुजफ्फरपुर,कटरा,,यजुआर पू0,यजुआर पूर्वी,printed_in_block,0656722edcce,2021,यजुआर पूर्वी,False
+6a3d45b0da05,Bihar,2006,,मुजफ्फरपुर,कटरा,,यजुआर म0,यजुआर मध्य,printed_in_block,0a663875e3ef,2021,यजुआर मध्य,False
+61fe42482c76,Bihar,2001,,मुजफ्फरपुर,काँटी,,धमौली रामनाथ पू0,धमौली रामनाथ पूर्वी,printed_in_block,0ef890cf36c0,2021,धमौली रामनाथ पूर्वी,False
+b42e0d344dd8,Bihar,2006,,मुजफ्फरपुर,मोतीपुर,,बरूराज पू0,बरूराज पू0,unconfirmed,,,,False
+912094108587,Bihar,2006,,मुुंगेर,बरियारपुर,,करहरिया पू0,करहरिया पू0,unconfirmed,,,,False
+2f66df18c1d6,Bihar,2006,,लखीसराय,बड़हिया,,खुटहा पू0,खुटहा पूर्वी,printed_in_block,28317d73531d,2006,खुटहा पूर्वी,True
+28317d73531d,Bihar,2006,,लखीसराय,बड़हिया,,खुटहा पूर्वी,खुटहा पूर्वी,as_printed,,,,True
+0d3dbb3a21c5,Bihar,2021,,लखीसराय,बड़हिया,250010009,खुटहा (पू0),खुटहा (पू0),unconfirmed,,,,False
+16adc09e2d46,Bihar,2006,,लखीसराय,सूर्यगढ़ा,,सलेमपुर पू0,सलेमपुर पू0,unconfirmed,,,,False
+0a24e01977a3,Bihar,2006,,समस्तीपुर,कल्याणपुर,,सैदपुर पू0,सैदपुर पू0,unconfirmed,,,,False
+2a35622226fb,Bihar,2006,,समस्तीपुर,मो0 नगर,,कल्याणपुर बस्ती पू0,कल्याणपुर बस्ती पू0,unconfirmed,,,,False
+01b770f6e187,Bihar,2006,,समस्तीपुर,मो0 नगर,,रासपुर पतसिया पू0,रासपुर पतसिया पू0,unconfirmed,,,,False
+04ad412277cf,Bihar,2006,,समस्तीपुर,मोहिउद्दीननगर,,कल्याणपुर बस्ती पू0,कल्याणपुर बस्ती पू0,unconfirmed,,,,False
+08c1064de091,Bihar,2006,,समस्तीपुर,मोहिउद्दीननगर,,रासपुर पतसिया पू0,रासपुर पतसिया पूर्वी,printed_in_block,071890b95f99,2021,रासपुर पतसिया पूर्वी,False
+8ca614546728,Bihar,2006,,सहरसा,सौरजबाजार,,कूप पू0,कूप पू0,unconfirmed,,,,False
+0474a575a02b,Bihar,2006,,सहरसा,सौरजबाजार,,चंदौर पू0,चंदौर पू0,unconfirmed,,,,False
+69a6c725aa0b,Bihar,2006,,सहरसा,सौरजबाजार,,सहुरिया पू0,सहुरिया पू0,unconfirmed,,,,False
+1b26caaba5e6,Bihar,2006,,सुपौल,त्रिवेणीगंज,,कोरियापट्टी पू0,कोरियापट्टी पूर्व,printed_in_block,eeaf98db089d,2001,कोरियापट्टी पूर्व,False
+a8050e4559e5,Bihar,2006,,सुपौल,त्रिवेणीगंज,,मानगंज पू0,मानगंज पूर्व,printed_in_block,e858d1d27601,2001,मानगंज पूर्व,False
+9f7b0bc53601,Bihar,2006,,सुपौल,सुपौल,,हरदी पू0,हरदी पू0,unconfirmed,,,,False
+304c9b17d1ad,Haryana,2005,,Bhiwani,Badhra,,Rahroda Kl.,Rahroda Kalan,printed_in_block,02d22b4fc82a,2010,Rahroda Kalan,False
+16ee737e9d42,Haryana,2005,,Bhiwani,Bhiwani,,Dhanana I,Dhanana 1,roman_series,1bc09e6cc69e,2005,Dhanana-II,False
+1bc09e6cc69e,Haryana,2005,,Bhiwani,Bhiwani,,Dhanana-II,Dhanana 2,roman_series,16ee737e9d42,2005,Dhanana I,False
+0368d40a0ec2,Haryana,2005,,Bhiwani,Bhiwani,,Dhanana-III,Dhanana 3,roman_series,16ee737e9d42,2005,Dhanana I,False
+02b43bd880ec,Haryana,2010,,Bhiwani,Bhiwani,,Bamla I,Bamla 1,roman_series,19091fc145c3,2010,Bamla ii,False
+19091fc145c3,Haryana,2010,,Bhiwani,Bhiwani,,Bamla ii,Bamla 2,roman_series,02b43bd880ec,2010,Bamla I,False
+056083969a60,Haryana,2010,,Bhiwani,Bhiwani,,Dhanana I,Dhanana 1,roman_series,294f427998fb,2010,Dhanana ii,False
+13aae5a45934,Haryana,2010,,Bhiwani,Bhiwani,,Dhanana III,Dhanana 3,roman_series,056083969a60,2010,Dhanana I,False
+294f427998fb,Haryana,2010,,Bhiwani,Bhiwani,,Dhanana ii,Dhanana 2,roman_series,056083969a60,2010,Dhanana I,False
+10cc42ac94e5,Haryana,2016,,Bhiwani,Bhiwani,,Bamla - I,Bamla 1,roman_series,197c5bc0ab49,2016,Bamla -II,False
+197c5bc0ab49,Haryana,2016,,Bhiwani,Bhiwani,,Bamla -II,Bamla 2,roman_series,10cc42ac94e5,2016,Bamla - I,False
+0a9559177f58,Haryana,2016,,Bhiwani,Bhiwani,,Dhanana -I,Dhanana 1,roman_series,0ece4b2f94c0,2016,Dhanana -II,False
+0ece4b2f94c0,Haryana,2016,,Bhiwani,Bhiwani,,Dhanana -II,Dhanana 2,roman_series,0a9559177f58,2016,Dhanana -I,False
+05efffc1c7fc,Haryana,2016,,Bhiwani,Bhiwani,,Dhanana -III,Dhanana 3,roman_series,0a9559177f58,2016,Dhanana -I,False
+0c2c846f9e95,Haryana,2022,,Bhiwani,Bhiwani,,Bamla-I,Bamla 1,roman_series,011ada576d58,2022,Bamla-II,False
+011ada576d58,Haryana,2022,,Bhiwani,Bhiwani,,Bamla-II,Bamla 2,roman_series,0c2c846f9e95,2022,Bamla-I,False
+031af04b5d31,Haryana,2022,,Bhiwani,Bhiwani,,Dhanana-I,Dhanana 1,roman_series,0850c3a7608a,2022,Dhanana-II,False
+0850c3a7608a,Haryana,2022,,Bhiwani,Bhiwani,,Dhanana-II,Dhanana 2,roman_series,031af04b5d31,2022,Dhanana-I,False
+0eba1d175530,Haryana,2022,,Bhiwani,Bhiwani,,Dhanana-III,Dhanana 3,roman_series,031af04b5d31,2022,Dhanana-I,False
+2d3624b0c3ac,Haryana,2005,,Bhiwani,Kairu,,Kairu (Kh),Kairu (Kh),unconfirmed,,,,False
+0a892dd7f5ee,Haryana,2010,,Bhiwani,Kairu,,Kairu-I,Kairu 1,roman_series,09aea794ca61,2010,Kairu-Ii,False
+09aea794ca61,Haryana,2010,,Bhiwani,Kairu,,Kairu-Ii,Kairu 2,roman_series,0a892dd7f5ee,2010,Kairu-I,False
+1296e1a44db9,Haryana,2005,,Fatehabad,Fatehabad,,Mahmadpur Rohi-II,Mahmadpur Rohi 2,roman_series,2e883274d252,2005,Mahmadpur Rohi-1,False
+4bbfd50d7f6a,Haryana,2010,,Fatehabad,Fatehabad,,MohmadPur Rohi I,MohmadPur Rohi 1,roman_series,04c3a0cf23dc,2010,MohmadPur Rohi II,False
+04c3a0cf23dc,Haryana,2010,,Fatehabad,Fatehabad,,MohmadPur Rohi II,MohmadPur Rohi 2,roman_series,4bbfd50d7f6a,2010,MohmadPur Rohi I,False
+0a0359171e0f,Haryana,2016,,Fatehabad,Fatehabad,,Bighar I,Bighar 1,roman_series,4217d46f7333,2016,Bighar II,False
+4217d46f7333,Haryana,2016,,Fatehabad,Fatehabad,,Bighar II,Bighar 2,roman_series,0a0359171e0f,2016,Bighar I,False
+0101ee346d2f,Haryana,2022,,Fatehabad,Fatehabad,,Bighar I,Bighar 1,roman_series,0e3da3aaa8fa,2022,Bighar Ii,False
+0e3da3aaa8fa,Haryana,2022,,Fatehabad,Fatehabad,,Bighar Ii,Bighar 2,roman_series,0101ee346d2f,2022,Bighar I,False
+1062ccb89bce,Haryana,2005,,Kurukshetra,Thanesar,,Jhivarheri-I,Jhivarheri 1,roman_series,2c768369f2e5,2005,Jhivarheri-II,False
+2c768369f2e5,Haryana,2005,,Kurukshetra,Thanesar,,Jhivarheri-II,Jhivarheri 2,roman_series,1062ccb89bce,2005,Jhivarheri-I,False
+094eb95455af,Haryana,2000,,Panipat,Bapoli,,JALALPUR-I,JALALPUR 1,roman_series,112331448003,2000,JALALPUR-II,False
+112331448003,Haryana,2000,,Panipat,Bapoli,,JALALPUR-II,JALALPUR 2,roman_series,094eb95455af,2000,JALALPUR-I,False
+0c6316e02822,Haryana,2010,,Panipat,Bapoli,,Jallalpur-Ii,Jallalpur 2,roman_series,10b6c8d16898,2010,Jallalpur-1,False
+063828610e2f,Haryana,2005,,Sonipat,Kharkhoda,,SISANA-I,SISANA 1,roman_series,039a08b14881,2005,SISANA-II,False
+039a08b14881,Haryana,2005,,Sonipat,Kharkhoda,,SISANA-II,SISANA 2,roman_series,063828610e2f,2005,SISANA-I,False
+037425e4a6ce,Haryana,2022,,Sonipat,Sonipat,,Juan-Ii,Juan 2,roman_series,006f6af43421,2022,Juan-1,False
+1c1843862ea1,Haryana,2005,,Yamuna Nagar,Chhachhrauli,,Manakpur -Ii,Manakpur 2,roman_series,01f35bb2b2e2,2005,Manakpur-I,False
+01f35bb2b2e2,Haryana,2005,,Yamuna Nagar,Chhachhrauli,,Manakpur-I,Manakpur 1,roman_series,1c1843862ea1,2005,Manakpur -Ii,False
+21012703428c,Haryana,2010,,Yamuna Nagar,Jagadhari,,Karera Khurd- Ii,Karera Khurd 2,roman_series,0647b47fb6a6,2010,Karera Khurd-I,False
+0647b47fb6a6,Haryana,2010,,Yamuna Nagar,Jagadhari,,Karera Khurd-I,Karera Khurd 1,roman_series,21012703428c,2010,Karera Khurd- Ii,False
+26fb033b69af,Haryana,2000,,Yamuna Nagar,Jagadheri,,KARERA KHURD-I,KARERA KHURD 1,roman_series,2e974e07bd53,2000,KARERA KHURD-II,False
+2e974e07bd53,Haryana,2000,,Yamuna Nagar,Jagadheri,,KARERA KHURD-II,KARERA KHURD 2,roman_series,26fb033b69af,2000,KARERA KHURD-I,False
+0cd7642a2dc7,Haryana,2005,,Yamuna Nagar,Jagadhri,,Karhera Khurd-Ii,Karhera Khurd 2,roman_series,5fdd53968714,2005,Karhera Khurd-1,False
+5c42e48159ef,Jammu & Kashmir,2010,,Kishtwar,Kishtwar,,B-Town-I,B-Town 1,roman_series,0db87a069917,2010,B-Town-II,False
+0db87a069917,Jammu & Kashmir,2010,,Kishtwar,Kishtwar,,B-Town-II,B-Town 2,roman_series,5c42e48159ef,2010,B-Town-I,False
+24907145316d,Jammu & Kashmir,2016,,Kishtwar,Kishtwar,1,BT-I,BT 1,roman_series,22485ed9fc78,2016,BT-II,False
+22485ed9fc78,Jammu & Kashmir,2016,,Kishtwar,Kishtwar,2,BT-II,BT 2,roman_series,24907145316d,2016,BT-I,False
+3a365f94b212,Jammu & Kashmir,2018,,Kupwara,Drugmulla,,Maidan Chogal I,Maidan Chogal 1,roman_series,0c53c3fb275b,2018,Maidan Chogal II,False
+0c53c3fb275b,Jammu & Kashmir,2018,,Kupwara,Drugmulla,,Maidan Chogal II,Maidan Chogal 2,roman_series,3a365f94b212,2018,Maidan Chogal I,False
+4dbeeca3fd4e,Jammu & Kashmir,2016,,Samba,2. Ghagwal,1. Ghagwal,Ghagwal-I,Ghagwal 1,roman_series,3eddeceed0f7,2016,Ghagwal-II,False
+3eddeceed0f7,Jammu & Kashmir,2016,,Samba,2. Ghagwal,2,Ghagwal-II,Ghagwal 2,roman_series,4dbeeca3fd4e,2016,Ghagwal-I,False
+3a81ff4fd401,Jammu & Kashmir,2016,,Samba,2. Ghagwal,3,Ghagwal-III,Ghagwal 3,roman_series,4dbeeca3fd4e,2016,Ghagwal-I,False
+61e3dad3e2f2,Jammu & Kashmir,2016,,Samba,2. Ghagwal,4,Jasath-I,Jasath 1,roman_series,4094dafaa85e,2016,Jasath-II,False
+4094dafaa85e,Jammu & Kashmir,2016,,Samba,2. Ghagwal,5,Jasath-II,Jasath 2,roman_series,61e3dad3e2f2,2016,Jasath-I,False
+5b04b2632ea2,Jammu & Kashmir,2016,,Samba,2. Ghagwal,6,Jasath-III,Jasath 3,roman_series,61e3dad3e2f2,2016,Jasath-I,False
+91cc0dd9450d,Jammu & Kashmir,2016,,Samba,2. Ghagwal,7,Randwal-I,Randwal 1,roman_series,352a89a998ef,2016,Randwal-II,False
+352a89a998ef,Jammu & Kashmir,2016,,Samba,2. Ghagwal,8,Randwal-II,Randwal 2,roman_series,91cc0dd9450d,2016,Randwal-I,False
+0e486063c6d9,Jammu & Kashmir,2016,,Samba,Ghagwal,7,Chann Matloni-I,Chann Matloni 1,roman_series,cf3c8ee1fd55,2016,Chann Matloni-II,False
+cf3c8ee1fd55,Jammu & Kashmir,2016,,Samba,Ghagwal,8,Chann Matloni-II,Chann Matloni 2,roman_series,0e486063c6d9,2016,Chann Matloni-I,False
+c130087e4668,Jammu & Kashmir,2016,,Samba,Ghagwal,3,Gurha Jattan-I,Gurha Jattan 1,roman_series,782c7c487f87,2016,Gurha Jattan-II,False
+782c7c487f87,Jammu & Kashmir,2016,,Samba,Ghagwal,4,Gurha Jattan-II,Gurha Jattan 2,roman_series,c130087e4668,2016,Gurha Jattan-I,False
+9399fde93496,Jammu & Kashmir,2016,,Samba,Ghagwal,5,Gurha Jattan-III,Gurha Jattan 3,roman_series,c130087e4668,2016,Gurha Jattan-I,False
+1a9eb01b3b8d,Jammu & Kashmir,2016,,Samba,Ghagwal,6,Gurha Jattan-IV,Gurha Jattan 4,roman_series,c130087e4668,2016,Gurha Jattan-I,False
+0e2b03e193e5,Jammu & Kashmir,2016,,Samba,Ghagwal,3. Jatwal,Jatwal-I,Jatwal 1,roman_series,c6df25b93d83,2016,Jatwal-II,False
+c6df25b93d83,Jammu & Kashmir,2016,,Samba,Ghagwal,2,Jatwal-II,Jatwal 2,roman_series,0e2b03e193e5,2016,Jatwal-I,False
+2fbcbd22c347,Jammu & Kashmir,2016,,Samba,Ghagwal,3,Jatwal-III,Jatwal 3,roman_series,0e2b03e193e5,2016,Jatwal-I,False
+20f8cf053132,Jammu & Kashmir,2016,,Samba,Ghagwal,4,Jatwal-IV,Jatwal 4,roman_series,0e2b03e193e5,2016,Jatwal-I,False
+5515618f7117,Jammu & Kashmir,2016,,Samba,Ghagwal,6. Patyari Kattlian,Patyari Kattlian-I,Patyari Kattlian 1,roman_series,a01ca395ba1d,2016,Patyari Kattlian-II,False
+a01ca395ba1d,Jammu & Kashmir,2016,,Samba,Ghagwal,2,Patyari Kattlian-II,Patyari Kattlian 2,roman_series,5515618f7117,2016,Patyari Kattlian-I,False
+af12e0afb804,Jammu & Kashmir,2016,,Samba,Ghagwal,8. Sangwali,Sangwali-I,Sangwali 1,roman_series,1b30ff91f56e,2016,Sangwali-II,False
+1b30ff91f56e,Jammu & Kashmir,2016,,Samba,Ghagwal,2,Sangwali-II,Sangwali 2,roman_series,af12e0afb804,2016,Sangwali-I,False
+f23914e7254b,Jammu & Kashmir,2016,,Samba,Ghagwal,3,Sangwali-III,Sangwali 3,roman_series,af12e0afb804,2016,Sangwali-I,False
+340f4d166769,Jammu & Kashmir,2016,,Samba,Ghagwal,4,Sangwali-IV,Sangwali 4,roman_series,af12e0afb804,2016,Sangwali-I,False
+edd415ee2b85,Jammu & Kashmir,2016,,Samba,Rajpura,7,Kaink-I,Kaink 1,roman_series,8c2b0c28555b,2016,Kaink-II,False
+8c2b0c28555b,Jammu & Kashmir,2016,,Samba,Rajpura,8,Kaink-II,Kaink 2,roman_series,edd415ee2b85,2016,Kaink-I,False
+5cb30cb10490,Jammu & Kashmir,2016,,Samba,Rajpura,3.Madoon,Madoon-I,Madoon 1,roman_series,5969ac40b710,2016,Madoon-II,False
+5969ac40b710,Jammu & Kashmir,2016,,Samba,Rajpura,2,Madoon-II,Madoon 2,roman_series,5cb30cb10490,2016,Madoon-I,False
+be3e483e1cc9,Jammu & Kashmir,2016,,Samba,Rajpura,3,Madoon-III,Madoon 3,roman_series,5cb30cb10490,2016,Madoon-I,False
+4b9899557e34,Jammu & Kashmir,2016,,Samba,Rajpura,3,Nadala-I,Nadala 1,roman_series,88213664e353,2016,Nadala-II,False
+88213664e353,Jammu & Kashmir,2016,,Samba,Rajpura,4,Nadala-II,Nadala 2,roman_series,4b9899557e34,2016,Nadala-I,False
+3d1cc998c833,Jammu & Kashmir,2010,,Udhampur,Dudu,,Pachound-I,Pachound 1,roman_series,02eacfb7c035,2010,Pachound-II,False
+02eacfb7c035,Jammu & Kashmir,2010,,Udhampur,Dudu,,Pachound-II,Pachound 2,roman_series,3d1cc998c833,2010,Pachound-I,False
+0cb538d39600,Jharkhand,2015,,Godda,बोआरीजोर,3/15,लीलातरी-I,लीलातरी 1,roman_series,1457be5364b6,2015,लीलातरी-II,False
+1457be5364b6,Jharkhand,2015,,Godda,बोआरीजोर,3/2,लीलातरी-II,लीलातरी 2,roman_series,0cb538d39600,2015,लीलातरी-I,False
+82bf7b432a0f,Jharkhand,2022,,Godda,बोआरीजोर,3/15,लीलातरी-I,लीलातरी 1,roman_series,d2c610455229,2022,लीलातरी-II,False
+d2c610455229,Jharkhand,2022,,Godda,बोआरीजोर,3/2,लीलातरी-II,लीलातरी 2,roman_series,82bf7b432a0f,2022,लीलातरी-I,False
+8ef569e541fc,Rajasthan,2005,,AJMER,MASUDA,,DAULATPURA-I,DAULATPURA 1,roman_series,fa5bea48d49c,2005,DAULATPURA-II,False
+fa5bea48d49c,Rajasthan,2005,,AJMER,MASUDA,,DAULATPURA-II,DAULATPURA 2,roman_series,8ef569e541fc,2005,DAULATPURA-I,False
+d2d71422efdb,Rajasthan,2010,,AJMER,MASUDA,,DAULATPURA - I,DAULATPURA 1,roman_series,b2c82852b0c3,2010,DAULATPURA - II,False
+b2c82852b0c3,Rajasthan,2010,,AJMER,MASUDA,,DAULATPURA - II,DAULATPURA 2,roman_series,d2d71422efdb,2010,DAULATPURA - I,False
+07a3d4432b76,Rajasthan,2015,,AJMER,MASUDA,,DAULATPURA - I,DAULATPURA 1,roman_series,332630e2f90d,2015,DAULATPURA - II,False
+332630e2f90d,Rajasthan,2015,,AJMER,MASUDA,,DAULATPURA - II,DAULATPURA 2,roman_series,07a3d4432b76,2015,DAULATPURA - I,False
+2266c1a88490,Rajasthan,2020,General Election,AJMER,MASUDA,48,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+3b2574b0e6e4,Rajasthan,2020,General Election,AJMER,MASUDA,49,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+757ac0262ecc,Rajasthan,2020,General Election,AJMER,MASUDA,50,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+7e14ff54d722,Rajasthan,2020,General Election,AJMER,MASUDA,54,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+8227428bd051,Rajasthan,2020,General Election,AJMER,MASUDA,28,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+8b5746e19d88,Rajasthan,2020,General Election,AJMER,MASUDA,51,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+9ff732835dc7,Rajasthan,2020,General Election,AJMER,MASUDA,47,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+bbd723e03ed7,Rajasthan,2020,General Election,AJMER,MASUDA,52,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+cf6e62a0f2dc,Rajasthan,2020,General Election,AJMER,MASUDA,53,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+f5efe4c259ba,Rajasthan,2020,General Election,AJMER,MASUDA,55,DAULATPURA - I,DAULATPURA 1,roman_series,18dda6924c72,2020,DAULATPURA - II,True
+18dda6924c72,Rajasthan,2020,General Election,AJMER,MASUDA,60,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+1f0999f7b8ec,Rajasthan,2020,General Election,AJMER,MASUDA,38,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+20f7b6a0abaa,Rajasthan,2020,General Election,AJMER,MASUDA,56,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+5c25adc7b505,Rajasthan,2020,General Election,AJMER,MASUDA,61,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+72bd8b500878,Rajasthan,2020,General Election,AJMER,MASUDA,57,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+73f797e90ddd,Rajasthan,2020,General Election,AJMER,MASUDA,58,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+ad4e5a0c4fd3,Rajasthan,2020,General Election,AJMER,MASUDA,59,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+d91c745cd508,Rajasthan,2020,General Election,AJMER,MASUDA,62,DAULATPURA - II,DAULATPURA 2,roman_series,2266c1a88490,2020,DAULATPURA - I,True
+fd421b50dd11,Uttarakhand,2008,,अल्‍मोडा,चौखुटिया,,कन्हौणी त0,कन्हौणी त0,unconfirmed,,,,False
+46857f48331c,Uttarakhand,2008,,अल्‍मोडा,द्वाराहाट,,कहाली त0,कहाली त0,unconfirmed,,,,False
+8a84f47dfcab,Uttarakhand,2014,,चमोली,गैरसैंण,,39-कुशरानी म०,39-कुशरानी म०,unconfirmed,,,,False
+ed6e7d3748ce,Uttarakhand,2019,,चमोली,गैरसैंण,,कुशरानी त0,कुशरानी त0,unconfirmed,,,,False
+f59a223951e0,Uttarakhand,2019,,चमोली,गैरसैंण,,कुशरानी म0,कुशरानी म0,unconfirmed,,,,False
+1f973af84bcb,Uttarakhand,2014,,नैनीताल,धारी,,37-सलियाकोट म०,37-सलियाकोट म०,unconfirmed,,,,False
+830cc4bb4850,Uttarakhand,2014,,पौडी गढवाल,एकेश्वर,,77-ईडा म०,77-ईडा म०,unconfirmed,,,,False
+e57cd38d5486,Uttarakhand,2019,,पौडी गढवाल,एकेश्वर,,ईड़ा म0,ईड़ा म0,unconfirmed,,,,False
+22e2ea0f8112,Uttarakhand,2008,,पौडी गढवाल,कल्जीखाल,,खण्डा म0,खण्डा म0,unconfirmed,,,,False
+efbcb84e78f1,Uttarakhand,2008,,पौडी गढवाल,दुगड्डा,,गौला म0,गौला म0,unconfirmed,,,,False
+2326f3991abf,Uttarakhand,2008,,पौडी गढवाल,दुगड्डा,,घोटा त0,घोटा त0,unconfirmed,,,,False
+9edf9193d63e,Uttarakhand,2008,,पौडी गढवाल,दुगड्डा,,जौरासी त0,जौरासी त0,unconfirmed,,,,False
+f42a4503dd87,Uttarakhand,2008,,पौडी गढवाल,दुगड्डा,,नौगांव त0,नौगांव त0,unconfirmed,,,,False
+1a8b50d583bb,Uttarakhand,2014,,पौडी गढवाल,नैनीडांडा,,26-कमेडा त०,26-कमेडा त०,unconfirmed,,,,False
+0552be2f6298,Uttarakhand,2014,,पौडी गढवाल,नैनीडांडा,,32-रिगल्टा त०,32-रिगल्टा त०,unconfirmed,,,,False
+a0ca5ce09dbe,Uttarakhand,2014,,पौडी गढवाल,नैनीडांडा,,66-किनाथ म०,66-किनाथ म०,unconfirmed,,,,False
+fc21dadf2481,Uttarakhand,2014,,पौडी गढवाल,नैनीडांडा,,84-नलाई म०,84-नलाई म०,unconfirmed,,,,False
+b1d6535a4b3c,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,कमेडा त0,कमेडा त0,unconfirmed,,,,False
+b66e3420bd3e,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,किनाथ म0,किनाथ मल्ला,printed_in_block,c53b9e9a8151,2008,किनाथ मल्ला,False
+3298cc286eda,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,नलाई त0,नलाई त0,unconfirmed,,,,False
+4a81b1d76e08,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,नलाई म0,नलाई मल्ली,printed_in_block,2ec711679832,2008,नलाई मल्ली,False
+a9f646911763,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,मजेडा त0,मजेडा तल्ला,printed_in_block,8457cdf2fea0,2008,मजेडा तल्ला,False
+cc9d4145a535,Uttarakhand,2019,,पौडी गढवाल,नैनीडांडा,,रिगल्टा त0,रिगल्टा त0,unconfirmed,,,,False
+0635565cdc52,Uttarakhand,2014,,पौडी गढवाल,पौड़ी,,10-बणगांव म०,10-बणगांव म०,unconfirmed,,,,False
+f78032d8c7c4,Uttarakhand,2014,,पौडी गढवाल,पौड़ी,,48-भिताई म०,48-भिताई म०,unconfirmed,,,,False
+d1d9eb20a145,Uttarakhand,2014,,पौडी गढवाल,पौड़ी,,53-भीमली त०,53-भीमली त०,unconfirmed,,,,False
+b0b65495811d,Uttarakhand,2019,,पौडी गढवाल,पौड़ी,,भिताई म0,भिताई म0,unconfirmed,,,,False
+482e05a64807,Uttarakhand,2019,,पौडी गढवाल,पौड़ी,,भीमली त0,भीमली त0,unconfirmed,,,,False
+4c54e4e02bf3,Uttarakhand,2008,,पौडी गढवाल,यमकेश्वर,,खेड़ा त0,खेड़ा त0,unconfirmed,,,,False
+96499d5c621b,Uttarakhand,2008,,पौडी गढवाल,यमकेश्वर,,खेड़ा म0,खेड़ा म0,unconfirmed,,,,False
+ec290c100457,Uttarakhand,2014,,पौडी गढवाल,यमकेश्वर,,34-आमडी म०,34-आमडी म०,unconfirmed,,,,False
+f2339dc6713c,Uttarakhand,2014,,पौडी गढवाल,यमकेश्वर,,43-बणास म०,43-बणास म०,unconfirmed,,,,False
+242ea3fd136c,Uttarakhand,2014,,पौडी गढवाल,यमकेश्वर,,68-खेड़ा त०,68-खेड़ा त०,unconfirmed,,,,False
+e9f4d6bdcdce,Uttarakhand,2014,,पौडी गढवाल,यमकेश्वर,,74-बणास त०,74-बणास त०,unconfirmed,,,,False
+8f92748dce92,Uttarakhand,2014,,पौडी गढवाल,यमकेश्वर,,9-खेडा म०,9-खेडा म०,unconfirmed,,,,False
+fa958785efb4,Uttarakhand,2019,,पौडी गढवाल,यमकेश्वर,,आमडी म0,आमडी म0,unconfirmed,,,,False
+2c9d7dc946b1,Uttarakhand,2019,,पौडी गढवाल,यमकेश्वर,,खेडा म0,खेडा म0,unconfirmed,,,,False
+b9732f1ec855,Uttarakhand,2019,,पौडी गढवाल,यमकेश्वर,,खेड़ा त0,खेड़ा त0,unconfirmed,,,,False
+5199d3f274d9,Uttarakhand,2019,,पौडी गढवाल,यमकेश्वर,,बणास त0,बणास त0,unconfirmed,,,,False
+7b68da9b33d8,Uttarakhand,2019,,पौडी गढवाल,यमकेश्वर,,बणास म0,बणास म0,unconfirmed,,,,False
+ebcee6c9caa6,Uttarakhand,2014,,पौडी गढवाल,रिखणीखाल,,27-खनेता त०,27-खनेता त०,unconfirmed,,,,False
+eb87f177f54f,Uttarakhand,2014,,पौडी गढवाल,रिखणीखाल,,37-बड़खेत म०,37-बड़खेत म०,unconfirmed,,,,False
+77fd36eebce0,Uttarakhand,2014,,पौडी गढवाल,रिखणीखाल,,73-बड़खेत त०,73-बड़खेत त०,unconfirmed,,,,False
+9f5536c3648a,Uttarakhand,2019,,पौडी गढवाल,रिखणीखाल,,खनेता त0,खनेता तल्ला,printed_in_block,ce9b648eb783,2008,खनेता तल्ला,False
+41b4bbdf8b22,Uttarakhand,2019,,पौडी गढवाल,रिखणीखाल,,बड़खेत त0,बड़खेत त0,unconfirmed,,,,False
+51d6c7846720,Uttarakhand,2019,,पौडी गढवाल,रिखणीखाल,,बड़खेत म0,बड़खेत म0,unconfirmed,,,,False
+707f71c3f132,Uttarakhand,2014,,पौडी गढवाल,वीरौखाल,,51-ग्वीन म०,51-ग्वीन म०,unconfirmed,,,,False
+549c3f1e47e2,Uttarakhand,2014,,पौडी गढवाल,वीरौखाल,,96-बवांसा म०,96-बवांसा म०,unconfirmed,,,,False
+7592420f5918,Uttarakhand,2014,,पौडी गढवाल,वीरौखाल,,97-सीली त०,97-सीली त०,unconfirmed,,,,False
+d9583220ee78,Uttarakhand,2014,,पौडी गढवाल,वीरौखाल,,99-सीली म०,99-सीली म०,unconfirmed,,,,False
+118d427c9f25,Uttarakhand,2019,,पौडी गढवाल,वीरौखाल,,ग्वीन म0,ग्वीन मल्ला,printed_in_block,305b65ce1c70,2008,ग्वीन मल्ला,False
+5a6f7bf87bd2,Uttarakhand,2019,,पौडी गढवाल,वीरौखाल,,सीली म0,सीली मल्ली,printed_in_block,2f356653549f,2008,सीली मल्ली,False

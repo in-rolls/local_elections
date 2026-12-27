@@ -477,3 +477,72 @@ Word boundaries are preserved. A change from Pa to Ka fails even after a
 long identical stem. Every proposal that shares either endpoint with
 another proposal is marked contested. Retain the inputs to count unmatched
 councils. This optional comparison does not modify any state crosswalk.
+
+### What does an abbreviation mean in this register?
+
+Start with the [election labels and supporting rows](election_expansions.csv).
+For example, the suffix म0 in यजुआर म0 in Bihar in 2006 has the full form
+मध्य in 2021. In Uttarakhand, किनाथ म0 in 2019 has मल्ला in 2008.
+The [state rules](election_suffixes.csv) list possible readings. To use
+one, the register must show exactly one permitted full spelling for
+the same stem, state, district and block. Ignore case and extra spaces
+in these keys. Never use a generated transliteration, a previous link,
+or another expansion as the full spelling. A year from the future is
+permitted in this retrospective comparison. A historical prediction
+would need a cutoff.
+
+The statewide rules for bilingual directory entries still require the
+local spelling. LGD 181411 prints Chikhali (Bk) and चिखली बु, supporting
+Budruk. The same block has 181413 Chikhali (Kh), supporting Khurd, and
+181412 Chikhali (E), which stays literal. A bare B cannot stand for
+Budruk everywhere. The Maharashtra single-script rules are available
+for registers with a printed full form. The national master files do
+not contain Maharashtra election labels.
+
+There is a separate test for terminal Roman I through IV. Require
+sections 1 and 2 (Roman or decimal) under the same stem, geography,
+year and election type, with no competing single-letter endings.
+For example, LGD 28494 Kairu-1 supports reading 28495 Kairu-Ii as
+Kairu 2. Do not infer that Kairu (K) is Kairu 1. Preserve leading
+numbers because some states use them in place names.
+
+Run from a checkout with the master files in Git and a sibling LGD
+checkout containing commit `e1042d9261256ed8d217b8c12dc76b4a35d1b6ed`.
+This fixes the comparison to the bridge before the
+[district fallback correction](https://github.com/in-rolls/lgd/pull/1).
+
+```sh
+PYTHONPATH=src python -m local_elections.tools.compare_election_names ../lgd
+diff docs/election_name_counts.csv dist/election_name_counts.csv
+diff docs/election_expansions.csv dist/election_expansions.csv
+diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
+```
+
+- [State counts](election_name_counts.csv) cover the GP head, vice head,
+  ward and village court rows in all 16 master files. Two files have
+  no eligible rows. Of 1,962,387 source rows, 1,208 have no printed
+  council name. The rest give 595,513 distinct combinations of state,
+  year, election type, district, block, GP number and name. These are
+  labels. Counting them as distinct councils would overstate coverage.
+- `dist/election_names.parquet` uses the smallest contributing row ID
+  as the label key. `dist/election_name_rows.parquet` maps every named
+  source row to that key. The review CSV includes 109 numbered labels,
+  17 supported word expansions and 68 unconfirmed abbreviations from
+  the vocabulary. It also includes the four unchanged counterparts
+  of changed names in collision groups. Review all 26 flagged labels
+  before linking. Different GP numbers can share a printed name.
+- `dist/directory_names.parquet` contains all 258,778 LGD entries.
+  The same-block series rule adds 995 readings to the 37 supported by
+  local digits. It is separate from the bilingual register above.
+- [Changed pairs](changed_name_pairs.csv) shows the 101 pairs with a
+  changed input among 100,619 cross-year links and 328,610 accepted
+  directory links. The comparison reads the saved tables. It checks
+  numbers and initials before allowing one edit in one long word.
+  Seven pairs that originally agreed have an expansion on only one
+  side. They need consistent evidence before a number can be compared.
+  Fifteen pairs newly agree, including Rahroda Kl. where the other
+  endpoint supplied the expansion (`used_other_endpoint`). Agreement
+  here measures spelling only. No new link is made.
+- `dist/reused_lgd_codes.csv` lists both source rows for each of the
+  3,984 accepted codes reused within a state and year in the pinned
+  bridge. This check is independent of any spelling change.

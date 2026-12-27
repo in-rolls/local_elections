@@ -1,0 +1,11 @@
+state,abbreviation,full_forms,reference
+Bihar,म0,मध्य,2021 b31f7fdbe3db
+Bihar,पू0,पूर्वी|पूर्व,2021 46e10a0714a3
+Haryana,kl,kalan,2010 1767691b6dba
+Haryana,kh,khurd,local_elections_haryana gp_links.py DIRECTIONS
+Uttarakhand,म0,मल्ला|मल्ली,local_elections_uttarakhand gp_links.py QUALIFIERS
+Uttarakhand,त0,तल्ला|तल्ली,local_elections_uttarakhand gp_links.py QUALIFIERS
+Uttarakhand,बि0,बिचला|बिचली,local_elections_uttarakhand gp_links.py QUALIFIERS
+Maharashtra,bu,budruk,LGD 272886 and 167603
+Maharashtra,bk,budruk,LGD 181411 and 167603
+Maharashtra,kh,khurd,LGD 181413 and 167604
