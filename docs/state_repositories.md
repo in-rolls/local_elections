@@ -400,6 +400,18 @@ settlement, a section or another place. In the Local Government Directory
 Maharashtra's Bori(N), code 180306, has नाईक in Marathi. The former means
 North. The latter is Naik. Never expand N across an entire state by default.
 
+For two registers in the same reviewed blocks, `propose_abbreviations(left, right)`
+in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
+returns candidate pairs and the printed prefixes, longer forms and competing
+IDs. Each input has `id`, `state_code`, `district`, `block`, `english` and
+`local`. Require a proper prefix in the same position in both scripts.
+One-letter initials require identical remaining words. For longer prefixes
+only one remaining word in one script may differ by one edit, with at least
+five letters in each spelling. Numbers and Roman sections cannot serve as
+abbreviations. Even an English rival with no translation can block the pair.
+A state must still check conflicting qualifiers, geography and prior claims
+before accepting a proposal. Keep the expansion specific to the source pair.
+
 See the [expansions by council](qualifier_expansions.csv) and [dated village receipts](qualifier_villages.csv).
 The [state rules](council_qualifiers.csv) require an English form and a
 corresponding local form. The [individual expansions](council_expansions.csv)

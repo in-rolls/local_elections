@@ -7,6 +7,7 @@ from local_elections.common.council_qualifiers import (
     name_table,
     parentheticals,
     parse_qualifiers,
+    propose_abbreviations,
     propose_qualified,
 )
 
@@ -206,3 +207,56 @@ def test_unqualified_comparison_keeps_competitors_and_markers():
     assert propose_qualified(
         left.iloc[:1], right.assign(expanded_local=""), min_length=5, include_plain=True
     ).empty
+
+
+def test_prefix_direction_and_competing_expansions_even_without_translation():
+    full = bihar([(1, "Rampur Kalika", "रामपुर कालिका")])
+    short = bihar([(2, "Rampur (Ka)", "रामपुर का")])
+    pair = propose_abbreviations(short, full).iloc[0]
+    assert (pair.full_side, pair.expansion, pair.local_expansion) == (
+        "right",
+        "kalika",
+        "कालिका",
+    )
+    assert not pair.contested
+    for rival in ["Rampur Kashi", "Rampur Ka"]:
+        both = pd.concat([full, bihar([(3, rival, "")])])
+        checked = propose_abbreviations(both, short).iloc[0]
+        assert checked.contested and checked.right_choices == "1|3"
+        assert propose_abbreviations(short, both).iloc[0].left_choices == "1|3"
+    assert propose_abbreviations(short, full.assign(block="outside")).empty
+
+
+def test_short_tokens_need_both_scripts_and_intact_sections():
+    full = bihar([(1, "Rampur Kalika", "रामपुर कालिका")])
+    for en, local in [
+        ("Rampur K", "रामपुर ख"),
+        ("Rampur K", "Rampur K"),
+        ("Rampur J", "रामपुर का"),
+        ("Rampur K", "रामपुर कालिका"),
+        ("Rampur K", "रामपुरका"),
+        ("Rampura K", "रामपुर का"),
+    ]:
+        assert propose_abbreviations(full, bihar([(2, en, local)])).empty
+    assert (
+        propose_abbreviations(
+            full, bihar([(2, "Rampura Ka", "रामपुर का")])
+        ).english_edits.item()
+        == 1
+    )
+    numeral = bihar([(2, "Rampur I", "रामपुर इ")])
+    assert propose_abbreviations(
+        numeral, bihar([(3, "Rampur Ijara", "रामपुर इजारा")])
+    ).empty
+    assert propose_abbreviations(
+        full.assign(english="Rampur 2 Kalika", local="रामपुर २ कालिका"),
+        bihar([(2, "Rampur 1 Ka", "रामपुर १ का")]),
+    ).empty
+    with pytest.raises(ValueError, match="one row"):
+        propose_abbreviations(pd.concat([full, full]), numeral)
+
+
+def test_prefix_never_hides_an_embedded_ward_number():
+    full = bihar([(1, "Rampur2 Kalika", "रामपुर कालिका")])
+    short = bihar([(2, "Rampur3 Ka", "रामपुर का")])
+    assert propose_abbreviations(full, short).empty

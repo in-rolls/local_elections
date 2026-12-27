@@ -225,6 +225,126 @@ def word_edits(left, right, *, min_length):
     return 1 if Levenshtein.distance(a, b, score_cutoff=1) == 1 else None
 
 
+def _without(words, position):
+    return words[:position] + words[position + 1 :]
+
+
+def _english_prefix(full, short):
+    for i, (word, token) in enumerate(zip(full, short, strict=True)):
+        if not word.startswith(token) or word == token or not word.isalpha():
+            continue
+        edits = word_edits(_without(full, i), _without(short, i), min_length=5)
+        if edits is not None:
+            yield i, edits
+
+
+def _paired_prefix(full, short, position, edits):
+    en, native = full
+    abbr, local = short
+    if len(en) != len(native) or len(en) != len(local):
+        return None
+    i = position
+    word, token = en[i], abbr[i]
+    if (
+        len(word) < 4
+        or len(token) > 4
+        or not word.isascii()
+        or section_numbers(token, roman=True)
+    ):
+        return None
+    expanded, printed = native[i], local[i]
+    if (
+        not expanded.startswith(printed)
+        or expanded == printed
+        or not any(c.isalpha() and not c.isascii() for c in printed)
+        or sum(c.isalpha() for c in expanded) < 2
+    ):
+        return None
+    a, b = _without(native, i), _without(local, i)
+    if any(char.isdecimal() for char in expanded):
+        return None
+    if any(
+        x != y and any(c.isdecimal() for c in x + y)
+        for x, y in zip(en + native, abbr + local, strict=True)
+    ):
+        return None
+    if not any(sum(c.isalpha() for c in w) >= 4 for w in _without(en, i)):
+        return None
+    if not any(sum(c.isalpha() for c in w) >= 2 for w in a):
+        return None
+    other = word_edits(a, b, min_length=5)
+    if other is None or (edits and other) or (len(token) == 1 and (edits or other)):
+        return None
+    return (i + 1, token, word, printed, expanded, edits, other)
+
+
+def propose_abbreviations(left, right):
+    """Propose local expansions using both printed scripts within reviewed blocks.
+
+    Count exact and prefix rivals on English alone. A missing translation
+    cannot make a competing expansion disappear. Never infer an ID here.
+    """
+
+    def index(frame):
+        keys = ["state_code", "district", "block"]
+        if (
+            frame.id.isna().any()
+            or not frame.id.is_unique
+            or frame.id.astype(str).str.strip().eq("").any()
+        ):
+            raise ValueError("Expected one row per council")
+        groups = {}
+        for row in frame.dropna(subset=keys + ["english"]).itertuples():
+            geo = (row.state_code, row.district, row.block)
+            en = base_words(row.english)
+            if len(en) < 2 or not all(str(k).strip() for k in geo):
+                continue
+            local = base_words(row.local) if pd.notna(row.local) else ()
+            groups.setdefault((*geo, len(en)), []).append((row.id, (en, local)))
+        return groups
+
+    targets = index(right)
+    pairs = []
+    rivals = set()
+    for key, rows in index(left).items():
+        for i, x in rows:
+            for j, y in targets.get(key, ()):
+                if x[0] == y[0]:
+                    rivals.add((i, j))
+                    continue
+                for side, full, short in (("left", x, y), ("right", y, x)):
+                    for pos, edits in _english_prefix(full[0], short[0]):
+                        rivals.add((i, j))
+                        evidence = _paired_prefix(full, short, pos, edits)
+                        if evidence:
+                            pairs.append((i, j, side, *evidence))
+    out = pd.DataFrame(
+        pairs,
+        columns=[
+            "left_index",
+            "right_index",
+            "full_side",
+            "position",
+            "abbreviation",
+            "expansion",
+            "local_abbreviation",
+            "local_expansion",
+            "english_edits",
+            "local_edits",
+        ],
+    )
+    choices = pd.DataFrame(list(rivals), columns=["left_index", "right_index"])
+    for side, other in [("left_index", "right_index"), ("right_index", "left_index")]:
+        by_id = choices.groupby(side)[other].agg(
+            lambda ids: "|".join(sorted(map(str, ids)))
+        )
+        out[side.replace("_index", "_choices")] = out[side].map(by_id)
+    out["contested"] = out.left_choices.ne(
+        out.right_index.astype(str)
+    ) | out.right_choices.ne(out.left_index.astype(str))
+    return out
+
+
 def qualified_bases(parsed, *, roman=False, include_plain=False):
     """Keep confirmed bases and protect sections before choosing a nearest name."""
     confirmed = parsed.status.eq("confirmed")
