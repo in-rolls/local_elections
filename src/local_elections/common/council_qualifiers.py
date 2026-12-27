@@ -225,9 +225,25 @@ def word_edits(left, right, *, min_length):
     return 1 if Levenshtein.distance(a, b, score_cutoff=1) == 1 else None
 
 
-def qualified_bases(parsed, *, roman=False):
+def qualified_bases(parsed, *, roman=False, include_plain=False):
     """Keep confirmed bases and protect sections before choosing a nearest name."""
-    out = parsed.loc[parsed.status.eq("confirmed")].copy()
+    confirmed = parsed.status.eq("confirmed")
+    eligible = confirmed.copy()
+    if include_plain:
+        eligible |= parsed.status.isin(
+            ["unchanged", "literal", "number"]
+        ) & parsed.qualifier.eq("")
+    out = parsed.loc[eligible].copy()
+    if include_plain:
+        plain = out.status.ne("confirmed")
+        out.loc[plain, "base_local"] = out.loc[plain, "expanded_local"]
+        # A literal stays literal. It can agree with another printed token,
+        # never with a supplied interpretation of the same abbreviation.
+        out.loc[plain, "qualifier"] = "as_printed"
+        native = out.base_local.fillna("").map(
+            lambda name: any(c.isalpha() and not c.isascii() for c in name)
+        )
+        out = out.loc[native.astype(bool)].copy()
     for suffix in ("en", "local"):
         base = out.expanded_name if suffix == "en" else out.base_local
         base = base.map(lambda text: canonical_sections(text, roman=roman))
@@ -241,9 +257,10 @@ def qualified_bases(parsed, *, roman=False):
     return out
 
 
-def propose_qualified(left, right, *, min_length, roman=False):
+def propose_qualified(left, right, *, min_length, roman=False, include_plain=False):
     """Require an exact base in one script and at most one edit in the other.
 
+    Set include_plain to compare unqualified names under the same safeguards.
     Each side has unique IDs and reviewed district and block keys. Retain
     every plausible rival and withhold all contested claims. Call separately
     for each comparable pair of snapshots. Never use missing names as keys.
@@ -265,7 +282,10 @@ def propose_qualified(left, right, *, min_length, roman=False):
     def prepare(frame):
         if not frame.id.is_unique or frame.id.isna().any():
             raise ValueError("Require unique council IDs on each side")
-        out = qualified_bases(frame, roman=roman)
+        out = qualified_bases(frame, roman=roman, include_plain=include_plain)
+        out = out.loc[
+            out.key_en.map(bool).astype(bool) & out.key_local.map(bool).astype(bool)
+        ]
         for column in [*keys[:4], *scripts, "id"]:
             if (
                 out[column].isna().any()

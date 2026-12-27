@@ -184,3 +184,25 @@ def test_saved_expansions_drive_matching(tmp_path):
     assert propose_qualified(
         saved.assign(expanded_name="Different East"), target, min_length=5
     ).empty
+
+
+def test_unqualified_comparison_keeps_competitors_and_markers():
+    left = bihar(
+        [
+            (1, "Kharabi", "खरबी"),
+            (2, "Kharbi", "खरबी"),
+            (3, "A. Kodur", "कोडुर"),
+            (4, "Kairu 2", "कैरू २"),
+        ]
+    )
+    right = bihar(
+        [(10, "Kharbi", "खरबी"), (11, "B. Kodur", "कोडुर"), (12, "Kairu 3", "कैरू ३")]
+    )
+    assert propose_qualified(left, right, min_length=5).empty
+    pairs = propose_qualified(left, right, min_length=5, include_plain=True)
+    assert set(pairs.left_index) == {1, 2}
+    assert set(pairs.right_index) == {10}
+    assert pairs.contested.all()
+    assert propose_qualified(
+        left.iloc[:1], right.assign(expanded_local=""), min_length=5, include_plain=True
+    ).empty

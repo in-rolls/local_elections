@@ -486,6 +486,12 @@ long identical stem. Every proposal that shares either endpoint with
 another proposal is marked contested. Retain the inputs to count unmatched
 councils. This optional comparison does not modify any state crosswalk.
 
+Set `include_plain=True` to compare the whole register in the same pass.
+Unqualified names compare only with each other using the printed words
+and a local label with at least one non-ASCII letter. Unresolved one-sided
+expansions and conflicting interpretations stay out. Count competitors
+before removing councils that already have a code.
+
 ### What does an abbreviation mean in this register?
 
 Start with the [election labels and supporting rows](election_expansions.csv).
