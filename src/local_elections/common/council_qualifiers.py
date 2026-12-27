@@ -12,7 +12,9 @@ import pandas as pd
 from local_elections.common.council_linkage import (
     canonical_sections,
     protected_letters,
+    section_key,
     section_numbers,
+    spell_sections,
 )
 
 # A parenthesis inside a joint name may qualify only one settlement.
@@ -122,6 +124,7 @@ def expanded_names(parsed):
     approved = out.status.eq("confirmed")
     labels = out.english.where(~approved, out.base_en + " " + out.expansion.fillna(""))
     converted = []
+    keys = []
     numeric = []
     for label, local in zip(labels, out.local.fillna(""), strict=True):
         numbers = section_numbers(label, roman=True)
@@ -129,7 +132,11 @@ def expanded_names(parsed):
             label, roman=False
         ) and numbers == section_numbers(local, roman=False)
         numeric.append(confirmed)
-        converted.append(canonical_sections(label, roman=confirmed))
+        converted.append(spell_sections(label, roman=confirmed))
+        keys.append(section_key(label, roman=confirmed))
+    out["local_section_key"] = out.local.fillna("").map(section_key)
+    out["expanded_local"] = out.local.fillna("").map(spell_sections)
+    out["section_key"] = keys
     out["expanded_name"] = converted
     out["numeric_evidence"] = numeric
     return out
@@ -226,8 +233,10 @@ def qualified_bases(parsed, *, roman=False):
         base = base.map(lambda text: canonical_sections(text, roman=roman))
         out["letters_" + suffix] = base.map(protected_letters)
         out["key_" + suffix] = base.map(base_words)
-        out["numbers_" + suffix] = base.map(
-            lambda name: section_numbers(name, roman=roman)
+        out["numbers_" + suffix] = (
+            out.section_key.fillna("")
+            if suffix == "en"
+            else base.map(lambda name: section_key(name, roman=roman))
         )
     return out
 

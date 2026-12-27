@@ -9,34 +9,32 @@ import unicodedata
 
 import pandas as pd
 
-_ROMAN = {
-    label: i
-    for i, label in enumerate(
-        [
-            "I",
-            "II",
-            "III",
-            "IV",
-            "V",
-            "VI",
-            "VII",
-            "VIII",
-            "IX",
-            "X",
-            "XI",
-            "XII",
-            "XIII",
-            "XIV",
-            "XV",
-            "XVI",
-            "XVII",
-            "XVIII",
-            "XIX",
-            "XX",
-        ],
-        start=1,
-    )
-}
+# A fixed vocabulary keeps the readable forms and supported Roman range aligned.
+_SECTIONS = [
+    ("I", "One"),
+    ("II", "Two"),
+    ("III", "Three"),
+    ("IV", "Four"),
+    ("V", "Five"),
+    ("VI", "Six"),
+    ("VII", "Seven"),
+    ("VIII", "Eight"),
+    ("IX", "Nine"),
+    ("X", "Ten"),
+    ("XI", "Eleven"),
+    ("XII", "Twelve"),
+    ("XIII", "Thirteen"),
+    ("XIV", "Fourteen"),
+    ("XV", "Fifteen"),
+    ("XVI", "Sixteen"),
+    ("XVII", "Seventeen"),
+    ("XVIII", "Eighteen"),
+    ("XIX", "Nineteen"),
+    ("XX", "Twenty"),
+]
+_ROMAN = {label: i for i, (label, _) in enumerate(_SECTIONS, 1)}
+_CARDINAL = {i: word for i, (_, word) in enumerate(_SECTIONS, 1)}
+_END_NUMBER = re.compile(r"(?:[-.\s]+(\d+)|\s*\((\d+)\))\.?$")
 _PART = re.compile(r"\d+|(?<!\w)(?:[ivxIVX]+|[A-Za-z])(?!\w)")
 
 
@@ -68,6 +66,38 @@ def canonical_sections(label, *, roman=False):
         return match.group()
 
     return _PART.sub(replace, unicodedata.normalize("NFKC", label))
+
+
+def section_key(label, *, roman=False):
+    """Keep all numbers in order, even when the display spells out just one."""
+    return "|".join(map(str, section_numbers(label, roman=roman)))
+
+
+def spell_sections(label, *, roman=False):
+    """Spell terminal section numbers and independently confirmed Roman tokens."""
+    # Leading serials and embedded digits may be part of a code.
+    text = canonical_sections(label, roman=True) if roman else label
+    match = _END_NUMBER.search(text)
+    if match:
+        word = _CARDINAL.get(int(match[1] or match[2]))
+        stem = text[: match.start()].strip()
+        if word and any(c.isalpha() for c in stem) and not stem[-1].isdigit():
+            return stem + " " + word
+    if roman:
+        # An attested section can occur inside the name, e.g. Perambur II Sethi.
+        def replace(match):
+            value = _ROMAN.get(match.group().upper())
+            return _CARDINAL[value] if value else match.group()
+
+        return _PART.sub(replace, unicodedata.normalize("NFKC", label))
+    return label
+
+
+def _section_keys(frame, side="", *, roman=False):
+    key = "section_key" + side
+    if key in frame:
+        return frame[key].fillna("").astype(str)
+    return frame["name" + side].map(lambda label: section_key(label, roman=roman))
 
 
 def protected_letters(label):
@@ -113,7 +143,10 @@ def check_council_pairs(pairs, *, roman=False):
         )
         # Arrow list arrays can report equal numeric sequences as unequal.
         result[f"numbers_{side}"] = pd.Series(
-            [section_numbers(name, roman=roman) for name in labels],
+            [
+                tuple(map(int, value.split("|"))) if value else ()
+                for value in _section_keys(result, "_" + side, roman=roman)
+            ],
             index=result.index,
             dtype=object,
         )
@@ -174,7 +207,7 @@ def propose_councils(
         names = frame.expanded_name.map(lambda s: canonical_sections(s, roman=roman))
         return frame.assign(
             key=names.map(spelling_key),
-            sections=[section_numbers(s, roman=False) for s in names],
+            sections=_section_keys(frame, roman=roman),
             letters=[protected_letters(s) for s in names],
         )
 

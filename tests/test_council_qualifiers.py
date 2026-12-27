@@ -165,11 +165,14 @@ def test_saved_expansions_drive_matching(tmp_path):
     )
     table = name_table(labels.astype({"english": "string[pyarrow]"}), directions())
     assert table.expanded_name.tolist() == [
-        "Chamatha-1",
-        "Chamatha-2",
-        "Chamatha-3",
+        "Chamatha One",
+        "Chamatha Two",
+        "Chamatha Three",
         "Chikhali (E)",
     ]
+    assert table.section_key.tolist() == ["1", "2", "3", ""]
+    assert table.local_section_key.tolist() == ["1", "2", "3", ""]
+    assert table.expanded_local.iloc[1] == "चमथा Two"
     assert table.numeric_evidence.tolist() == [True, True, True, False]
     assert table.english.tolist() == labels.english.tolist()
     path = tmp_path / "councils.csv"

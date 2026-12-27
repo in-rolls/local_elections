@@ -101,6 +101,7 @@ def directory(lgd):
         "roman_series"
     )
     result.loc[take, "expanded_name"] = result.loc[take, "id"].map(series.expanded_name)
+    result.loc[take, "section_key"] = result.loc[take, "id"].map(series.section_key)
     result.loc[take, "support_id"] = result.loc[take, "id"].map(series.support_id)
     result.loc[take, "evidence"] = "roman_series"
     result.loc[take, "status"] = "number"
@@ -110,13 +111,17 @@ def directory(lgd):
 def check_pairs(pairs):
     """Score the same endpoints twice. Never remove a rival or update a link."""
     pairs = pairs.copy()
-    for stage in ["before", "after"]:
-        pairs[stage] = [
-            compare_labels(a, b)
-            for a, b in zip(
-                pairs["left_" + stage], pairs["right_" + stage], strict=True
-            )
-        ]
+    pairs["before"] = [
+        compare_labels(row.left_before, row.right_before) for row in pairs.itertuples()
+    ]
+    pairs["after"] = [
+        compare_labels(
+            row.left_after,
+            row.right_after,
+            keys=(row.left_section_key, row.right_section_key),
+        )
+        for row in pairs.itertuples()
+    ]
     one_sided = pairs.before.eq("same") & pairs.after.ne("same")
     pairs.loc[one_sided, "after"] = "asymmetric_expansion"
     return pairs
@@ -180,9 +185,17 @@ def replay(output, lgd, files):
     for stage, field in [("before", "gram_panchayat"), ("after", "expanded_name")]:
         pairs["left_" + stage] = left[field]
         english = target.english if stage == "before" else target.expanded_name
+        local = target.local if stage == "before" else target.expanded_local
         pairs["right_" + stage] = pd.concat(
-            [right[field], english.where(latin, target.local)]
+            [right[field], english.where(latin, local)]
         ).fillna("")
+    pairs["left_section_key"] = left.section_key
+    pairs["right_section_key"] = pd.concat(
+        [
+            right.section_key,
+            target.section_key.where(latin, target.local_section_key),
+        ]
+    )
     pairs["collision"] = left.collision | pd.concat([right.collision, target.collision])
     pairs["used_other_endpoint"] = False
     first = left.loc[election]
@@ -223,7 +236,12 @@ def main():
     ).to_csv(output / "election_expansions.csv", index=False)
     summary = names.groupby("state").agg(
         labels=("label_id", "size"),
-        expanded=("support_id", lambda s: s.ne("").sum()),
+        expanded=(
+            "rule",
+            lambda s: s.isin(
+                ["decimal_section", "roman_series", "printed_in_block"]
+            ).sum(),
+        ),
         collision_labels=("collision", "sum"),
     )
     totals = (

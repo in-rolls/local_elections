@@ -111,3 +111,18 @@ def test_review_existing_up_number_conflict():
 def test_exact_designators(left, right, decision):
     pair = proposals().iloc[:1].assign(name_left=left, name_right=right)
     assert check_council_pairs(pair, roman=True).decision.item() == decision
+
+
+def test_numeric_check_survives_spelling_out_the_name():
+    # Even an overly aggressive spelling fold cannot erase a saved section.
+    pairs = (
+        proposals()
+        .iloc[:2]
+        .assign(
+            expanded_name_left="Kairu Two",
+            expanded_name_right="Kairu Two",
+            section_key_left="2",
+            section_key_right=["2", "3"],
+        )
+    )
+    assert check_council_pairs(pairs).decision.tolist() == ["candidate", "conflict"]

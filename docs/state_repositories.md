@@ -355,7 +355,7 @@ The module is optional. It does not rebuild or reclassify state releases.
 Build and save the name table first using the steps below. Read the
 table with `dtype=str, keep_default_na=False`. Supply one row per council
 per side, indexed by the source ID, with the printed `english` or `name`,
-`expanded_name`, and `qualifier`. Supply a reviewed `block` key unique
+`expanded_name`, `section_key`, and `qualifier`. Supply a reviewed `block` key unique
 within the comparison. Keep the original ID, state, district, block and
 snapshot. The preclink wrapper generates `key` from `expanded_name`.
 Pass `spelling_key=` to apply a local spelling fold after expansion.
@@ -446,7 +446,15 @@ The command with `--register` writes `dist/council_names.csv`. Each of
 258,778 rows retains the original English and local labels, source code,
 expansion, evidence, and the actual `expanded_name` to compare. It also
 covers standalone suffixes outside parentheses. The Hindi labels चमथा-१,
-चमथा-२ and चमथा-३ corroborate Chamatha-1, Chamatha-2 and Chamatha-3.
+चमथा-२ and चमथा-३ corroborate Chamatha One, Chamatha Two and Chamatha Three.
+The matching form spells out terminal section numbers 1 through 20
+in English even when the stem is in another script. For example,
+`expanded_local` gives चमथा Two. These are comparison strings. Cite the
+original label. Keep `section_key` and `local_section_key` as strings
+with all numbers in order, separated by `|`. For example, 07 - Kairu 02
+has key `7|2`. An existing word such as Ten supplies no numeric evidence.
+The key must agree before comparing spelling. Larger codes such as
+Khanpur (114) and leading serials retain their printed form.
 Only convert Roman sections automatically when the local decimal sequence
 agrees. There are 37 such records. A literal I remains distinct from II
 even where the reading is unknown. Preserve A and B in A. Kodur and
@@ -503,7 +511,8 @@ There is a separate test for terminal Roman I through IV. Require
 sections 1 and 2 (Roman or decimal) under the same stem, geography,
 year and election type, with no competing single-letter endings.
 For example, LGD 28494 Kairu-1 supports reading 28495 Kairu-Ii as
-Kairu 2. Do not infer that Kairu (K) is Kairu 1. Preserve leading
+Kairu Two. Kairu-2 also expands to Kairu Two. Both have key `2`.
+Do not infer that Kairu (K) is Kairu One. Preserve leading
 numbers because some states use them in place names.
 
 Run from a checkout with the master files in Git and a sibling LGD
@@ -526,15 +535,15 @@ diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
   labels. Counting them as distinct councils would overstate coverage.
 - `dist/election_names.parquet` uses the smallest contributing row ID
   as the label key. `dist/election_name_rows.parquet` maps every named
-  source row to that key. The review CSV includes 109 numbered labels,
+  source row to that key. The review CSV includes 109 Roman and 700 decimal expansions,
   17 supported word expansions and 68 unconfirmed abbreviations from
   the vocabulary. It also includes the four unchanged counterparts
-  of changed names in collision groups. Review all 26 flagged labels
+  of changed names in collision groups. Review all 82 flagged labels
   before linking. Different GP numbers can share a printed name.
 - `dist/directory_names.parquet` contains all 258,778 LGD entries.
   The same-block series rule adds 995 readings to the 37 supported by
   local digits. It is separate from the bilingual register above.
-- [Changed pairs](changed_name_pairs.csv) shows the 101 pairs with a
+- [Changed pairs](changed_name_pairs.csv) shows the 460 pairs with a
   changed input among 100,619 cross-year links and 328,610 accepted
   directory links. The comparison reads the saved tables. It checks
   numbers and initials before allowing one edit in one long word.

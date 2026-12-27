@@ -66,8 +66,8 @@ def test_full_word_must_be_unique_and_in_same_district():
 def test_sections_require_a_series_and_preserve_other_initials():
     names = ["A. Kodur-I", "A. Kodur-II", "B. Kodur-I"]
     assert expand("Haryana", names).expanded_name.tolist() == [
-        "A. Kodur 1",
-        "A. Kodur 2",
+        "A. Kodur One",
+        "A. Kodur Two",
         names[2],
     ]
     assert (
@@ -77,7 +77,7 @@ def test_sections_require_a_series_and_preserve_other_initials():
     mixed = ["Delhi (I)", "Delhi (II)", "Delhi (N)"]
     assert expand("Haryana", mixed).expanded_name.tolist() == mixed
     assert (
-        expand("Haryana", ["Kairu-1", "Kairu-Ii"]).at[1, "expanded_name"] == "Kairu 2"
+        expand("Haryana", ["Kairu-1", "Kairu-Ii"]).at[1, "expanded_name"] == "Kairu Two"
     )
 
 
@@ -96,3 +96,51 @@ def test_sections_require_a_series_and_preserve_other_initials():
 )
 def test_compare_labels(left, right, result):
     assert compare_labels(left, right) == result
+
+
+def test_section_keys_are_saved_separately_from_words():
+    rows = expand(
+        "Haryana",
+        [
+            "Kairu-I",
+            "Kairu-II",
+            "Kairu-2",
+            "Kairu ३",
+            "Kairu Ten",
+            "07 - Kairu 02",
+            "Khanpur (114)",
+            "Manakpur2",
+            "Other (X)",
+        ],
+    )
+    assert rows.expanded_name.tolist() == [
+        "Kairu One",
+        "Kairu Two",
+        "Kairu Two",
+        "Kairu Three",
+        "Kairu Ten",
+        "07 - Kairu Two",
+        "Khanpur (114)",
+        "Manakpur2",
+        "Other (X)",
+    ]
+    assert rows.section_key.tolist() == ["1", "2", "2", "3", "", "7|2", "114", "2", ""]
+    assert rows.collision.tolist() == [
+        False,
+        True,
+        True,
+        False,
+        False,
+        False,
+        False,
+        False,
+        False,
+    ]
+
+
+def test_saved_keys_control_comparison_before_word_edits():
+    assert compare_labels("Kairu Two", "Kairu Two", keys=("2", "3")) == "number_review"
+    names = ["Kairu No.2", "Kairu No. 2", "Kairu No.२", "Kairu No.02"]
+    forms = expand("Haryana", names)
+    assert forms.expanded_name.unique().tolist() == ["Kairu No Two"]
+    assert forms.section_key.unique().tolist() == ["2"]

@@ -6,7 +6,8 @@ from collections import defaultdict
 from local_elections.common.council_linkage import (
     canonical_sections,
     protected_letters,
-    section_numbers,
+    section_key,
+    spell_sections,
 )
 from local_elections.common.council_qualifiers import base_words, word_edits
 
@@ -56,6 +57,8 @@ def expand_elections(labels, rules):
         if not any(c.isalpha() for c in stem):
             continue
         suffix = _fold(word or bracket).rstrip(".").replace("०", "0")
+        if suffix.isdecimal():
+            suffix = str(int(suffix))
         if not row.block.strip() or not row.district.strip():
             if (row.state, suffix) in aliases:
                 out.at[row.Index, "rule"] = "unconfirmed"
@@ -94,6 +97,15 @@ def expand_elections(labels, rules):
         out.at[idx, "support_id"] = witness
         out.at[idx, "support_year"] = str(out.at[witness, "year"])
 
+    out["section_key"] = out.expanded_name.map(section_key)
+    decimal = out.expanded_name.str.contains(r"\d") & out.rule.eq("as_printed")
+    numbered = decimal | out.rule.eq("roman_series")
+    out.loc[numbered, "expanded_name"] = out.loc[numbered, "expanded_name"].map(
+        spell_sections
+    )
+    out.loc[decimal & out.expanded_name.ne(out.gram_panchayat), "rule"] = (
+        "decimal_section"
+    )
     out["support_name"] = out.support_id.map(out.gram_panchayat).fillna("")
     # A changed name can coalesce two printed labels. Flag both for review.
     scope = ["state", "district", "block", "year", "election_type"]
@@ -101,7 +113,7 @@ def expand_elections(labels, rules):
     keys["name"] = out.expanded_name.map(
         lambda x: " ".join(base_words(canonical_sections(x)))
     )
-    changed = out.support_id.ne("")
+    changed = out.expanded_name.ne(out.gram_panchayat)
     affected = keys[changed & keys.duplicated(keep=False)]
     out["collision"] = False
     if not affected.empty:
@@ -110,7 +122,7 @@ def expand_elections(labels, rules):
     return out.reset_index()
 
 
-def compare_labels(left, right):
+def compare_labels(left, right, *, keys=None):
     """Check spelling only, independently of any claim about council identity."""
     if not left or not right:
         return "missing"
@@ -119,7 +131,9 @@ def compare_labels(left, right):
     ):
         return "different_scripts"
     a, b = (canonical_sections(x) for x in (left, right))
-    if section_numbers(a, roman=False) != section_numbers(b, roman=False):
+    if keys is None:
+        keys = section_key(a), section_key(b)
+    if keys[0] != keys[1]:
         return "number_review"
     if protected_letters(a) != protected_letters(b):
         return "marker_review"
