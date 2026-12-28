@@ -13,6 +13,7 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
+from local_elections.common.runlog import command
 from local_elections.tools.check_state_catalog import validate
 
 
@@ -191,6 +192,7 @@ def collection(states, output):
     return len(rows)
 
 
+@command("export", artifact="state_catalog")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)

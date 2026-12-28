@@ -110,6 +110,19 @@ wheels = [
 ]
 
 [[package]]
+name = "beautifulsoup4"
+version = "4.15.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "soupsieve" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz", hash = "sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7", size = 632571, upload-time = "2026-06-07T16:44:20.453Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl", hash = "sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9", size = 109924, upload-time = "2026-06-07T16:44:21.566Z" },
+]
+
+[[package]]
 name = "certifi"
 version = "2026.10.23"
 source = { registry = "https://pypi.org/simple" }
@@ -760,12 +773,14 @@ name = "local-elections"
 version = "0.9.0"
 source = { editable = "." }
 dependencies = [
+    { name = "beautifulsoup4" },
     { name = "frictionless" },
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "pandera", extra = ["io"] },
     { name = "pdfplumber" },
     { name = "pyarrow" },
+    { name = "rapidfuzz" },
     { name = "requests" },
     { name = "requests-ratelimiter" },
     { name = "xlrd" },
@@ -777,7 +792,6 @@ dev = [
     { name = "opencv-python" },
     { name = "pillow" },
     { name = "pytest" },
-    { name = "rapidfuzz" },
     { name = "ruff" },
 ]
 ocr = [
@@ -793,17 +807,18 @@ test = [
     { name = "opencv-python" },
     { name = "pillow" },
     { name = "pytest" },
-    { name = "rapidfuzz" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "beautifulsoup4" },
     { name = "frictionless", specifier = ">=5.21" },
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "pandera", extras = ["io"], specifier = ">=0.34" },
     { name = "pdfplumber" },
     { name = "pyarrow", specifier = "==23.0.1" },
+    { name = "rapidfuzz", specifier = "==4.0.1" },
     { name = "requests" },
     { name = "requests-ratelimiter" },
     { name = "xlrd", specifier = ">=2.0.1" },
@@ -815,7 +830,6 @@ dev = [
     { name = "opencv-python", specifier = "==5.0.0.93" },
     { name = "pillow", specifier = "==12.3.0" },
     { name = "pytest" },
-    { name = "rapidfuzz", specifier = "==4.0.1" },
     { name = "ruff" },
 ]
 ocr = [{ name = "savitr", specifier = "==0.3.0" }]
@@ -829,7 +843,6 @@ test = [
     { name = "opencv-python", specifier = "==5.0.0.93" },
     { name = "pillow", specifier = "==12.3.0" },
     { name = "pytest" },
-    { name = "rapidfuzz", specifier = "==4.0.1" },
 ]
 
 [[package]]
@@ -2230,6 +2243,15 @@ sdist = { url = "https://files.pythonhosted.org/packages/ec/db/0c890e2d9aab9ba28
 wheels = [
     { url = "https://files.pythonhosted.org/packages/72/1f/62eef605172bddc1017508469a12f75bc7c4194ece35c734f822795f53b1/sounddevice-0.5.6-py3-none-any.whl", hash = "sha256:de099612311ad81e55d31ccbd83f43ea6bf4d87b48f9b6ea55a1fbcde0eee4e0", size = 32793, upload-time = "2026-08-17T07:54:57.507Z" },
     { url = "https://files.pythonhosted.org/packages/b6/84/85e719d49cf98b2f406d9ac9c338892286c4448eb42ef0b2625ccf159616/sounddevice-0.5.6-py3-none-macosx_10_6_x86_64.macosx_10_6_universal2.whl", hash = "sha256:e3aef00ad8b1d1740eb66d9a7671eab88a4d2b8fa4ab33498d742e63b65c309c", size = 1009647, upload-time = "2026-08-17T07:54:58.814Z" },
+]
+
+[[package]]
+name = "soupsieve"
+version = "4.1.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/81/cca525e61310a48ce0e1e52e91e6decd9dbdf3c2c349ff650a97fb401378/soupsieve-4.1.6.tar.gz", hash = "sha256:7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f5973bd6290", size = 206795, upload-time = "2026-12-19T16:47:36.533Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/68/61/738a07f9d9db838bb0b81d3c99f3e0c812cbff141863174fcd6d5dea5517/soupsieve-4.1.6-py3-none-any.whl", hash = "sha256:85558f511c7d71e6695637939f3ff5997d54100abeca44df0d02903fe9368808", size = 66010, upload-time = "2026-12-19T16:47:35.489Z" },
 ]
 
 [[package]]

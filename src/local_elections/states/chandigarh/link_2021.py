@@ -4,6 +4,7 @@ import csv
 import re
 import subprocess
 
+from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
 BASE = ROOT / "data/chandigarh"
@@ -31,6 +32,7 @@ def descriptions(path, first, last, pattern, stop):
     return result
 
 
+@command("link", artifact="chandigarh_2021")
 def main():
     old = descriptions(
         BASE / "raw/election-report-2011.pdf",

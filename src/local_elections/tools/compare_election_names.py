@@ -16,6 +16,7 @@ from local_elections.common.election_names import (
     direction_parts,
     expand_elections,
 )
+from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
 LGD = "e1042d9261256ed8d217b8c12dc76b4a35d1b6ed"
@@ -358,6 +359,7 @@ def replay(output, lgd, files, admin):
     )
 
 
+@command("compare", artifact="election_names")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("lgd", type=Path)
