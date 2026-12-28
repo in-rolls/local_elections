@@ -2,12 +2,13 @@
 
     python -m local_elections.tools.naming [--strict] [paths ...]
 
-With no paths, checks the pooled tables in data/master/ and every parquet file
-a sibling is pinned to in data/sources.json (read from the pinned cache).
+With no paths, check the pooled tables and every pinned Parquet from a
+pooled provider. Verify original supplements against their pinned bytes.
 Prints each violation; --strict exits non-zero if there is one.
 """
 
 import argparse
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -15,7 +16,7 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-from local_elections.common import sources
+from local_elections.common import adapters, datasets, sources
 from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
@@ -55,6 +56,21 @@ def violations(columns, flags=()):
     return out
 
 
+def verify_supplements(state, files, root):
+    """Only registered, byte-identical supplements can retain source column names."""
+    key = state.lower().replace(" ", "_")
+    registered = set(datasets.registry()[key]["supplemental"])
+    for source, digest in files.items():
+        relative = "release/" + source.removeprefix("data/release/").removeprefix(
+            "persistence/"
+        )
+        if relative not in registered:
+            raise ValueError(f"Unregistered supplement: {relative}")
+        path = root / "data" / key / relative
+        if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise ValueError(f"Changed source supplement: {path}")
+
+
 def pooled_files():
     yield from sorted((ROOT / "data" / "master").glob("*.parquet"))
     pins = json.loads((ROOT / "data" / "sources.json").read_text())
@@ -63,6 +79,11 @@ def pooled_files():
         if resolved is None:
             continue
         directory, _ = resolved
+        if state := spec.get("supplement_state"):
+            if repo in {a.REPO for a in adapters.REGISTRY.values()}:
+                raise ValueError(f"Pooled source marked supplemental: {repo}")
+            verify_supplements(state, spec["files"], ROOT)
+            continue
         for relative in spec["files"]:
             if relative.endswith(".parquet"):
                 yield directory / relative

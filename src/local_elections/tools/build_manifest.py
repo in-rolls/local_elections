@@ -214,16 +214,22 @@ def build():
     # has at HEAD - is where its rows came from.
     pins = json.loads((ROOT / "data" / "sources.json").read_text())
     siblings = []
-    for name, adapter in sorted(adapters.REGISTRY.items()):
-        directory = ROOT.parent / adapter.REPO
+    providers = {name: (a.REPO, a.URL) for name, a in adapters.REGISTRY.items()}
+    for repo, spec in pins.items():
+        if state := spec.get("supplement_state"):
+            if state in providers:
+                raise ValueError(f"{state} already has a pooled adapter")
+            providers[state] = (repo, f"https://github.com/in-rolls/{repo}")
+    for name, (repo, url) in sorted(providers.items()):
+        directory = ROOT.parent / repo
         entry = {
             "state": name,
-            "repo": adapter.REPO,
-            "url": adapter.URL,
+            "repo": repo,
+            "url": url,
             "present": directory.exists(),
         }
-        if adapter.REPO in pins:
-            ref = pins[adapter.REPO]["ref"]
+        if repo in pins:
+            ref = pins[repo]["ref"]
             entry.update({"commit": ref, "dirty": False, "pinned": True})
             if directory.exists():
                 entry["committed_utc"] = git(

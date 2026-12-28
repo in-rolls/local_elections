@@ -254,6 +254,7 @@
     }
   },
   "local_elections_delhi": {
+    "supplement_state": "Delhi",
     "ref": "d192fdbc41b168fdca9976070e3590a9cef5c4ff",
     "files": {
       "data/release/persistence/ward_area_overlaps.csv": "1590988effe20579a0984082d880cd01aaab0873b6d818c234e158aba1ca03ad",

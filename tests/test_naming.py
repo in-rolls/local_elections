@@ -1,6 +1,15 @@
 """docs/naming.md's rules, as tools/naming.py enforces them."""
 
-from local_elections.tools.naming import check, pooled_files, violations
+import hashlib
+
+import pytest
+
+from local_elections.tools.naming import (
+    check,
+    pooled_files,
+    verify_supplements,
+    violations,
+)
 
 
 def names(columns):
@@ -52,5 +61,24 @@ def names_flags(columns, flags):
 
 
 def test_the_published_tables_follow_naming():
-    # the hub's tables and every sibling file it pins, as `make naming` reads them
     assert check(pooled_files()) == []
+
+
+def test_source_supplements_must_be_registered_and_unchanged(tmp_path):
+    path = tmp_path / "data/delhi/release/ward_area_overlaps.csv"
+    path.parent.mkdir(parents=True)
+    original = b"ward,area\n1,10\n"
+    files = {
+        "data/release/persistence/ward_area_overlaps.csv": hashlib.sha256(
+            original
+        ).hexdigest()
+    }
+    with pytest.raises(FileNotFoundError):
+        verify_supplements("Delhi", files, tmp_path)
+    path.write_bytes(original)
+    verify_supplements("Delhi", files, tmp_path)
+    path.write_bytes(original.replace(b"10", b"11"))
+    with pytest.raises(ValueError, match="Changed source"):
+        verify_supplements("Delhi", files, tmp_path)
+    with pytest.raises(ValueError, match="Unregistered"):
+        verify_supplements("Delhi", {"data/release/master.parquet": ""}, tmp_path)
