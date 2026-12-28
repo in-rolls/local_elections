@@ -141,12 +141,15 @@ def check_council_pairs(pairs, *, roman=False):
         result[f"letters_{side}"] = pd.Series(
             [protected_letters(x) for x in labels], index=result.index, dtype=object
         )
+        sections = _section_keys(result, "_" + side, roman=roman)
+        local_key = f"local_section_key_{side}"
+        if local_key in result:
+            local = result[local_key].fillna("").astype(str)
+            conflict |= sections.ne("") & local.ne("") & sections.ne(local)
+            sections = sections.where(sections.ne(""), local)
         # Arrow list arrays can report equal numeric sequences as unequal.
         result[f"numbers_{side}"] = pd.Series(
-            [
-                tuple(map(int, value.split("|"))) if value else ()
-                for value in _section_keys(result, "_" + side, roman=roman)
-            ],
+            [tuple(map(int, value.split("|"))) if value else () for value in sections],
             index=result.index,
             dtype=object,
         )

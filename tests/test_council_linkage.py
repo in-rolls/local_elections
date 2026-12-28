@@ -126,3 +126,29 @@ def test_numeric_check_survives_spelling_out_the_name():
         )
     )
     assert check_council_pairs(pairs).decision.tolist() == ["candidate", "conflict"]
+
+
+def test_local_sections_survive_identical_english_expansions():
+    pairs = (
+        proposals()
+        .iloc[:5]
+        .assign(
+            name_left="Agoti No. 2",
+            name_right="Agoti No.2",
+            expanded_name_left="Agoti No Two",
+            expanded_name_right="Agoti No Two",
+            qualifier_left="",
+            qualifier_right="",
+            section_key_left=["2", "2", "", "", "2"],
+            section_key_right=["2", "2", "", "", "2"],
+            local_section_key_left=["2", "", "1", "1", "1"],
+            local_section_key_right=["1", "2", "2", None, "1"],
+        )
+    )
+    assert check_council_pairs(pairs).decision.tolist() == [
+        "conflict",
+        "candidate",
+        "conflict",
+        "review",
+        "conflict",
+    ]

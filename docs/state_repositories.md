@@ -465,7 +465,10 @@ in English even when the stem is in another script. For example,
 original label. Keep `section_key` and `local_section_key` as strings
 with all numbers in order, separated by `|`. For example, 07 - Kairu 02
 has key `7|2`. An existing word such as Ten supplies no numeric evidence.
-The key must agree before comparing spelling. Larger codes such as
+The pair check uses the local key when the English key is empty.
+Conflicting nonempty keys within either register or across the pair
+block the match, even when the expanded English names agree. A number
+on only one side of the pair requires review. Larger codes such as
 Khanpur (114) and leading serials retain their printed form.
 Only convert Roman sections automatically when the local decimal sequence
 agrees. There are 37 such records. A literal I remains distinct from II
