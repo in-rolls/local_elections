@@ -100,6 +100,35 @@ def _section_keys(frame, side="", *, roman=False):
     return frame["name" + side].map(lambda label: section_key(label, roman=roman))
 
 
+def base_words(value):
+    # Preserve vowel signs in the comparison, without counting them as letters.
+    text = unicodedata.normalize("NFC", value.casefold())
+    text = text.replace("\u200c", "").replace("\u200d", "")
+    return tuple(
+        "".join(
+            c if c.isalnum() or unicodedata.category(c).startswith("M") else " "
+            for c in text
+        ).split()
+    )
+
+
+def word_edits(left, right, *, min_length):
+    """Return 0 or 1 edits in aligned words, or None for a withheld pair."""
+    from rapidfuzz.distance import Levenshtein
+
+    if not left or len(left) != len(right):
+        return None
+    changes = [(a, b) for a, b in zip(left, right, strict=True) if a != b]
+    if not changes:
+        return 0
+    if len(changes) > 1:
+        return None
+    a, b = changes[0]
+    if min(sum(c.isalpha() for c in word) for word in (a, b)) < min_length:
+        return None
+    return 1 if Levenshtein.distance(a, b, score_cutoff=1) == 1 else None
+
+
 def protected_letters(label):
     """Protect standalone letters and unexpanded Roman-looking labels."""
     letters = tuple(t for t in _parts(label) if not t.isdecimal())
@@ -128,6 +157,7 @@ def check_council_pairs(pairs, *, roman=False):
         )
     review = pd.Series(False, index=result.index)
     conflict = review.copy()
+    words = {}
     for side in ("left", "right"):
         index = result[f"{side}_index"]
         if index.isna().any() or not index.is_unique:
@@ -138,6 +168,7 @@ def check_council_pairs(pairs, *, roman=False):
                 raise ValueError(f"Missing {field} on the {side}")
         labels = result.get(f"expanded_name_{side}", result[f"name_{side}"])
         labels = labels.map(lambda s: canonical_sections(s, roman=roman))
+        words[side] = labels.map(base_words)
         result[f"letters_{side}"] = pd.Series(
             [protected_letters(x) for x in labels], index=result.index, dtype=object
         )
@@ -162,6 +193,15 @@ def check_council_pairs(pairs, *, roman=False):
         different = left.ne(right).fillna(False)
         review |= (different & ~both) | left.isna() | right.isna()
         conflict |= both & different
+    # A whole-name score can hide a change in a short, distinguishing word.
+    # Check the selected pair only, so a rejection cannot promote its rival.
+    review |= pd.Series(
+        [
+            word_edits(a, b, min_length=5) is None
+            for a, b in zip(words["left"], words["right"], strict=True)
+        ],
+        index=result.index,
+    )
     result["decision"] = "candidate"
     result.loc[review, "decision"] = "review"
     result.loc[conflict, "decision"] = "conflict"

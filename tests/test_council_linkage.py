@@ -152,3 +152,35 @@ def test_local_sections_survive_identical_english_expansions():
         "review",
         "conflict",
     ]
+
+
+@pytest.mark.parametrize(
+    ("a", "b", "decision"),
+    [
+        ("Chikhli Bu", "Chikhli Bk", "review"),
+        ("Mor East", "More East", "review"),
+        ("Nagla Ram", "Nagla Rao", "review"),
+        ("Chikhli Budruk", "Chikhali Budruk", "candidate"),
+        ("Shahbazpur", "Shahbaazpur", "candidate"),
+        ("Rampur", "Rangpur", "review"),
+    ],
+)
+def test_guard_after_scoring_expanded_names(a, b, decision):
+    row = proposals().iloc[:1].assign(name_left=a, name_right=b)
+    assert check_council_pairs(row).decision.item() == decision
+
+
+def test_approved_expansions_precede_short_word_guard():
+    row = (
+        proposals()
+        .iloc[:1]
+        .assign(
+            name_left="Chikhli Bu",
+            name_right="Chikhali (Bk)",
+            expanded_name_left="Chikhli Budruk",
+            expanded_name_right="Chikhali Budruk",
+            qualifier_left="budruk",
+            qualifier_right="budruk",
+        )
+    )
+    assert check_council_pairs(row).decision.item() == "candidate"

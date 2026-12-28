@@ -1,0 +1,237 @@
+source,state,year,after,pairs
+election,Bihar,2011,different_scripts,3272
+election,Bihar,2016,different_scripts,7713
+election,Haryana,2000,marker_review,44
+election,Haryana,2000,number_review,14
+election,Haryana,2000,one_edit,1068
+election,Haryana,2000,other,1610
+election,Haryana,2000,same,2888
+election,Haryana,2005,asymmetric_expansion,1
+election,Haryana,2005,marker_review,39
+election,Haryana,2005,number_review,10
+election,Haryana,2005,one_edit,979
+election,Haryana,2005,other,1146
+election,Haryana,2005,same,3549
+election,Haryana,2010,marker_review,26
+election,Haryana,2010,number_review,11
+election,Haryana,2010,one_edit,651
+election,Haryana,2010,other,679
+election,Haryana,2010,same,4256
+election,Haryana,2016,different_scripts,38
+election,Haryana,2016,marker_review,34
+election,Haryana,2016,number_review,15
+election,Haryana,2016,one_edit,440
+election,Haryana,2016,other,541
+election,Haryana,2016,same,4647
+election,Jharkhand,2015,expansion_collision,2
+election,Jharkhand,2015,marker_review,6
+election,Jharkhand,2015,one_edit,155
+election,Jharkhand,2015,other,547
+election,Jharkhand,2015,same,3228
+election,Rajasthan,2005,marker_review,589
+election,Rajasthan,2005,number_review,9
+election,Rajasthan,2005,one_edit,1582
+election,Rajasthan,2005,other,2423
+election,Rajasthan,2005,same,3717
+election,Rajasthan,2010,marker_review,410
+election,Rajasthan,2010,one_edit,3
+election,Rajasthan,2010,other,377
+election,Rajasthan,2010,same,7109
+election,Rajasthan,2015,marker_review,304
+election,Rajasthan,2015,one_edit,64
+election,Rajasthan,2015,other,491
+election,Rajasthan,2015,same,7427
+election,Rajasthan,2020,one_edit,71
+election,Rajasthan,2020,other,222
+election,Rajasthan,2020,same,3795
+election,Tamil Nadu,2011,expansion_collision,4
+election,Tamil Nadu,2011,marker_review,2
+election,Tamil Nadu,2011,one_edit,295
+election,Tamil Nadu,2011,other,333
+election,Tamil Nadu,2011,same,11604
+election,Telangana,2019,marker_review,26
+election,Telangana,2019,number_review,10
+election,Telangana,2019,one_edit,297
+election,Telangana,2019,other,230
+election,Telangana,2019,same,10901
+election,Uttarakhand,2008,number_review,5403
+election,Uttarakhand,2010,same,270
+election,Uttarakhand,2014,number_review,5042
+lgd,Andhra Pradesh,2020,marker_review,153
+lgd,Andhra Pradesh,2020,number_review,16
+lgd,Andhra Pradesh,2020,one_edit,844
+lgd,Andhra Pradesh,2020,other,645
+lgd,Andhra Pradesh,2020,same,3878
+lgd,Assam,2025,one_edit,18
+lgd,Assam,2025,other,9
+lgd,Assam,2025,same,95
+lgd,Bihar,2001,marker_review,5
+lgd,Bihar,2001,number_review,8
+lgd,Bihar,2001,one_edit,300
+lgd,Bihar,2001,other,2171
+lgd,Bihar,2001,same,3073
+lgd,Bihar,2006,expansion_collision,1
+lgd,Bihar,2006,marker_review,2
+lgd,Bihar,2006,number_review,20
+lgd,Bihar,2006,one_edit,307
+lgd,Bihar,2006,other,2057
+lgd,Bihar,2006,same,2793
+lgd,Bihar,2011,number_review,71
+lgd,Bihar,2011,one_edit,138
+lgd,Bihar,2011,other,1036
+lgd,Bihar,2011,same,1350
+lgd,Bihar,2016,number_review,4036
+lgd,Bihar,2021,marker_review,8
+lgd,Bihar,2021,number_review,7
+lgd,Bihar,2021,one_edit,357
+lgd,Bihar,2021,other,2258
+lgd,Bihar,2021,same,3533
+lgd,Haryana,2000,marker_review,24
+lgd,Haryana,2000,number_review,5
+lgd,Haryana,2000,one_edit,921
+lgd,Haryana,2000,other,1028
+lgd,Haryana,2000,same,2685
+lgd,Haryana,2005,marker_review,26
+lgd,Haryana,2005,number_review,6
+lgd,Haryana,2005,one_edit,775
+lgd,Haryana,2005,other,850
+lgd,Haryana,2005,same,3645
+lgd,Haryana,2010,marker_review,22
+lgd,Haryana,2010,number_review,1
+lgd,Haryana,2010,one_edit,697
+lgd,Haryana,2010,other,665
+lgd,Haryana,2010,same,3832
+lgd,Haryana,2016,marker_review,18
+lgd,Haryana,2016,number_review,4
+lgd,Haryana,2016,one_edit,488
+lgd,Haryana,2016,other,491
+lgd,Haryana,2016,same,4621
+lgd,Haryana,2022,different_scripts,26
+lgd,Haryana,2022,marker_review,27
+lgd,Haryana,2022,number_review,4
+lgd,Haryana,2022,one_edit,332
+lgd,Haryana,2022,other,317
+lgd,Haryana,2022,same,5181
+lgd,Jammu & Kashmir,2016,directory_number_conflict,1
+lgd,Jammu & Kashmir,2016,marker_review,52
+lgd,Jammu & Kashmir,2016,number_review,129
+lgd,Jammu & Kashmir,2016,one_edit,153
+lgd,Jammu & Kashmir,2016,other,137
+lgd,Jammu & Kashmir,2016,same,1071
+lgd,Jharkhand,2015,different_scripts,2968
+lgd,Jharkhand,2015,expansion_collision,1
+lgd,Jharkhand,2015,number_review,11
+lgd,Jharkhand,2015,one_edit,8
+lgd,Jharkhand,2015,other,53
+lgd,Jharkhand,2015,same,30
+lgd,Jharkhand,2022,different_scripts,3375
+lgd,Jharkhand,2022,one_edit,8
+lgd,Jharkhand,2022,other,61
+lgd,Jharkhand,2022,same,33
+lgd,Karnataka,1993,marker_review,66
+lgd,Karnataka,1993,number_review,3
+lgd,Karnataka,1993,one_edit,1032
+lgd,Karnataka,1993,other,444
+lgd,Karnataka,1993,same,2889
+lgd,Karnataka,2000,marker_review,67
+lgd,Karnataka,2000,number_review,3
+lgd,Karnataka,2000,one_edit,1040
+lgd,Karnataka,2000,other,444
+lgd,Karnataka,2000,same,2907
+lgd,Karnataka,2002,marker_review,67
+lgd,Karnataka,2002,number_review,3
+lgd,Karnataka,2002,one_edit,1040
+lgd,Karnataka,2002,other,444
+lgd,Karnataka,2002,same,2908
+lgd,Karnataka,2005,marker_review,67
+lgd,Karnataka,2005,number_review,3
+lgd,Karnataka,2005,one_edit,1040
+lgd,Karnataka,2005,other,444
+lgd,Karnataka,2005,same,2910
+lgd,Karnataka,2007,marker_review,67
+lgd,Karnataka,2007,number_review,3
+lgd,Karnataka,2007,one_edit,1040
+lgd,Karnataka,2007,other,444
+lgd,Karnataka,2007,same,2910
+lgd,Rajasthan,2005,marker_review,123
+lgd,Rajasthan,2005,number_review,22
+lgd,Rajasthan,2005,one_edit,1303
+lgd,Rajasthan,2005,other,1081
+lgd,Rajasthan,2005,same,3991
+lgd,Rajasthan,2010,marker_review,377
+lgd,Rajasthan,2010,number_review,16
+lgd,Rajasthan,2010,one_edit,1190
+lgd,Rajasthan,2010,other,1449
+lgd,Rajasthan,2010,same,3584
+lgd,Rajasthan,2015,marker_review,334
+lgd,Rajasthan,2015,number_review,15
+lgd,Rajasthan,2015,one_edit,1326
+lgd,Rajasthan,2015,other,1591
+lgd,Rajasthan,2015,same,3784
+lgd,Rajasthan,2020,marker_review,101
+lgd,Rajasthan,2020,number_review,21
+lgd,Rajasthan,2020,one_edit,1819
+lgd,Rajasthan,2020,other,1567
+lgd,Rajasthan,2020,same,4816
+lgd,Rajasthan,2021,marker_review,2
+lgd,Rajasthan,2021,one_edit,12
+lgd,Rajasthan,2021,other,15
+lgd,Rajasthan,2021,same,40
+lgd,Rajasthan,2022,one_edit,9
+lgd,Rajasthan,2022,other,12
+lgd,Rajasthan,2022,same,26
+lgd,Rajasthan,2026,directory_number_conflict,1
+lgd,Rajasthan,2026,marker_review,88
+lgd,Rajasthan,2026,number_review,58
+lgd,Rajasthan,2026,one_edit,1808
+lgd,Rajasthan,2026,other,1645
+lgd,Rajasthan,2026,same,8982
+lgd,Tamil Nadu,2011,different_scripts,32
+lgd,Tamil Nadu,2011,expansion_collision,4
+lgd,Tamil Nadu,2011,number_review,3
+lgd,Tamil Nadu,2011,one_edit,106
+lgd,Tamil Nadu,2011,other,227
+lgd,Tamil Nadu,2011,same,9730
+lgd,Tamil Nadu,2019,different_scripts,35
+lgd,Tamil Nadu,2019,expansion_collision,4
+lgd,Tamil Nadu,2019,number_review,3
+lgd,Tamil Nadu,2019,one_edit,165
+lgd,Tamil Nadu,2019,other,267
+lgd,Tamil Nadu,2019,same,7871
+lgd,Tamil Nadu,2021,different_scripts,1
+lgd,Tamil Nadu,2021,marker_review,2
+lgd,Tamil Nadu,2021,one_edit,99
+lgd,Tamil Nadu,2021,other,201
+lgd,Tamil Nadu,2021,same,2357
+lgd,Telangana,2019,asymmetric_expansion,3
+lgd,Telangana,2019,marker_review,111
+lgd,Telangana,2019,number_review,12
+lgd,Telangana,2019,one_edit,1915
+lgd,Telangana,2019,other,1489
+lgd,Telangana,2019,same,7379
+lgd,Telangana,2025,asymmetric_expansion,3
+lgd,Telangana,2025,marker_review,84
+lgd,Telangana,2025,number_review,2
+lgd,Telangana,2025,one_edit,1891
+lgd,Telangana,2025,other,1419
+lgd,Telangana,2025,same,8722
+lgd,Uttar Pradesh,2005,different_scripts,33105
+lgd,Uttar Pradesh,2005,other,10
+lgd,Uttar Pradesh,2005,same,5
+lgd,Uttar Pradesh,2010,different_scripts,33982
+lgd,Uttar Pradesh,2010,one_edit,1
+lgd,Uttar Pradesh,2010,other,9
+lgd,Uttar Pradesh,2010,same,6
+lgd,Uttar Pradesh,2015,different_scripts,40715
+lgd,Uttar Pradesh,2015,one_edit,6
+lgd,Uttar Pradesh,2015,other,37
+lgd,Uttar Pradesh,2015,same,108
+lgd,Uttar Pradesh,2021,different_scripts,35052
+lgd,Uttar Pradesh,2021,one_edit,1
+lgd,Uttar Pradesh,2021,other,20
+lgd,Uttar Pradesh,2021,same,25
+lgd,Uttarakhand,2008,different_scripts,4499
+lgd,Uttarakhand,2010,different_scripts,207
+lgd,Uttarakhand,2014,different_scripts,4698
+lgd,Uttarakhand,2015,different_scripts,223
+lgd,Uttarakhand,2019,different_scripts,4300

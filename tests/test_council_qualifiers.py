@@ -75,12 +75,8 @@ def test_unconfirmed_abbreviations_and_malformed_labels():
 
 
 def test_numbers_short_names_and_competing_claims():
-    left = bihar(
-        [(1, "Indrukh 1 East", "इन्दरुख पूर्वी"), (2, "Mor East", "मोर पूर्वी")]
-    )
-    right = bihar(
-        [(3, "Indrukh 2 East", "इन्दरुख पूर्वी"), (4, "More East", "मोर पूर्वी")]
-    )
+    left = bihar([(1, "Indrukh 1 East", "इन्दरुख पूर्वी"), (2, "Mor East", "मोर पूर्वी")])
+    right = bihar([(3, "Indrukh 2 East", "इन्दरुख पूर्वी"), (4, "More East", "मोर पूर्वी")])
     assert propose_qualified(left, right, min_length=5).empty
     rivals = bihar(
         [(5, "Indrukh East", "इन्दरुख पूर्वी"), (6, "Indruk East", "इन्दरुख पूर्वी")]
@@ -106,7 +102,7 @@ def test_reject_another_state_and_duplicate_vocabulary():
 
 
 def test_length_belongs_to_the_changed_word():
-    from local_elections.common.council_qualifiers import word_edits
+    from local_elections.common.council_linkage import word_edits
 
     long = ("Chikhali", "Pa")
     assert word_edits(long, ("Chikhli", "Pa"), min_length=5) == 1
@@ -222,7 +218,8 @@ def test_prefix_direction_and_competing_expansions_even_without_translation():
     for rival in ["Rampur Kashi", "Rampur Ka"]:
         both = pd.concat([full, bihar([(3, rival, "")])])
         checked = propose_abbreviations(both, short).iloc[0]
-        assert checked.contested and checked.right_choices == "1|3"
+        assert checked.contested
+        assert checked.right_choices == "1|3"
         assert propose_abbreviations(short, both).iloc[0].left_choices == "1|3"
     assert propose_abbreviations(short, full.assign(block="outside")).empty
 
@@ -260,3 +257,11 @@ def test_prefix_never_hides_an_embedded_ward_number():
     full = bihar([(1, "Rampur2 Kalika", "रामपुर कालिका")])
     short = bihar([(2, "Rampur3 Ka", "रामपुर का")])
     assert propose_abbreviations(full, short).empty
+
+
+def test_qualified_labels_cannot_lose_local_section_numbers():
+    # Identical expanded strings cannot override contradictory printed digits.
+    a = bihar([(1, "Indrukh 2 East", "इन्दरुख १ पूर्वी")])
+    b = bihar([(2, "Indrukh 2 East", "इन्दरुख १ पूर्वी")])
+    assert a.status.item() == "confirmed"
+    assert propose_qualified(a, b, min_length=5).empty

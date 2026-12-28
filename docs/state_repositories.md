@@ -326,20 +326,28 @@ a historical seat. Splits and mergers need dated geographic evidence.
    statewide, such as a district and block pair or a verified block code.
    Give split blocks a common comparison group only with documented evidence.
    Exclude unmapped blocks from automatic matches and count them separately.
-2. Combine aliases only with evidence that they denote one council. Preserve
+2. Where both sources supply independent village IDs, compare the complete
+   sets within the reviewed district and block **before comparing names**.
+   Use [dated LGD memberships](https://github.com/in-rolls/village_gp_panel)
+   and require one known district and block, no shared villages at either
+   endpoint, and an exact, unique set on each side. Keep both source dates.
+   Two sets looked up from a proposed GP code cannot validate that proposal.
+   The last preceding snapshot can support a historical comparison. A later
+   file alone cannot establish earlier membership.
+3. Combine aliases only with evidence that they denote one council. Preserve
    the original rows. Use common administrative IDs only when both sources
    actually use the same coding system. Then accept unambiguous exact names
    within the block, subject to the same number and qualifier checks below.
-3. Compare the remaining councils in both directions. A pair must be each
+4. Compare the remaining councils in both directions. A pair must be each
    other's unique first choice and beat both runners-up by a specified
    margin, including rivals below the score cutoff. Require the same
    geographic evidence when applying the rule to all candidates.
-4. Compare section numbers in the printed labels before accepting any
+5. Compare section numbers in the printed labels before accepting any
    spelling match. A different number or a conflicting qualifier blocks
    the link. A qualifier or number on just one side requires review.
    A rejected first choice cannot promote a runner-up. Review village
    membership across years when several village names form a council label.
-5. Preserve scores, codes, evidence, competing proposals, decisions and
+6. Preserve scores, codes, evidence, competing proposals, decisions and
    reasons. Report both linked and unlinked counts at the council and record
    levels by year and district. Check disagreements against the source pages
    and a reviewed sample, including close alternatives and missing targets.
@@ -361,7 +369,11 @@ snapshot. The preclink wrapper generates `key` from `expanded_name`.
 Pass `spelling_key=` to apply a local spelling fold after expansion.
 Preclink groups by block, qualifier, numbers and literal letters before
 scoring. Unknown or conflicting interpretations stay out of automatic
-expansion. The following values illustrate a sensitivity check.
+expansion. After scoring, the shared check allows a single edit in one
+aligned word only when both spellings contain at least five letters. Each
+other word must agree. Short words must agree after documented expansions.
+An exception requires review, even with a high whole-name score. The
+following values illustrate a sensitivity check.
 
 ```python
 from preclink import StringComparison
@@ -564,6 +576,15 @@ diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
 - `dist/directory_names.parquet` contains all 258,778 LGD entries.
   The same-block series rule adds 995 readings to the 37 supported by
   local digits. It is separate from the bilingual register above.
+- [All pair counts by state and year](name_checks_by_state_year.csv)
+  compare the same endpoints across seven states with cross-year links
+  and twelve with LGD links. The LGD rows use the pinned bridge above.
+  The year is the left endpoint. `dist/name_review.parquet` retains both
+  printed and expanded labels for every result outside `same` and
+  `one_edit`. This includes missing or different numbers, cases in which
+  two printed directory labels disagree on the number, and expansions
+  that merge distinct labels. Different scripts mean the test cannot
+  compare the labels. These counts do not estimate linkage errors.
 - [Changed pairs](changed_name_pairs.csv) shows the 460 pairs with a
   changed input among 100,619 cross-year links and 328,610 accepted
   directory links. The comparison reads the saved tables. It checks

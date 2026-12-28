@@ -154,8 +154,8 @@ Haryana,2d7e557757c3,f362395a5e0a,election,Juan-2,Juan-Ii,Juan Two,Juan Two,2,2,
 Haryana,8c4b02c50a59,24bebe286d8a,election,Manak Pur-I,Manakpur 1,Manak Pur-I,Manakpur One,,1,False,False,2016,2022,number_review,number_review
 Haryana,a8c4ac667177,5afd97c883c5,election,Karera Khurd-1,Karera Khurd-1,Karera Khurd One,Karera Khurd One,1,1,False,False,2016,2022,same,same
 Haryana,173cade736f6,686d9af870f0,election,Karera Khurd-2,Karera Khurd-2,Karera Khurd Two,Karera Khurd Two,2,2,False,False,2016,2022,same,same
-Jharkhand,477ea9328c41,456828ffec9c,election,जरका-1,जरका 1,जरका One,जरका One,1,1,True,False,2015,2022,same,same
-Jharkhand,3cca04af801f,d58ae4881961,election,जरका-2,जरका 2,जरका Two,जरका Two,2,2,True,False,2015,2022,same,same
+Jharkhand,477ea9328c41,456828ffec9c,election,जरका-1,जरका 1,जरका One,जरका One,1,1,True,False,2015,2022,same,expansion_collision
+Jharkhand,3cca04af801f,d58ae4881961,election,जरका-2,जरका 2,जरका Two,जरका Two,2,2,True,False,2015,2022,same,expansion_collision
 Jharkhand,818d96710935,d588cd3d8573,election,आसनबनी-1,आसनबनी-1,आसनबनी One,आसनबनी One,1,1,False,False,2015,2022,same,same
 Jharkhand,1adb9673973e,cb718ebaa906,election,आसनबनी-02,आसनबनी-02,आसनबनी Two,आसनबनी Two,2,2,False,False,2015,2022,same,same
 Jharkhand,4dc85a89d6a1,43eeb86fd098,election,महुबनी-1,महुबनी-1,महुबनी One,महुबनी One,1,1,False,False,2015,2022,same,same
@@ -179,10 +179,10 @@ Jharkhand,43302b5a417d,2222dcffdc03,election,मंझौली-2,मंझौ�
 Jharkhand,3f145689a14e,d73b3f894758,election,उदयपुरा-2,उदयपुरा-2,उदयपुरा Two,उदयपुरा Two,2,2,False,False,2015,2022,same,same
 Rajasthan,d2d71422efdb,07a3d4432b76,election,DAULATPURA - I,DAULATPURA - I,DAULATPURA One,DAULATPURA One,1,1,False,False,2010,2015,same,same
 Rajasthan,b2c82852b0c3,332630e2f90d,election,DAULATPURA - II,DAULATPURA - II,DAULATPURA Two,DAULATPURA Two,2,2,False,False,2010,2015,same,same
-Tamil Nadu,a2511c39b94d,68156cf11eaf,election,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2019,same,same
-Tamil Nadu,146f3e7b4218,3844d2a7a8f4,election,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2019,same,same
-Tamil Nadu,a6efbcfdb44a,1c5918949c80,election,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2019,same,same
-Tamil Nadu,5b0677e4f0e9,4f06b0bb97e3,election,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2019,same,same
+Tamil Nadu,a2511c39b94d,68156cf11eaf,election,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,146f3e7b4218,3844d2a7a8f4,election,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,a6efbcfdb44a,1c5918949c80,election,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,5b0677e4f0e9,4f06b0bb97e3,election,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2019,same,expansion_collision
 Telangana,904344b9f243,ab2a8f09765d,election,Singavaram-2,Singavaram-2,Singavaram Two,Singavaram Two,2,2,False,False,2019,2025,same,same
 Telangana,d891658a41bf,7bc43989fdf5,election,Maramunagala-2,Maramunagala-2,Maramunagala Two,Maramunagala Two,2,2,False,False,2019,2025,same,same
 Uttarakhand,bb80049d1743,f2df757310af,election,नेवलगांव -2,113-नेवलगांव-2,नेवलगांव Two,113-नेवलगांव Two,2,113|2,False,False,2008,2014,number_review,number_review
@@ -216,7 +216,7 @@ Bihar,b4b79d2cb77b,94472,lgd,सलहा सैदपुर बरारी 2,�
 Bihar,4708c116f4c2,95487,lgd,भलुआ-1,भलुआ-I,भलुआ One,भलुआ-I,1,,False,False,2006,2026,number_review,number_review
 Bihar,8b62127787df,94430,lgd,बलहपुर-1,बलह्पुर-१,बलहपुर One,बलह्पुर One,1,1,False,False,2006,2026,one_edit,one_edit
 Bihar,bdaa7eaa8c30,100409,lgd,कुण्डल 1,कुंडल-I,कुण्डल One,कुंडल-I,1,,False,False,2006,2026,number_review,number_review
-Bihar,df1f0d4daa8d,97558,lgd,करहरिया पू0,करहरिया (दक्षिण),करहरिया पूर्वी,करहरिया (दक्षिण),,,True,False,2006,2026,number_review,marker_review
+Bihar,df1f0d4daa8d,97558,lgd,करहरिया पू0,करहरिया (दक्षिण),करहरिया पूर्वी,करहरिया (दक्षिण),,,True,False,2006,2026,number_review,expansion_collision
 Bihar,f51393d024ab,99539,lgd,महाराजगंज 1,महाराज गंज,महाराजगंज One,महाराज गंज,1,,False,False,2006,2026,number_review,number_review
 Bihar,fbee93faf93f,94314,lgd,सिमरिया-1,सिमरिया-१,सिमरिया One,सिमरिया One,1,1,False,False,2006,2026,same,same
 Bihar,5912c6e2c597,97591,lgd,दरियापुर-1,दरियापुर.1,दरियापुर One,दरियापुर One,1,1,False,False,2006,2026,same,same
@@ -310,7 +310,7 @@ Jammu & Kashmir,5f35d2517895,240442,lgd,Rehmbal Lower,Rehmbal Lower I,Rehmbal Lo
 Jammu & Kashmir,6feab0aa31cc,239997,lgd,Khah No.2,Khah No. 2,Khah No Two,Khah No Two,2,2,False,False,2016,2026,same,same
 Jammu & Kashmir,714ed4eb44af,276517,lgd,Thruoo-A-1,Thuroo-A-1,Thruoo-A One,Thuroo-A One,1,1,False,False,2016,2026,other,other
 Jammu & Kashmir,a01ca395ba1d,239763,lgd,Patyari Kattlian-II,Patyari Katal,Patyari Kattlian Two,Patyari Katal,2,,False,False,2016,2026,marker_review,number_review
-Jammu & Kashmir,a5334634b5f3,7091,lgd,Sigdi-B1,Sigdi-B-1,Sigdi-B1,Sigdi-B One,1,1,False,False,2016,2026,marker_review,marker_review
+Jammu & Kashmir,a5334634b5f3,7091,lgd,Sigdi-B1,Sigdi-B-1,Sigdi-B1,Sigdi-B One,1,1,False,False,2016,2026,marker_review,directory_number_conflict
 Jammu & Kashmir,4a4098297124,7107,lgd,Pochal-A-1,Pochhal-A-I,Pochal-A One,Pochhal-A One,1,1,False,False,2016,2026,number_review,one_edit
 Jammu & Kashmir,e4e8f875e4fb,7108,lgd,Pochal-B-1,Pochhal-B-I,Pochal-B One,Pochhal-B One,1,1,False,False,2016,2026,number_review,one_edit
 Jharkhand,011a1c6b5cb4,113859,lgd,कोरीडीह 1,कोरीडीह-१,कोरीडीह One,कोरीडीह One,1,1,False,False,2015,2026,same,same
@@ -345,7 +345,7 @@ Jharkhand,e5d3942f2f11,113540,lgd,हदारी-(4),HADARI,हदारी- Fo
 Jharkhand,e7893c61be88,113793,lgd,अगैया सरमुण्डी-08,अगैयासरमुंडी,अगैया सरमुण्डी Eight,अगैयासरमुंडी,8,,False,False,2015,2026,number_review,number_review
 Jharkhand,f22becf9055d,113530,lgd,बरकाखुर्द-(12),BARKAKHURD,बरकाखुर्द- Twelve,BARKAKHURD,12,,False,False,2015,2026,different_scripts,different_scripts
 Jharkhand,f5698c239f51,111756,lgd,महेशपुर-1,MAHESHPUR 1,महेशपुर One,MAHESHPUR One,1,1,False,False,2015,2026,different_scripts,different_scripts
-Jharkhand,477ea9328c41,111708,lgd,जरका-1,JARKA 1,जरका One,JARKA One,1,1,True,False,2015,2026,different_scripts,different_scripts
+Jharkhand,477ea9328c41,111708,lgd,जरका-1,JARKA 1,जरका One,JARKA One,1,1,True,False,2015,2026,different_scripts,expansion_collision
 Jharkhand,67bedbc0cb98,114475,lgd,उदयपुरा-1,UDAIPURA  - II,उदयपुरा One,UDAIPURA  - II,1,,False,False,2015,2026,different_scripts,different_scripts
 Jharkhand,2222dcffdc03,114464,lgd,मंझौली-2,MANJHAULI (B),मंझौली Two,MANJHAULI (B),2,,False,False,2022,2026,different_scripts,different_scripts
 Jharkhand,25376c9e781c,115163,lgd,तिरूलडीह,TIRULDIH -1,तिरूलडीह,TIRULDIH One,,1,False,False,2022,2026,different_scripts,different_scripts
@@ -383,14 +383,14 @@ Rajasthan,e502c78ffd8e,36470,lgd,Rajgarh-6,Raj Garh,Rajgarh Six,Raj Garh,6,,Fals
 Rajasthan,ea44a34b518d,307263,lgd,Dholera No. 1,Dholera No.1,Dholera No One,Dholera No One,1,1,False,False,2026,2026,same,same
 Rajasthan,ef7bd4fcc8ad,36461,lgd,Kherpura-10,Kerpura,Kherpura Ten,Kerpura,10,,False,False,2026,2026,number_review,number_review
 Rajasthan,d875fdbb8ce6,294754,lgd,DEDA CHAK 3,Dedha Chak 3,DEDA CHAK Three,Dedha Chak Three,3,3,False,False,2026,2026,other,other
-Tamil Nadu,146f3e7b4218,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2026,same,same
-Tamil Nadu,5b0677e4f0e9,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2026,same,same
-Tamil Nadu,a2511c39b94d,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2026,same,same
-Tamil Nadu,a6efbcfdb44a,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2026,same,same
-Tamil Nadu,1c5918949c80,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2019,2026,same,same
-Tamil Nadu,3844d2a7a8f4,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2019,2026,same,same
-Tamil Nadu,4f06b0bb97e3,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2019,2026,same,same
-Tamil Nadu,68156cf11eaf,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2019,2026,same,same
+Tamil Nadu,146f3e7b4218,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,5b0677e4f0e9,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,a2511c39b94d,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,a6efbcfdb44a,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,1c5918949c80,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,3844d2a7a8f4,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,4f06b0bb97e3,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,68156cf11eaf,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2019,2026,same,expansion_collision
 Telangana,110477702fe7,280980,lgd,Linga,Linga-1,Linga,Linga One,,1,False,False,2019,2026,number_review,number_review
 Telangana,248db8242a6b,281480,lgd,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda One,,1,False,False,2019,2026,same,asymmetric_expansion
 Telangana,44e82e8f0df3,281054,lgd,Garkampet-I,Garkampet - I,Garkampet-I,Garkampet One,,1,False,False,2019,2026,same,asymmetric_expansion

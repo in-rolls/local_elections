@@ -336,7 +336,20 @@ def replay(output, lgd, files, admin):
     changed = pairs.left_before.ne(pairs.left_after) | pairs.right_before.ne(
         pairs.right_after
     )
-    checks = check_pairs(pairs.loc[changed])
+    checks = check_pairs(pairs)
+    # The two printed LGD labels can disagree even when one matches the ballot.
+    english_key = target.section_key.fillna("")
+    local_key = target.local_section_key.fillna("")
+    conflicting = english_key.ne("") & local_key.ne("") & english_key.ne(local_key)
+    checks.loc[target.index[conflicting], "after"] = "directory_number_conflict"
+    checks.loc[checks.collision, "after"] = "expansion_collision"
+    checks.groupby(["source", "state", "year", "after"], dropna=False).size().rename(
+        "pairs"
+    ).to_csv(output / "name_checks_by_state_year.csv")
+    checks.loc[~checks.after.isin(["same", "one_edit"])].to_parquet(
+        output / "name_review.parquet", index=False
+    )
+    checks = checks.loc[changed]
     checks.to_csv(output / "changed_name_pairs.csv", index=False)
     print(pd.crosstab([checks.source, checks.before], checks.after))
     print(

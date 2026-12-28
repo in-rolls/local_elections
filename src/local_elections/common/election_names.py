@@ -5,12 +5,13 @@ import unicodedata
 from collections import defaultdict
 
 from local_elections.common.council_linkage import (
+    base_words,
     canonical_sections,
     protected_letters,
     section_key,
     spell_sections,
+    word_edits,
 )
-from local_elections.common.council_qualifiers import base_words, word_edits
 
 # A terminal I may be an initial. Only I and II together license a series.
 _TERMINAL = re.compile(r"([^()]+?)(?:[-.\s]+([^-\s().]+)|\s*\(([^()]+)\))\.?$")

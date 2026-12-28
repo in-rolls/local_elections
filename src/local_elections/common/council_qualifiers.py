@@ -10,11 +10,13 @@ import unicodedata
 import pandas as pd
 
 from local_elections.common.council_linkage import (
+    base_words,
     canonical_sections,
     protected_letters,
     section_key,
     section_numbers,
     spell_sections,
+    word_edits,
 )
 
 # A parenthesis inside a joint name may qualify only one settlement.
@@ -196,35 +198,6 @@ def name_table(frame, rules, *, reviewed=None):
     return out
 
 
-def base_words(value):
-    # Preserve vowel signs in the comparison, without counting them as letters.
-    text = unicodedata.normalize("NFC", value.casefold())
-    text = text.replace("\u200c", "").replace("\u200d", "")
-    return tuple(
-        "".join(
-            c if c.isalnum() or unicodedata.category(c).startswith("M") else " "
-            for c in text
-        ).split()
-    )
-
-
-def word_edits(left, right, *, min_length):
-    """Return 0 or 1 edits in aligned words, or None for a withheld pair."""
-    from rapidfuzz.distance import Levenshtein
-
-    if not left or len(left) != len(right):
-        return None
-    changes = [(a, b) for a, b in zip(left, right, strict=True) if a != b]
-    if not changes:
-        return 0
-    if len(changes) > 1:
-        return None
-    a, b = changes[0]
-    if min(sum(c.isalpha() for c in word) for word in (a, b)) < min_length:
-        return None
-    return 1 if Levenshtein.distance(a, b, score_cutoff=1) == 1 else None
-
-
 def _without(words, position):
     return words[:position] + words[position + 1 :]
 
@@ -294,7 +267,7 @@ def propose_abbreviations(left, right):
         ):
             raise ValueError("Expected one row per council")
         groups = {}
-        for row in frame.dropna(subset=keys + ["english"]).itertuples():
+        for row in frame.dropna(subset=[*keys, "english"]).itertuples():
             geo = (row.state_code, row.district, row.block)
             en = base_words(row.english)
             if len(en) < 2 or not all(str(k).strip() for k in geo):
@@ -369,12 +342,19 @@ def qualified_bases(parsed, *, roman=False, include_plain=False):
         base = base.map(lambda text: canonical_sections(text, roman=roman))
         out["letters_" + suffix] = base.map(protected_letters)
         out["key_" + suffix] = base.map(base_words)
+        printed = out.english if suffix == "en" else out.local.fillna("")
+        stored = "section_key" if suffix == "en" else "local_section_key"
         out["numbers_" + suffix] = (
-            out.section_key.fillna("")
-            if suffix == "en"
-            else base.map(lambda name: section_key(name, roman=roman))
+            printed.map(lambda name: section_key(name, roman=True))
+            if roman
+            else out[stored].fillna("")
         )
-    return out
+    contradiction = (
+        out.numbers_en.ne("")
+        & out.numbers_local.ne("")
+        & out.numbers_en.ne(out.numbers_local)
+    )
+    return out.loc[~contradiction].copy()
 
 
 def propose_qualified(left, right, *, min_length, roman=False, include_plain=False):
