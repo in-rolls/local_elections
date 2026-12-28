@@ -130,7 +130,16 @@ def test_local_label_and_village_must_not_be_interchangeable():
     maps = pd.DataFrame(
         {
             "lgd_gp_code": "180306",
-            "snapshot_date": [f"{year}-01-01" for year in range(2022, 2027)],
+            "snapshot_date": [
+                "2020-04-17",
+                "2020-11-28",
+                "2021-01-11",
+                "2022-02-05",
+                "2023-02-28",
+                "2024-01-31",
+                "2025-01-31",
+                "2026-12-08",
+            ],
             "village_code": "536422",
             "gp_name": "Bori(N)",
             "village_name": "Bori (Naik)",

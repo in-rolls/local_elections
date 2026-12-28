@@ -94,7 +94,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 12,Arunachal Pradesh,Upper Subansiri,Chetam,298122,Sippi XII (A),SIPPI XII (A),A,a,,unresolved,,0
 12,Arunachal Pradesh,Upper Subansiri,Chetam,298123,Sipp II (A),SIPP II (A),A,a,,unresolved,,0
 12,Arunachal Pradesh,Upper Subansiri,Chetam,298124,Sippi II (B),SIPPI II (B),B,b,,unresolved,,0
-12,Arunachal Pradesh,Siang,Riga,244140,Pangkang (J),PANGKANG (J),J,j,,village_lead,jorkong,5
+12,Arunachal Pradesh,Siang,Riga,244140,Pangkang (J),PANGKANG (J),J,j,,village_lead,jorkong,8
 12,Arunachal Pradesh,Siang,Riga,244141,Pangkang (K),PANGKANG (J),K,k,,unresolved,,0
 12,Arunachal Pradesh,Kamle,Gepen,103378,Sigin II (A),SIGIN II (A),A,a,,unresolved,,0
 12,Arunachal Pradesh,Kamle,Gepen,103379,Sigin II (B),SIGIN II (B),B,b,,unresolved,,0
@@ -124,7 +124,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 21,Odisha,Dhenkanal,Bhuban,117240,Baruan(B),BARUAN(B),B,b,,unresolved,,0
 21,Odisha,Dhenkanal,Kamakhyanagar,117349,Baruan(K),BARUAN(K),K,k,,unresolved,,0
 21,Odisha,Ganjam,Kabisuryanagar,117811,Barida(A),BARIDA(A),A,a,,unresolved,,0
-21,Odisha,Jagatsinghapur,Tirtol,118216,Gopalpur(S),GOPALPUR(S),S,s,,village_lead,san|sankheswar,5
+21,Odisha,Jagatsinghapur,Tirtol,118216,Gopalpur(S),GOPALPUR(S),S,s,,village_lead,san|sankheswar,8
 21,Odisha,Kalahandi,Thuamul Ram Pur,275632,Podapadar (B),ପୋଡାପଦର (ବି),B,b,,unresolved,,0
 21,Odisha,Kandhamala,Chakapad,118881,Bepalamendi(B),BEPALAMENDI(B),B,b,,unresolved,,0
 21,Odisha,Kandhamala,Chakapad,118882,Bepelamendi(L),BEPELAMENDI(L),L,l,,unresolved,,0
@@ -133,7 +133,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 21,Odisha,Mayurbhanj,Badasahi,120042,Chhelia(A),CHHELIA(A),A,a,,unresolved,,0
 22,Chhattisgarh,Bastar,Bakawand,121862,Mohlai (B.),मोहलई ब,B.,b,,unresolved,,0
 22,Chhattisgarh,Bilaspur,Belha,122475,Bitkuli (D),बिटकुली द,D,d,,unresolved,,0
-22,Chhattisgarh,Bilaspur,Belha,122510,Khaira (D),खैरा,D,d,,village_lead,dagniya,5
+22,Chhattisgarh,Bilaspur,Belha,122510,Khaira (D),खैरा,D,d,,village_lead,dagniya,8
 22,Chhattisgarh,Bilaspur,Belha,122511,Khaira (L),खैरा ल,L,l,,unresolved,,0
 22,Chhattisgarh,Bilaspur,Belha,122528,Mangala (P),माँगला  प,P,p,,unresolved,,0
 22,Chhattisgarh,Bilaspur,Belha,122543,Parsada (S),परसदा स,S,s,,unresolved,,0
@@ -144,7 +144,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 22,Chhattisgarh,Bilaspur,Kota,122727,Navagaon (Son),नवागांव (सोन ),Son,son,,unresolved,,0
 22,Chhattisgarh,Bilaspur,Masturi,122995,Manikchauri (P),मानिकचौरी (प ),P,p,,unresolved,,0
 22,Chhattisgarh,Bilaspur,Masturi,295969,Karra(Hi),कर्रा (हि.),Hi,hi,,unresolved,,0
-22,Chhattisgarh,Bilaspur,Masturi,295972,Vidyadih (Ta.),विद्याडीह (टांगर),Ta.,ta,,village_lead,tangar|tanger,5
+22,Chhattisgarh,Bilaspur,Masturi,295972,Vidyadih (Ta.),विद्याडीह (टांगर),Ta.,ta,,village_lead,tangar|tanger,8
 22,Chhattisgarh,Bilaspur,Takhatpur,123292,Podi (B),पोदी (ब),B,b,,unresolved,,0
 22,Chhattisgarh,Dhamtari,Dhamtari,123792,Semra (B),सेमरा (ब),B,b,,unresolved,,0
 22,Chhattisgarh,Durg,Dhamdha,124331,Nawagaon (S),नवागांव s,S,s,,unresolved,,0
@@ -175,7 +175,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 22,Chhattisgarh,Janjgir-Champa,Baloda,125189,Navapara (Kha),नवापारा ख,Kha,kha,,unresolved,,0
 22,Chhattisgarh,Janjgir-Champa,Baloda,125190,Navapara (Ba).,नवापारा बा,Ba,ba,,unresolved,,0
 22,Chhattisgarh,Janjgir-Champa,Nawagarh,302462,Karmandi(Ke),करमंदी(केसला),Ke,ke,,unresolved,,0
-22,Chhattisgarh,Janjgir-Champa,Pamgarh,125538,Mudpar (Ba),मुडपार (बा ),Ba,ba,,village_lead,bajrang,5
+22,Chhattisgarh,Janjgir-Champa,Pamgarh,125538,Mudpar (Ba),मुडपार (बा ),Ba,ba,,village_lead,bajrang,8
 22,Chhattisgarh,Janjgir-Champa,Pamgarh,125539,Mudpar(Chu),मुडपार (चु ),Chu,chu,,unresolved,,0
 22,Chhattisgarh,Uttar Bastar Kanker,Antagarh,126062,Matla (B),मातला (ब ),B,b,,unresolved,,0
 22,Chhattisgarh,Uttar Bastar Kanker,Antagarh,296017,Matla (A),मातला (अ),A,a,,unresolved,,0
@@ -291,7 +291,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 22,Chhattisgarh,Bemetara,Bemetara,124108,Bahera (K),बहेरा (क ),K,k,,unresolved,,0
 22,Chhattisgarh,Bemetara,Bemetara,124109,Bahera (P),बहेरा (प ),P,p,,unresolved,,0
 22,Chhattisgarh,Bemetara,Bemetara,124138,Gangpur (B),गंगपुर (ब),B,b,,unresolved,,0
-22,Chhattisgarh,Bemetara,Bemetara,124178,Nawagaon (Kh),नवागांव (ख ),Kh,kh,,village_lead,khundmudi,5
+22,Chhattisgarh,Bemetara,Bemetara,124178,Nawagaon (Kh),नवागांव (ख ),Kh,kh,,village_lead,khundmudi,8
 22,Chhattisgarh,Bemetara,Berla,124212,Danganiya (B),डंगनिया (ब),B,b,,unresolved,,0
 22,Chhattisgarh,Bemetara,Berla,124213,Danganiya (Kh),डंगनिया (ख ),Kh,kh,,unresolved,,0
 22,Chhattisgarh,Sakti,Dabhara,125257,Navapara (Ma),नवापारा माँ,Ma,ma,,unresolved,,0
@@ -302,7 +302,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 22,Chhattisgarh,Sarangarh-Bilaigarh,Bilaigarh,128990,Mohtara (N),मोहतरा (न),N,n,,unresolved,,0
 22,Chhattisgarh,Sarangarh-Bilaigarh,Bilaigarh,129002,Piparbhona (Te),पिपरभोना(ते),Te,te,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Baihar,132150,Bithli(U),बिठली उ0,U,u,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Baihar,132151,Boda (M),बोदा माॅल,M,m,Mal,local_and_village,mal,5
+23,Madhya Pradesh,Balaghat,Baihar,132151,Boda (M),बोदा माॅल,M,m,Mal,local_and_village,mal,8
 23,Madhya Pradesh,Balaghat,Baihar,132153,Dhiri (F),धीरी,F,f,,ambiguous,,0
 23,Madhya Pradesh,Balaghat,Baihar,132158,Jaitpuri (F),जैतपुरी,F,f,,ambiguous,,0
 23,Madhya Pradesh,Balaghat,Baihar,132160,Jatta ( Ryt),जत्ता, Ryt,ryt,,unresolved,,0
@@ -316,13 +316,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 23,Madhya Pradesh,Balaghat,Katangi,132410,Tekadi (Bh),टेकाडी भ,Bh,bh,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Katangi,132411,Tekadi (Ka),टेकाडी का,Ka,ka,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Katangi,132412,Tekadi (M),टेकाडी म0,M,m,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Khairlanji,132458,Nawegaon(Kh),नवेगांव (ख),Kh,kh,,village_lead,khurd,5
+23,Madhya Pradesh,Balaghat,Khairlanji,132458,Nawegaon(Kh),नवेगांव (ख),Kh,kh,,village_lead,khurd,8
 23,Madhya Pradesh,Balaghat,Lalbarra,132579,Butta (H),बुटटा हृ.,H,h,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Lalbarra,132589,Dhapera (Mo),धपेरा मो.,Mo,mo,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Lalbarra,132612,Mohgaon (Dh),माेेहगांव ध.,Dh,dh,,village_lead,dhapera,5
+23,Madhya Pradesh,Balaghat,Lalbarra,132612,Mohgaon (Dh),माेेहगांव ध.,Dh,dh,,village_lead,dhapera,8
 23,Madhya Pradesh,Balaghat,Lalbarra,132613,Mohgaon (Ja),मोहगांव जा.,Ja,ja,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Lalbarra,132617,Newargaon (Wa),नेवरगांव वा.,Wa,wa,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Lalbarra,132618,Newargaon (La),नेवरगांव ला.,La,la,,village_lead,lal,5
+23,Madhya Pradesh,Balaghat,Lalbarra,132618,Newargaon (La),नेवरगांव ला.,La,la,,village_lead,lal,8
 23,Madhya Pradesh,Balaghat,Lalbarra,132629,Salhe (La),साल्हे ला.,La,la,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Lalbarra,132630,Salhe (Mo),साल्हे मो.,Mo,mo,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Lalbarra,132632,Tekadi (La),टेकाडी ला.,La,la,,unresolved,,0
@@ -335,13 +335,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 23,Madhya Pradesh,Balaghat,Paraswada,132724,Dhanwar(The),धनवर (ठे),The,the,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Paraswada,132727,Fatehpur (Ma),फतेपुर (मा),Ma,ma,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Paraswada,132731,Jagantola(M),जगनटोला (मा),M,m,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Paraswada,132735,Khairlanji (The),खैरलांजी (ठे),The,the,,village_lead,theka,5
+23,Madhya Pradesh,Balaghat,Paraswada,132735,Khairlanji (The),खैरलांजी (ठे),The,the,,village_lead,theka,8
 23,Madhya Pradesh,Balaghat,Paraswada,132739,Khursud (Ryt.),खुरसुड़ (रै),Ryt.,ryt,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Paraswada,132743,Lagma (Ryt.),लगमा (रै),Ryt.,ryt,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Paraswada,132746,Majgaon(Ma),मजगाव (मा),Ma,ma,,village_lead,mal,5
+23,Madhya Pradesh,Balaghat,Paraswada,132746,Majgaon(Ma),मजगाव (मा),Ma,ma,,village_lead,mal,8
 23,Madhya Pradesh,Balaghat,Paraswada,132748,Mohgaon (P),मोहगाव (प),P,p,,unresolved,,0
 23,Madhya Pradesh,Balaghat,Paraswada,132749,Mohgaon (Mal),मोहगाव (मा),Mal,mal,,unresolved,,0
-23,Madhya Pradesh,Balaghat,Waraseoni,132787,Dorli(Mal),डोरली(माल),Mal,mal,,village_lead,malgujari,5
+23,Madhya Pradesh,Balaghat,Waraseoni,132787,Dorli(Mal),डोरली(माल),Mal,mal,,village_lead,malgujari,8
 23,Madhya Pradesh,Barwani,Pansemal,132960,Shivnipadawa (F),शिवनीपड़ावा (वन),F,f,Forest,local_label,,0
 23,Madhya Pradesh,Barwani,Pati,132971,Chervi (F),चैरवी (वनग्राम),F,f,Forest,local_label,,0
 23,Madhya Pradesh,Barwani,Pati,132975,Devgarh (F),देवगढ़ (वनग्राम),F,f,Forest,local_label,,0
@@ -878,7 +878,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Banas Kantha,Dhanera,302786,Fatepura (Ma),ફતેપુરા (મા),Ma,ma,,village_lead,malotra,1
 24,Gujarat,Banas Kantha,Kankrej,156229,Manpura (Un),માનપુર(ઉણ),Un,un,,unresolved,,0
 24,Gujarat,Banas Kantha,Kankrej,156246,Ratanpura (Un),રતનપુરા(ઉણ),Un,un,,unresolved,,0
-24,Gujarat,Banas Kantha,Palanpur,156318,Madana (Da),મડાણા(ડાં),Da,da,,village_lead,dangiya,5
+24,Gujarat,Banas Kantha,Palanpur,156318,Madana (Da),મડાણા(ડાં),Da,da,,village_lead,dangiya,8
 24,Gujarat,Banas Kantha,Palanpur,156350,Sejalpura (V),સેજલપુરા(વ),V,v,,unresolved,,0
 24,Gujarat,Banas Kantha,Palanpur,156354,Surajpura (Khe),સુરજપુરા(ખે),Khe,khe,,unresolved,,0
 24,Gujarat,Banas Kantha,Palanpur,156361,Vasan (Dha),વાસણ(ધા),Dha,dha,,unresolved,,0
@@ -897,7 +897,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Dahod,Limkheda,158371,Gumni (Du),ગુમની(દુ),Du,du,,unresolved,,0
 24,Gujarat,Dahod,Limkheda,158376,Jetpur (Du),જેતપુર (ડુ),Du,du,,unresolved,,0
 24,Gujarat,Dahod,Limkheda,244504,Zarola (Du),ઝરોલા (ડુ),Du,du,,unresolved,,0
-24,Gujarat,Dahod,Singvad,158349,Agara (R),અગારા(આર),R,r,,village_lead,randhikpur,5
+24,Gujarat,Dahod,Singvad,158349,Agara (R),અગારા(આર),R,r,,village_lead,randhikpur,8
 24,Gujarat,Dahod,Singvad,158414,Pipaliya (R),પીપલિયા(આર),R,r,,unresolved,,0
 24,Gujarat,Dahod,Govind Guru Limdi,305280,Rampura(S),રામપુરા(સ),S,s,,unresolved,,0
 24,Gujarat,Gandhinagar,Kalol,158569,Vansajada (K),વાંસજડા,K,k,,unresolved,,0
@@ -906,13 +906,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Gandhinagar,Mansa,238451,Himmatpura (B),હિમ્મતપુરા (બી),B,b,,unresolved,,0
 24,Gujarat,Gandhinagar,Mansa,238452,Umiyanagar (B),ઉમિયાનગર(બિ),B,b,,unresolved,,0
 24,Gujarat,Gandhinagar,Mansa,244403,Amarpura (Kh),અમરપુરા(ખ),Kh,kh,,unresolved,,0
-24,Gujarat,Gandhinagar,Mansa,244425,Mandali(V),મંડાલી (વીહાર),V,v,Vihar,local_and_village,vihar,5
+24,Gujarat,Gandhinagar,Mansa,244425,Mandali(V),મંડાલી (વીહાર),V,v,Vihar,local_and_village,vihar,8
 24,Gujarat,Gandhinagar,Mansa,245432,Baliyanagar (M),બિલિયાનગર,M,m,,unresolved,,0
 24,Gujarat,Junagadh,Visavadar,160068,Ishvariya (Gir),ઇશ્વરીયા ગીર,Gir,gir,,unresolved,,0
-24,Gujarat,Kachchh,Bhuj,160278,Sumarasar (Jat),સુમરાસર(જત),Jat,jat,,village_lead,jatvali,5
+24,Gujarat,Kachchh,Bhuj,160278,Sumarasar (Jat),સુમરાસર(જત),Jat,jat,,village_lead,jatvali,8
 24,Gujarat,Kheda,Nadiad,245058,Navagam(P),નવાગામ,P,p,,unresolved,,0
 24,Gujarat,Kheda,Thasra,245067,Himatnagar(Lat),હીમ્મતનગર (લાટ),Lat,lat,,unresolved,,0
-24,Gujarat,Mahesana,Kadi,161209,Lakshmipura (A),લક્ષ્મીપુરા(આ),A,a,,village_lead,andudra,5
+24,Gujarat,Mahesana,Kadi,161209,Lakshmipura (A),લક્ષ્મીપુરા(આ),A,a,,village_lead,andudra,8
 24,Gujarat,Mahesana,Kheralu,161269,Fattepura(Khe),ફતેપુરા(ખે),Khe,khe,,unresolved,,0
 24,Gujarat,Mahesana,Kheralu,161281,Malekpur (Khe),મલેક્પુર(ખે),Khe,khe,,unresolved,,0
 24,Gujarat,Mahesana,Kheralu,161299,Vavdi (Khe),વાવડી(ખે),Khe,khe,,unresolved,,0
@@ -924,7 +924,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Mahesana,Vadnagar,161504,Shahpur (Vad),શાહપુર(વડ),Vad,vad,,unresolved,,0
 24,Gujarat,Mahesana,Vadnagar,161506,Shekhpur (Vad),શેખપુર(વડ),Vad,vad,,unresolved,,0
 24,Gujarat,Mahesana,Vadnagar,276182,Navapura(Su),નવાપુરા(સુંઢિયા),Su,su,,unresolved,,0
-24,Gujarat,Mahesana,Vijapur,161554,Motipura(T),મોતીપુરા (ટીં),T,t,,village_lead,tintodan,5
+24,Gujarat,Mahesana,Vijapur,161554,Motipura(T),મોતીપુરા (ટીં),T,t,,village_lead,tintodan,8
 24,Gujarat,Mahesana,Vijapur,237505,Anandpura(Ku),આનંદપુરા(કુ),Ku,ku,,unresolved,,0
 24,Gujarat,Mahesana,Visnagar,237514,Bajipura (Go),બાજીપુરા(ગો),Go,go,,unresolved,,0
 24,Gujarat,Mahesana,Visnagar,275817,Kankupura (Go),કંકુપુરા(ગોઠવા),Go,go,,unresolved,,0
@@ -938,9 +938,9 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Panch Mahals,Morvahadaf,162698,Pathanpur (N.V.),પથનપુર(ન.વ.),N.V.,nv,,unresolved,,0
 24,Gujarat,Panch Mahals,Shehera,162829,Sajivav (N.V.),સાજીવાવ(ન.વ.),N.V.,nv,,unresolved,,0
 24,Gujarat,Panch Mahals,Shehera,245288,Kavali(N.V.),કવાલી(ન.વ.),N.V.,nv,,unresolved,,0
-24,Gujarat,Patan,Radhanpur,163094,Kamalpur(D),કમાલપુર (ધ),D,d,,village_lead,dharavadi,5
-24,Gujarat,Patan,Radhanpur,245161,Kamalpur(S),કમાલપુર (સા),S,s,,village_lead,satun,5
-24,Gujarat,Rajkot,Jamkandorna,163584,Pipaliya (Mal),પિપલીયા માલ,Mal,mal,,village_lead,maljibhi,5
+24,Gujarat,Patan,Radhanpur,163094,Kamalpur(D),કમાલપુર (ધ),D,d,,village_lead,dharavadi,8
+24,Gujarat,Patan,Radhanpur,245161,Kamalpur(S),કમાલપુર (સા),S,s,,village_lead,satun,8
+24,Gujarat,Rajkot,Jamkandorna,163584,Pipaliya (Mal),પિપલીયા માલ,Mal,mal,,village_lead,maljibhi,8
 24,Gujarat,Rajkot,Jasdan,163628,Gadhadiya (Jam),ગઢીયા જામ,Jam,jam,,unresolved,,0
 24,Gujarat,Rajkot,Jasdan,163629,Gadhadiya (Jas),ગઢીયા જાસ,Jas,jas,,unresolved,,0
 24,Gujarat,Rajkot,Jetpur,163718,Jetalsar (Gam),જેતેલસર ગામ,Gam,gam,,unresolved,,0
@@ -958,13 +958,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Chhotaudepur,Bodeli,166859,Bamroli (K),બામરોલી (ક),K,k,,unresolved,,0
 24,Gujarat,Chhotaudepur,Kadval,301860,Mota Amadara (K),મોટા આમદ્રા,K,k,,unresolved,,0
 24,Gujarat,Mahisagar,Kadana,162480,Sarsva North (N.V.),સરસ્વા ઉત્તર નવી,N.V.,nv,,unresolved,,0
-24,Gujarat,Mahisagar,Khanpur,276443,Padedi(K),પાદેડી(ક),K,k,,village_lead,kanod,5
-24,Gujarat,Mahisagar,Santrampur,162749,Moti Rel(W),મોટીરેલ(પ),W,w,,village_lead,west,5
+24,Gujarat,Mahisagar,Khanpur,276443,Padedi(K),પાદેડી(ક),K,k,,village_lead,kanod,8
+24,Gujarat,Mahisagar,Santrampur,162749,Moti Rel(W),મોટીરેલ(પ),W,w,,village_lead,west,8
 24,Gujarat,Arvalli,Bhiloda,164355,Kundol (Pal),કુડોલ (પાલ),Pal,pal,,unresolved,,0
 24,Gujarat,Arvalli,Meghraj,302791,Pall (Bhe),પાલ્લા (ભે),Bhe,bhe,,unresolved,,0
 24,Gujarat,Arvalli,Modasa,301072,Vantada(Ka),Vantada(Ka),Ka,ka,,unresolved,,0
 24,Gujarat,Morbi,Tankara,164076,Amrapar (Tol),અમરાપર (ટોળ),Tol,tol,,unresolved,,0
-24,Gujarat,Botad,Gadhada,157276,Ingorala (G),ઇંગોરાળા (ગીર),G,g,,village_lead,girasadar,5
+24,Gujarat,Botad,Gadhada,157276,Ingorala (G),ઇંગોરાળા (ગીર),G,g,,village_lead,girasadar,8
 24,Gujarat,Vav-Tharad,Bhabhar,155879,Sanva (La),સણવા(લા),La,la,,unresolved,,0
 24,Gujarat,Vav-Tharad,Bhabhar,155885,Vadana (A),વડાણા(અ),A,a,,unresolved,,0
 24,Gujarat,Vav-Tharad,Deodar,300944,Navapura(Ja),Navapura(Ja),Ja,ja,,unresolved,,0
@@ -973,15 +973,15 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 24,Gujarat,Vav-Tharad,Lakhani,300961,Amarapura (Va),Amarapura (Va),Va,va,,unresolved,,0
 27,Maharashtra,Akola,Akot,272886,Somthana (Bu),सोमठाना (बु),Bu,bu,Budruk,local_label,budruk,4
 27,Maharashtra,Amravati,Dharni,169934,Dhulghat (G),धूळघाट (ग),G,g,,village_lead,gadga,4
-27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170447,Adgaon (J),आडगांव जेहुर,J,j,Jehur,local_and_village,jehur,5
-27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170448,Adgaon (P),आडगांव पिशोर,P,p,Pishor,local_and_village,pishor,5
-27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170470,Bramhani (G),ब्राम्हणी गराडा,G,g,,village_lead,garada,1
+27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170447,Adgaon (J),आडगांव जेहुर,J,j,Jehur,local_and_village,jehur,8
+27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170448,Adgaon (P),आडगांव पिशोर,P,p,Pishor,local_and_village,pishor,8
+27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170470,Bramhani (G),ब्राम्हणी गराडा,G,g,,village_lead,garada,4
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170477,Chincholi (L),चिंचोली लिंबाजी,L,l,,unresolved,,0
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170480,Deogaon (R),देवगांव रंगारी,R,r,,village_lead,rangari,4
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170499,Hiwarkheda (N),हिवरखेडा नांदगिरवाडी,N,n,,village_lead,nandgir,4
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170504,Jamdi (J),जामडी जा,J,j,,village_lead,jahagir,4
-27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170516,Kolambi (M),कोळंबी मां,M,m,,village_lead,majra,5
-27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170523,Malegaon (T),माळेगांव ठोकळ,T,t,Thokal,local_and_village,thokal,5
+27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170516,Kolambi (M),कोळंबी मां,M,m,,village_lead,majra,8
+27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170523,Malegaon (T),माळेगांव ठोकळ,T,t,Thokal,local_and_village,thokal,8
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170535,Nevpur (J),नेवपुर जहांगीर,J,j,,unresolved,,0
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170564,Takali (L),टाकली(ल),L,l,,unresolved,,0
 27,Maharashtra,Chhatrapati Sambhajinagar,Kanand,170576,Wadgaon (J),वडगांव जा,J,j,,village_lead,jadhav,4
@@ -989,7 +989,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Chhatrapati Sambhajinagar,Phulambri,170741,Dongagaon (S),डोंगागाव (स),S,s,,unresolved,,0
 27,Maharashtra,Chhatrapati Sambhajinagar,Phulambri,170743,Gevrai (Gu),गेवराई (गु),Gu,gu,,unresolved,,0
 27,Maharashtra,Chhatrapati Sambhajinagar,Phulambri,170789,Wanegaon (K),वनेगाव (क),K,k,,ambiguous,,0
-27,Maharashtra,Chhatrapati Sambhajinagar,Sillod,170868,Pimpalgaon (P),पिंपळगाव (प) ,P,p,,village_lead,peth,5
+27,Maharashtra,Chhatrapati Sambhajinagar,Sillod,170868,Pimpalgaon (P),पिंपळगाव (प) ,P,p,,village_lead,peth,8
 27,Maharashtra,Chhatrapati Sambhajinagar,Vaijapur,171038,Panvi (Kh),पानवी ब्के ,Kh,kh,,one_script,,0
 27,Maharashtra,Beed,Ambajogai,171087,Dhanora (K),धानोरा खु.,K,k,Khurd,local_label,,0
 27,Maharashtra,Beed,Ambajogai,171093,Hiwara (K),हवरे (क),K,k,,ambiguous,,0
@@ -997,7 +997,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Beed,Ambajogai,237013,Patoda (M),पातोदा (म) ,M,m,,village_lead,mamdapur,4
 27,Maharashtra,Beed,Ashti,171144,Ashta (Hn),आष्टा (न),Hn,hn,,unresolved,,0
 27,Maharashtra,Beed,Ashti,171175,Karkhel (Bk),कारखेल (ब्के),Bk,bk,,one_script,,0
-27,Maharashtra,Beed,Ashti,171187,Pargaon (Jo),परगाव (जो,Jo,jo,,village_lead,jogeshwari,5
+27,Maharashtra,Beed,Ashti,171187,Pargaon (Jo),परगाव (जो,Jo,jo,,village_lead,jogeshwari,8
 27,Maharashtra,Beed,Ashti,171197,Sheri (Bk),शेरी (ब्के) ,Bk,bk,,one_script,,0
 27,Maharashtra,Beed,Ashti,171198,Sheri (Kh),शेरी (ख) ,Kh,kh,,one_script,,0
 27,Maharashtra,Beed,Ashti,237036,Kanadi (Bk),कानडी (ब्के),Bk,bk,,one_script,,0
@@ -1015,9 +1015,9 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Beed,Kaij,171539,Borgaon (Bk),बोरगाव बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Beed,Majalgaon,171657,Hiwara (Bk),हिवरा (बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Beed,Majalgaon,171664,Kherda (Kh),खेर्डा (खु.),Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Beed,Majalgaon,171686,Pimpalgaon (Na),पिंपळगांव (ना.),Na,na,,village_lead,nakhale,5
+27,Maharashtra,Beed,Majalgaon,171686,Pimpalgaon (Na),पिंपळगांव (ना.),Na,na,,village_lead,nakhale,8
 27,Maharashtra,Beed,Majalgaon,171687,Pimpri (Kh),पिंपरी (खु.),Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Beed,Majalgaon,171713,Surdi (N),सुर्डी ( न.),N,n,,village_lead,najik,5
+27,Maharashtra,Beed,Majalgaon,171713,Surdi (N),सुर्डी ( न.),N,n,,village_lead,najik,8
 27,Maharashtra,Beed,Majalgaon,171718,Telgaon (Kh),तेलगांव (खु.),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Beed,Majalgaon,171719,Umri (Bk),उंम्‍बरी (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Beed,Majalgaon,171721,Wangi (Bk),वांगी (बु.),Bk,bk,Budruk,local_label,,0
@@ -1035,18 +1035,18 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Bhandara,Bhandara,172037,Tekepar (Do),टेकेपार (दु),Do,do,,unresolved,,0
 27,Maharashtra,Bhandara,Bhandara,172038,Tekepar (Pu),टेकेपार (पु),Pu,pu,,unresolved,,0
 27,Maharashtra,Bhandara,Bhandara,272751,Sangam (Pu),संगम (पु),Pu,pu,,unresolved,,0
-27,Maharashtra,Bhandara,Bhandara,273763,Sirasghat (Pu),सिरसघाट (पु),Pu,pu,,village_lead,punarvasit,5
+27,Maharashtra,Bhandara,Bhandara,273763,Sirasghat (Pu),सिरसघाट (पु),Pu,pu,,village_lead,punarvasit,8
 27,Maharashtra,Bhandara,Bhandara,274022,Salebardi (Si),सालेबर्डी (सी),Si,si,,unresolved,,0
 27,Maharashtra,Bhandara,Bhandara,276418,Maudi (Pu),मौदी (पु),Pu,pu,,unresolved,,0
 27,Maharashtra,Bhandara,Bhandara,276431,Jamgaon-Wadad (Pu),जामगांव-वडद (पु),Pu,pu,,unresolved,,0
 27,Maharashtra,Bhandara,Lakhani,172152,Murmadi(Sa),मुरमाडी स,Sa,sa,,unresolved,,0
-27,Maharashtra,Bhandara,Tumsar,172455,Mohagaon(Kh),मोहागाव ख,Kh,kh,,village_lead,khadan,5
+27,Maharashtra,Bhandara,Tumsar,172455,Mohagaon(Kh),मोहागाव ख,Kh,kh,,village_lead,khadan,8
 27,Maharashtra,Bhandara,Tumsar,172460,Parsawada(De),परसवाडा दे,De,de,,unresolved,,0
 27,Maharashtra,Bhandara,Tumsar,172483,Sukadi(De),सुकडी दे,De,de,,unresolved,,0
 27,Maharashtra,Buldhana,Khamgaon,273768,Khamgaon (R),खामगाव (ग्रा),R,r,,unresolved,,0
 27,Maharashtra,Chandrapur,Bhadrawati,173381,Chalbardi (Ko),चालबर्डी को.,Ko,ko,,unresolved,,0
 27,Maharashtra,Chandrapur,Bhadrawati,173405,Kodewada (Ma),कोकेवाडा मा.,Ma,ma,,unresolved,,0
-27,Maharashtra,Chandrapur,Bhadrawati,173408,Mangli (Ry),मांगली रै.,Ry,ry,,village_lead,raiyyatwari,5
+27,Maharashtra,Chandrapur,Bhadrawati,173408,Mangli (Ry),मांगली रै.,Ry,ry,,village_lead,raiyyatwari,8
 27,Maharashtra,Chandrapur,Bhadrawati,173415,Nandori (Bk),नंदोरी बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Chandrapur,Bhadrawati,173422,Pipri (D),पिपरी,D,d,,unresolved,,0
 27,Maharashtra,Chandrapur,Bhadrawati,173427,Shegaon (Kh),शेगाव खु.,Kh,kh,Khurd,local_label,,0
@@ -1056,7 +1056,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Chandrapur,Jiwati,173695,Chikhali (Kh),चिखलि (खु),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Chandrapur,Mul,173790,Chikhali (Kh),चिखली खु.,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Dhule,Sakri,174324,Bhadgaon (V),भादगांव(व),V,v,,unresolved,,0
-27,Maharashtra,Dhule,Sakri,174336,Chhadwel (K),छडवेल(क),K,k,,village_lead,korde,5
+27,Maharashtra,Dhule,Sakri,174336,Chhadwel (K),छडवेल(क),K,k,,village_lead,korde,8
 27,Maharashtra,Dhule,Sakri,174337,Chhadwel (P),छडवेल(प),P,p,,unresolved,,0
 27,Maharashtra,Dhule,Sakri,174368,Hatti (Bk.),हट्टी बु.,Bk.,bk,Budruk,local_label,,0
 27,Maharashtra,Dhule,Sakri,174369,Hatti (Kh),हट्टी खु.,Kh,kh,Khurd,local_label,,0
@@ -1066,23 +1066,23 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Gadchiroli,Aheri,174736,Kishtapur (Vel),किष्टापूर  वेळ,Vel,vel,,unresolved,,0
 27,Maharashtra,Gadchiroli,Aheri,174739,Mahagaon (Bk.),महागाव  बु,Bk.,bk,Budruk,local_label,,0
 27,Maharashtra,Gadchiroli,Aheri,174740,Mahagaon (Khu.),महागाव खु,Khu.,khu,Khurd,local_label,,0
-27,Maharashtra,Gadchiroli,Armori,174763,Bori (C.),बोरी (चक),C.,c,Chak,local_and_village,chak,5
+27,Maharashtra,Gadchiroli,Armori,174763,Bori (C.),बोरी (चक),C.,c,Chak,local_and_village,chak,8
 27,Maharashtra,Gadchiroli,Armori,174764,Chamorshi (M.),चामोर्शी (माल),M.,m,,unresolved,,0
 27,Maharashtra,Gadchiroli,Armori,174767,Deloda (B.),देलोडा (बु.),B.,b,Budruk,local_label,,0
 27,Maharashtra,Gadchiroli,Armori,174776,Koregaon (W.),कोरेगाव (रांगी),W.,w,,unresolved,,0
 27,Maharashtra,Gadchiroli,Armori,174786,Shivani (B.),शिवनी (बु.),B.,b,Budruk,local_label,,0
 27,Maharashtra,Gadchiroli,Bhamaragad,174804,Laheri (S.),लहेरी स,S.,s,,unresolved,,0
-27,Maharashtra,Gadchiroli,Chamorshi,174815,Amgaon (M.),आमगाव म,M.,m,,village_lead,mahal,5
+27,Maharashtra,Gadchiroli,Chamorshi,174815,Amgaon (M.),आमगाव म,M.,m,,village_lead,mahal,8
 27,Maharashtra,Gadchiroli,Chamorshi,174819,Bhadbhidi (B.),भाड्भिडी बी,B.,b,,ambiguous,,0
-27,Maharashtra,Gadchiroli,Chamorshi,174820,Bhadbhidi (M.),भाड्भिडी म,M.,m,,village_lead,mokasa,5
-27,Maharashtra,Gadchiroli,Chamorshi,174831,Ganpur (Rai),गणपूर राई,Rai,rai,,village_lead,raiyyatwari,5
-27,Maharashtra,Gadchiroli,Chamorshi,174846,Kunghada (Rai),कुनघाडा राई,Rai,rai,,village_lead,raiyyatwari,5
+27,Maharashtra,Gadchiroli,Chamorshi,174820,Bhadbhidi (M.),भाड्भिडी म,M.,m,,village_lead,mokasa,8
+27,Maharashtra,Gadchiroli,Chamorshi,174831,Ganpur (Rai),गणपूर राई,Rai,rai,,village_lead,raiyyatwari,8
+27,Maharashtra,Gadchiroli,Chamorshi,174846,Kunghada (Rai),कुनघाडा राई,Rai,rai,,village_lead,raiyyatwari,8
 27,Maharashtra,Gadchiroli,Chamorshi,174851,Madeamgaon (M.),माडेमगाव म,M.,m,,unresolved,,0
-27,Maharashtra,Gadchiroli,Chamorshi,174853,Mohurli (Mo),मोहुर्ली म,Mo,mo,,village_lead,mokasa,5
-27,Maharashtra,Gadchiroli,Chamorshi,174854,Markanda (K.),मार्कंडा के,K.,k,,village_lead,kansoba,5
-27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174891,Bodadha (G.),बोदाधा जी,G.,g,,village_lead,gaoganna,5
-27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174893,Dongargaon (H.),डोंगरगाव ह,H.,h,,village_lead,halbi,5
-27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174895,Kasari (T.),कासारी ती,T.,t,,village_lead,tukum,5
+27,Maharashtra,Gadchiroli,Chamorshi,174853,Mohurli (Mo),मोहुर्ली म,Mo,mo,,village_lead,mokasa,8
+27,Maharashtra,Gadchiroli,Chamorshi,174854,Markanda (K.),मार्कंडा के,K.,k,,village_lead,kansoba,8
+27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174891,Bodadha (G.),बोदाधा जी,G.,g,,village_lead,gaoganna,8
+27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174893,Dongargaon (H.),डोंगरगाव ह,H.,h,,village_lead,halbi,8
+27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174895,Kasari (T.),कासारी ती,T.,t,,village_lead,tukum,8
 27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174899,Koregaon (C.),कोरेगाव सी,C.,c,,unresolved,,0
 27,Maharashtra,Gadchiroli,Desaiganj (Wadsa),174901,Pimpalgaon (H.),पिंपळगाव ह,H.,h,,unresolved,,0
 27,Maharashtra,Gadchiroli,Dhanora,174929,Jangada (B.),जन्गडा ब,B.,b,,ambiguous,,0
@@ -1101,9 +1101,9 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Gadchiroli,Sironcha,175161,Madaram (Ryt.),मदाराम रयत,Ryt.,ryt,,unresolved,,0
 27,Maharashtra,Gadchiroli,Sironcha,175173,Ramanjapur (Vl),रामन्जापूर वल,Vl,vl,,unresolved,,0
 27,Maharashtra,Gondia,Arjuni Morgaon,175257,Bondgaon (Sur.),बोन्द्गाव सर,Sur.,sur,,unresolved,,0
-27,Maharashtra,Gondia,Arjuni Morgaon,175296,Parsodi (R.),परसोडी र,R.,r,,village_lead,rai,5
-27,Maharashtra,Gondia,Arjuni Morgaon,175312,Vihirgaon(Bar),विहीरगाव बार,Bar,bar,,village_lead,baradya,5
-27,Maharashtra,Gondia,Arjuni Morgaon,175313,Wadegaon(Ban),वाडेगाव बन,Ban,ban,,village_lead,bandhya|bandya,5
+27,Maharashtra,Gondia,Arjuni Morgaon,175296,Parsodi (R.),परसोडी र,R.,r,,village_lead,rai,8
+27,Maharashtra,Gondia,Arjuni Morgaon,175312,Vihirgaon(Bar),विहीरगाव बार,Bar,bar,,village_lead,baradya,8
+27,Maharashtra,Gondia,Arjuni Morgaon,175313,Wadegaon(Ban),वाडेगाव बन,Ban,ban,,village_lead,bandhya|bandya,8
 27,Maharashtra,Gondia,Arjuni Morgaon,175314,Wadegaon (Sta),वाडेगाव स्ता,Sta,sta,,unresolved,,0
 27,Maharashtra,Gondia,Deori,175324,Borgaon(Baz.),बोरगाव बाज,Baz.,baz,,unresolved,,0
 27,Maharashtra,Gondia,Deori,175356,Palandur (Jam.),पालांदूर जाम,Jam.,jam,,unresolved,,0
@@ -1154,7 +1154,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Hingoli,Sengaon,176203,Choundhi (Bk),चोंढी (बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Hingoli,Sengaon,176204,Choundhi (Kh),चोंढी (खु),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Hingoli,Sengaon,176207,Deoulgaon (J),देऊळगाव,J,j,,unresolved,,0
-27,Maharashtra,Hingoli,Sengaon,176209,Dhanora (B),धानोरा (बु),B,b,,review,banjara,5
+27,Maharashtra,Hingoli,Sengaon,176209,Dhanora (B),धानोरा (बु),B,b,,review,banjara,8
 27,Maharashtra,Hingoli,Sengaon,176225,Jambhrun (Bk),जाभंरून (बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Hingoli,Sengaon,176226,Jamathi (Bk),जामठी(बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Hingoli,Sengaon,176227,Jawala (Bk),जवळा (बु),Bk,bk,Budruk,local_label,,0
@@ -1175,23 +1175,23 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Latur,Ahemadpur,179238,Dhanori (Bk),धानोरी बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179239,Dhanora (Kh),धानोरा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179250,Hangarga (Kh),हंगरगा खुर्द,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Latur,Ahemadpur,179255,Hipparga (Kop),हिप्परगा कोप,Kop,kop,,village_lead,kopdev,5
+27,Maharashtra,Latur,Ahemadpur,179255,Hipparga (Kop),हिप्परगा कोप,Kop,kop,,village_lead,kopdev,8
 27,Maharashtra,Latur,Ahemadpur,179267,Kumtha (Bk),कुमठा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179272,Malegaon (Kh),मालेगाव खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179283,Nandura (Bk),नांदुर्गा,Bk,bk,,one_script,,0
 27,Maharashtra,Latur,Ahemadpur,179284,Nandura (Kh),नांदुर्गा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179291,Sangavi (Su),सांगवी सु,Su,su,,unresolved,,0
-27,Maharashtra,Latur,Ahemadpur,179294,Sawargaon (Ro),सावरगाव रो,Ro,ro,,village_lead,rokda,5
+27,Maharashtra,Latur,Ahemadpur,179294,Sawargaon (Ro),सावरगाव रो,Ro,ro,,village_lead,rokda,8
 27,Maharashtra,Latur,Ahemadpur,179298,Sindagi (Bk),सिंदगी बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Latur,Ahemadpur,179299,Shiwankhed (Kh),शिवनखेड,Kh,kh,,one_script,,0
 27,Maharashtra,Latur,Ahemadpur,179300,Sindgi (Kh),सिंदगी खुर्द,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Latur,Ahemadpur,179303,Sunegaon (Se),सुनेगाव सी,Se,se,,village_lead,shendri,5
-27,Maharashtra,Latur,Ahemadpur,179304,Takalgaon (Ka),टाकळगाव का,Ka,ka,,village_lead,kam|kamkhed,5
+27,Maharashtra,Latur,Ahemadpur,179303,Sunegaon (Se),सुनेगाव सी,Se,se,,village_lead,shendri,8
+27,Maharashtra,Latur,Ahemadpur,179304,Takalgaon (Ka),टाकळगाव का,Ka,ka,,village_lead,kam|kamkhed,8
 27,Maharashtra,Latur,Ausa,179334,Borgaon (N),बोरगाव न,N,n,,unresolved,,0
 27,Maharashtra,Latur,Ausa,179365,Jawalga (Pom),जवळगा पोम,Pom,pom,,village_lead,pomadevi,4
 27,Maharashtra,Latur,Ausa,179389,Masalga (Kh),मसलगा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Ausa,179406,Shiwani (Bu),शिवणी बु,Bu,bu,Budruk,local_label,,0
-27,Maharashtra,Latur,Ausa,179408,Sindala (Lo),सिंदाला लो,Lo,lo,,village_lead,lohara,1
+27,Maharashtra,Latur,Ausa,179408,Sindala (Lo),सिंदाला लो,Lo,lo,,village_lead,lohara,4
 27,Maharashtra,Latur,Ausa,179414,Tungi (Bu),तुंगी बु,Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Latur,Ausa,179417,Umbadga (Kh),उंबडगा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Ausa,179419,Utti (Bk),उटी बु,Bk,bk,Budruk,local_label,,0
@@ -1207,7 +1207,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Latur,Chakur,179500,Zari (Kh),झरी खू,Kh,kh,,one_script,,0
 27,Maharashtra,Latur,Deoni,179511,Bombali (Kh),बोंबली खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Deoni,179516,Deoni (Kh),देवणी  खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Latur,Deoni,179543,Talegaon (Bho),तळेगाव भो,Bho,bho,,village_lead,bhogeshwar,5
+27,Maharashtra,Latur,Deoni,179543,Talegaon (Bho),तळेगाव भो,Bho,bho,,village_lead,bhogeshwar,8
 27,Maharashtra,Latur,Jalkot,179550,Borgaon (Kh),बोरगाव खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Jalkot,179556,Ekurga (Kh),एकुर्गा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Jalkot,179563,Jagalpur (Bk),जगलपूर बु,Bk,bk,Budruk,local_label,,0
@@ -1216,7 +1216,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Latur,Jalkot,179576,Patoda (Bk),पाटोदा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Latur,Jalkot,179577,Patoda (Kh),पाटोदा खुर्द,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Latur,179606,Borgaon (Bk),बोरगाव बू,Bk,bk,,one_script,,0
-27,Maharashtra,Latur,Latur,179615,Chincholi (B),चिंचोली ब,B,b,,village_lead,ballalnath,5
+27,Maharashtra,Latur,Latur,179615,Chincholi (B),चिंचोली ब,B,b,,village_lead,ballalnath,8
 27,Maharashtra,Latur,Latur,179629,Harangul (Bk),हरंगुळ बू,Bk,bk,,one_script,,0
 27,Maharashtra,Latur,Latur,179630,Harangul (Kh),हरंगुळ खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Latur,Latur,179632,Jawalga (Bk),जवळगा बु,Bk,bk,Budruk,local_label,,0
@@ -1226,13 +1226,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Latur,Latur,179685,Shivani (Kh),शिवणी खू,Kh,kh,,one_script,,0
 27,Maharashtra,Latur,Latur,179688,Takali (Bk),टाकळी बू,Bk,bk,,one_script,,0
 27,Maharashtra,Latur,Latur,179693,Uti (Kh),उटी खू,Kh,kh,,one_script,,0
-27,Maharashtra,Latur,Nilanga,179699,Ambewadi (M),आंबेवाडी म,M,m,,village_lead,masalga,5
+27,Maharashtra,Latur,Nilanga,179699,Ambewadi (M),आंबेवाडी म,M,m,,village_lead,masalga,8
 27,Maharashtra,Latur,Nilanga,179700,Ambulga (Bk),अंबुलगा बू,Bk,bk,,one_script,,0
 27,Maharashtra,Latur,Nilanga,179702,Ambulga (Vi),अंबुलगा वी,Vi,vi,,unresolved,,0
-27,Maharashtra,Latur,Nilanga,179719,Chincholi (B),चिंचोली ब,B,b,,village_lead,bha|bhangar,5
+27,Maharashtra,Latur,Nilanga,179719,Chincholi (B),चिंचोली ब,B,b,,village_lead,bha|bhangar,8
 27,Maharashtra,Latur,Nilanga,179720,Chincholi (S),चिंचोली स,S,s,,unresolved,,0
 27,Maharashtra,Latur,Nilanga,179725,Dongargaon (H),डोंगरगाव ह,H,h,,unresolved,,0
-27,Maharashtra,Latur,Nilanga,179732,Halsi (Tu),हलसी तू,Tu,tu,,village_lead,tugaon,5
+27,Maharashtra,Latur,Nilanga,179732,Halsi (Tu),हलसी तू,Tu,tu,,village_lead,tugaon,8
 27,Maharashtra,Latur,Nilanga,179734,Hanmantwadi (Ab),हणमंतवाडी अ.बू,Ab,ab,,unresolved,,0
 27,Maharashtra,Latur,Nilanga,179737,Hangarga (Si),हंगरगा सी,Si,si,,unresolved,,0
 27,Maharashtra,Latur,Nilanga,179738,Hanmantwadi (H),हणमंतवाडी ह,H,h,,village_lead,hadoli,4
@@ -1276,20 +1276,20 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nagpur,Hingna,180076,Digdoh(P),डिगडोह पांडे,P,p,,village_lead,pande,4
 27,Maharashtra,Nagpur,Hingna,180088,Khari(P),खैरी पन्नासे,P,p,,unresolved,,0
 27,Maharashtra,Nagpur,Hingna,180089,Khapri(G),खापरी गांधी,G,g,,unresolved,,0
-27,Maharashtra,Nagpur,Hingna,180090,Khapri(M),खापरी मोरे,M,m,,village_lead,moreshwar,5
+27,Maharashtra,Nagpur,Hingna,180090,Khapri(M),खापरी मोरे,M,m,,village_lead,moreshwar,8
 27,Maharashtra,Nagpur,Hingna,180091,Kinhi(D),किन्ही धनोली,D,d,,village_lead,dhanoli,4
 27,Maharashtra,Nagpur,Hingna,180092,Kirmiti(Bh),किरमिठी भारकस,Bh,bh,,village_lead,bharkas,4
 27,Maharashtra,Nagpur,Hingna,180097,Mohgaon(Z),मोहगाव(झिल्पी),Z,z,,unresolved,,0
 27,Maharashtra,Nagpur,Hingna,180102,Pendhri(D),पेंढरी देवळी,D,d,,unresolved,,0
 27,Maharashtra,Nagpur,Hingna,180107,Sawangi(A),सावंगी आसोला,A,a,,unresolved,,0
-27,Maharashtra,Nagpur,Hingna,180108,Sawangi(D),सावंगी देवळी,D,d,Devali,local_and_village,devali,5
+27,Maharashtra,Nagpur,Hingna,180108,Sawangi(D),सावंगी देवळी,D,d,Devali,local_and_village,devali,8
 27,Maharashtra,Nagpur,Hingna,180111,Sukli(G),सुकळी गुपचूप,G,g,,unresolved,,0
 27,Maharashtra,Nagpur,Hingna,180115,Wadgaon(G),वडगाव गुजर,G,g,,unresolved,,0
 27,Maharashtra,Nagpur,Kalmeshwar,180120,Borgaon (Bu),बोरगाव बु,Bu,bu,Budruk,local_label,,0
-27,Maharashtra,Nagpur,Kalmeshwar,180130,Khairi(L),खैरी ल.,L,l,,village_lead,lakhama|lakhmaji,5
-27,Maharashtra,Nagpur,Kalmeshwar,180146,Pardi(De),पारडी देश,De,de,Desh,local_and_village,desh,5
-27,Maharashtra,Nagpur,Kalmeshwar,180147,Parsodi(W),परसोडी व,W,w,,village_lead,wakil,1
-27,Maharashtra,Nagpur,Kalmeshwar,180149,Pipla (Kin),पिपळा किन,Kin,kin,,village_lead,kinkheda,5
+27,Maharashtra,Nagpur,Kalmeshwar,180130,Khairi(L),खैरी ल.,L,l,,village_lead,lakhama|lakhmaji,8
+27,Maharashtra,Nagpur,Kalmeshwar,180146,Pardi(De),पारडी देश,De,de,Desh,local_and_village,desh,8
+27,Maharashtra,Nagpur,Kalmeshwar,180147,Parsodi(W),परसोडी व,W,w,,village_lead,wakil,4
+27,Maharashtra,Nagpur,Kalmeshwar,180149,Pipla (Kin),पिपळा किन,Kin,kin,,village_lead,kinkheda,8
 27,Maharashtra,Nagpur,Kalmeshwar,180151,Sawali (Bu),सावळी बु,Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Nagpur,Kalmeshwar,180152,Sawli(Kh),सावळी खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nagpur,Kalmeshwar,180153,Sawangi(G),सावंगी घो,G,g,,unresolved,,0
@@ -1299,24 +1299,24 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nagpur,Kamptee,180189,Kapsi(Bu),कापसी बु,Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Nagpur,Kamptee,180210,Tarodi(Bu),तरोडी बु,Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Nagpur,Katol,180218,Ambala(So),अंबाला सो,So,so,,unresolved,,0
-27,Maharashtra,Nagpur,Katol,180224,Chikhali(Ma),चिखली मा,Ma,ma,,village_lead,masod,5
+27,Maharashtra,Nagpur,Katol,180224,Chikhali(Ma),चिखली मा,Ma,ma,,village_lead,masod,8
 27,Maharashtra,Nagpur,Katol,180232,Digras(Bu),दिग्रस बु,Bu,bu,Budruk,local_label,,0
-27,Maharashtra,Nagpur,Katol,180235,Dorli(Bha),डोरली भा,Bha,bha,,village_lead,bhandwalkar,1
+27,Maharashtra,Nagpur,Katol,180235,Dorli(Bha),डोरली भा,Bha,bha,,village_lead,bhandwalkar,4
 27,Maharashtra,Nagpur,Katol,180236,Dorli(Bhi),डोरली भि,Bhi,bhi,,unresolved,,0
 27,Maharashtra,Nagpur,Katol,180243,Gondi(Moh),गोनडी मोह,Moh,moh,,unresolved,,0
 27,Maharashtra,Nagpur,Katol,180246,Esapur(Bu),इसापूर बु,Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Nagpur,Katol,180247,Esapur(Kh),इसापूर खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nagpur,Katol,180249,Kachari(Sa),कचारी सा,Sa,sa,,village_lead,savanga,5
+27,Maharashtra,Nagpur,Katol,180249,Kachari(Sa),कचारी सा,Sa,sa,,village_lead,savanga,8
 27,Maharashtra,Nagpur,Katol,180253,Khari(Kh),खारी ख,Kh,kh,,one_script,,0
 27,Maharashtra,Nagpur,Katol,180255,Khandala(Kh),खंडाळा (ख),Kh,kh,,one_script,,0
-27,Maharashtra,Nagpur,Katol,180280,Pardi(Got),पारडी  गोट,Got,got,,village_lead,gotmare,5
+27,Maharashtra,Nagpur,Katol,180280,Pardi(Got),पारडी  गोट,Got,got,,village_lead,gotmare,8
 27,Maharashtra,Nagpur,Katol,180293,Wai(Ku),वाई  ख,Ku,ku,,unresolved,,0
 27,Maharashtra,Nagpur,Katol,180295,Wandali(Kh),वंडाली ख,Kh,kh,,one_script,,0
-27,Maharashtra,Nagpur,Kuhi,180306,Bori(N),बोरी(नाईक),N,n,Naik,local_and_village,naik,5
+27,Maharashtra,Nagpur,Kuhi,180306,Bori(N),बोरी(नाईक),N,n,Naik,local_and_village,naik,8
 27,Maharashtra,Nagpur,Kuhi,180319,Hardoli(N),हरदोली(नाईक),N,n,,unresolved,,0
-27,Maharashtra,Nagpur,Kuhi,180335,Pachkhedi(G),पचखेडी(गा),G,g,,village_lead,gandli,1
-27,Maharashtra,Nagpur,Kuhi,180337,Parsodi(R),परसोडी राजा,R,r,Raja,local_and_village,raja,5
-27,Maharashtra,Nagpur,Kuhi,180356,Wadegaon(K),वडेगाव(काळे),K,k,Kale,local_and_village,kale,5
+27,Maharashtra,Nagpur,Kuhi,180335,Pachkhedi(G),पचखेडी(गा),G,g,,village_lead,gandli,4
+27,Maharashtra,Nagpur,Kuhi,180337,Parsodi(R),परसोडी राजा,R,r,Raja,local_and_village,raja,8
+27,Maharashtra,Nagpur,Kuhi,180356,Wadegaon(K),वडेगाव(काळे),K,k,Kale,local_and_village,kale,8
 27,Maharashtra,Nagpur,Kuhi,180357,Wadegon(Ma),वडेगाव(मा),Ma,ma,,unresolved,,0
 27,Maharashtra,Nagpur,Mouda,180324,Kharada (Pu),खराडा (पु.),Pu,pu,,village_lead,punarvasit,3
 27,Maharashtra,Nagpur,Mouda,180364,Aashti(Nav),आष्टी नवेगाव,Nav,nav,,unresolved,,0
@@ -1326,8 +1326,8 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nagpur,Nagpur,180454,Kapsi(Ku),कापसी(खु),Ku,ku,,one_script,,0
 27,Maharashtra,Nagpur,Nagpur,180467,Panjri(Bu),पांजरी(बु),Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Nagpur,Nagpur,180468,Panjri(Lo),पांजरी(लो),Lo,lo,,unresolved,,0
-27,Maharashtra,Nagpur,Nagpur,180475,Salai(G),सालई(गो),G,g,,village_lead,gadhani|godhani,5
-27,Maharashtra,Nagpur,Nagpur,180480,Sonegaon(Lo),सोनेगाव(लो),Lo,lo,,village_lead,lodhi,5
+27,Maharashtra,Nagpur,Nagpur,180475,Salai(G),सालई(गो),G,g,,village_lead,gadhani|godhani,8
+27,Maharashtra,Nagpur,Nagpur,180480,Sonegaon(Lo),सोनेगाव(लो),Lo,lo,,village_lead,lodhi,8
 27,Maharashtra,Nagpur,Nagpur,180481,Sonegaon(Ni),सोनेगाव(नि),Ni,ni,,village_lead,nipani,4
 27,Maharashtra,Nagpur,Nagpur,180482,Sonegaon(B),सोनेगाव(बो),B,b,,village_lead,bori,4
 27,Maharashtra,Nagpur,Narkhed,180494,Ambala(De),अंबाडा(दे),De,de,,unresolved,,0
@@ -1340,15 +1340,15 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nagpur,Narkhed,180515,Khapa(Gu),खापा(खु),Gu,gu,,village_lead,ghudan,4
 27,Maharashtra,Nagpur,Narkhed,180534,Mohagaon(B),मोहगाव(भ),B,b,,ambiguous,,0
 27,Maharashtra,Nagpur,Narkhed,180536,Parsodi(Di),परसोडी(दि),Di,di,,unresolved,,0
-27,Maharashtra,Nagpur,Narkhed,180540,Pipla(Ke),पिपळा(के),Ke,ke,,village_lead,kewalram,5
+27,Maharashtra,Nagpur,Narkhed,180540,Pipla(Ke),पिपळा(के),Ke,ke,,village_lead,kewalram,8
 27,Maharashtra,Nagpur,Narkhed,180545,Saiwada(A),सायवाडा(अ),A,a,,unresolved,,0
 27,Maharashtra,Nagpur,Narkhed,180557,Wadegoan(U),वडेगाव(उ),U,u,,unresolved,,0
-27,Maharashtra,Nagpur,Parseoni,180572,Dahegaon(J),दहेगाव जोशी,J,j,Joshi,local_and_village,joshi,5
+27,Maharashtra,Nagpur,Parseoni,180572,Dahegaon(J),दहेगाव जोशी,J,j,Joshi,local_and_village,joshi,8
 27,Maharashtra,Nagpur,Parseoni,180587,Khandala(Du),खंडाळा डुमरी,Du,du,,unresolved,,0
-27,Maharashtra,Nagpur,Parseoni,180588,Khandala(Gh),खंडाला घटाटे,Gh,gh,Ghatate,local_and_village,ghatate,5
+27,Maharashtra,Nagpur,Parseoni,180588,Khandala(Gh),खंडाला घटाटे,Gh,gh,Ghatate,local_and_village,ghatate,8
 27,Maharashtra,Nagpur,Parseoni,180595,Navegaon(K),नवेगाव खेरी,K,k,,village_lead,khairi,4
 27,Maharashtra,Nagpur,Parseoni,180605,Salai(Ma),सालई मा,Ma,ma,,village_lead,mahuli,4
-27,Maharashtra,Nagpur,Parseoni,180606,Salai(Mo),सालई मो,Mo,mo,,village_lead,mokasa,1
+27,Maharashtra,Nagpur,Parseoni,180606,Salai(Mo),सालई मो,Mo,mo,,village_lead,mokasa,4
 27,Maharashtra,Nagpur,Parseoni,180611,Tekadi(Ka),टेकाडी काना,Ka,ka,,village_lead,kanha,4
 27,Maharashtra,Nagpur,Parseoni,180612,Tekadi(Kh),टेकाडी ख,Kh,kh,,one_script,,0
 27,Maharashtra,Nagpur,Ramtek,180636,Khairi(Bi),खैरी ब,Bi,bi,,unresolved,,0
@@ -1356,8 +1356,8 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nagpur,Ramtek,180652,Pindakapar(S),पिंडकापार सोन.,S,s,,unresolved,,0
 27,Maharashtra,Nagpur,Ramtek,180656,Shiwni(Bho),शिवनी  भो,Bho,bho,,unresolved,,0
 27,Maharashtra,Nagpur,Saoner,180661,Aajni(Se),आजनी(शे),Se,se,,unresolved,,0
-27,Maharashtra,Nagpur,Saoner,180683,Khairi(P),खैरी (पं ),P,p,,village_lead,panjabrao,5
-27,Maharashtra,Nagpur,Saoner,180686,Khapa(N),खापा (न),N,n,,village_lead,narsala,5
+27,Maharashtra,Nagpur,Saoner,180683,Khairi(P),खैरी (पं ),P,p,,village_lead,panjabrao,8
+27,Maharashtra,Nagpur,Saoner,180686,Khapa(N),खापा (न),N,n,,village_lead,narsala,8
 27,Maharashtra,Nagpur,Saoner,180697,Malegaon(Jo),मालेगाव (जो ),Jo,jo,,village_lead,joga,4
 27,Maharashtra,Nagpur,Saoner,180716,Sawali (Mo),सावळी (मो ),Mo,mo,,village_lead,mohatkar,4
 27,Maharashtra,Nagpur,Saoner,180717,Sawngi(H),सावंगी (हेटी ),H,h,,unresolved,,0
@@ -1381,7 +1381,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Ardhapur,180807,Loni (Kd),लोणी खु,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Nanded,Ardhapur,180809,Mendhla (Bk),मेंडला बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Ardhapur,180810,Mendhla (Kd),मेंडला खु,Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Nanded,Ardhapur,180812,Pardi (M),पारडी एम,M,m,,village_lead,makta,5
+27,Maharashtra,Nanded,Ardhapur,180812,Pardi (M),पारडी एम,M,m,,village_lead,makta,8
 27,Maharashtra,Nanded,Ardhapur,180814,Pimpalgaon (M),पिंपळगाव एम,M,m,,unresolved,,0
 27,Maharashtra,Nanded,Ardhapur,180815,Sangvi (Kd),सांगवी केडी,Kd,kd,,ambiguous,,0
 27,Maharashtra,Nanded,Ardhapur,180818,Shelgaon (Bk),शेलगाव बु,Bk,bk,Budruk,local_label,,0
@@ -1411,7 +1411,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Deglur,181015,Malegaon (M),माळेगाव (म),M,m,,unresolved,,0
 27,Maharashtra,Nanded,Deglur,181025,Narangal (Bk),नरंगल बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Deglur,181027,Rampur (H),रामपुर (हो),H,h,,unresolved,,0
-27,Maharashtra,Nanded,Deglur,181029,Sangvi (K),सांगवी क,K,k,,village_lead,karadkhed,5
+27,Maharashtra,Nanded,Deglur,181029,Sangvi (K),सांगवी क,K,k,,village_lead,karadkhed,8
 27,Maharashtra,Nanded,Deglur,181038,Sundgi (Bk),सुंडगी बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Deglur,181050,Yedur (Bk),येडुर बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Dharmabad,181056,Babli (Dh),बाबळी धबाचे गाव,Dh,dh,,unresolved,,0
@@ -1425,23 +1425,23 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Dharmabad,181084,Pimpalgaon (D),पिंपळगाव,D,d,,unresolved,,0
 27,Maharashtra,Nanded,Dharmabad,181088,Salegaon (D),सलेगाव,D,d,,unresolved,,0
 27,Maharashtra,Nanded,Dharmabad,181094,Yelegaon (Dh),येळेगाव ध,Dh,dh,,unresolved,,0
-27,Maharashtra,Nanded,Hadgaon,181109,Borgaon (H),बोरगाव एच,H,h,,village_lead,hastara,5
+27,Maharashtra,Nanded,Hadgaon,181109,Borgaon (H),बोरगाव एच,H,h,,village_lead,hastara,8
 27,Maharashtra,Nanded,Hadgaon,181117,Choramba (Bk),चोरंबा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Hadgaon,181118,Choramba (Kh),चोरंबा खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Hadgaon,181119,Choramba (N),चोरंबा न,N,n,,village_lead,nanded,5
+27,Maharashtra,Nanded,Hadgaon,181119,Choramba (N),चोरंबा न,N,n,,village_lead,nanded,8
 27,Maharashtra,Nanded,Hadgaon,181121,Dhanora (Ru),धानोरा रु,Ru,ru,,unresolved,,0
-27,Maharashtra,Nanded,Hadgaon,181122,Dhanora (T),धानोरा टि,T,t,,village_lead,tamsa,5
+27,Maharashtra,Nanded,Hadgaon,181122,Dhanora (T),धानोरा टि,T,t,,village_lead,tamsa,8
 27,Maharashtra,Nanded,Hadgaon,181143,Kanjara (Bk),कांजरा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Hadgaon,181145,Karla (M),कारला एम,M,m,,unresolved,,0
 27,Maharashtra,Nanded,Hadgaon,181150,Khairgaon (M),खैरगाव एम,M,m,,unresolved,,0
 27,Maharashtra,Nanded,Hadgaon,181167,Manola (Bk),मनोळा बु,Bk,bk,Budruk,local_label,,0
-27,Maharashtra,Nanded,Hadgaon,181178,Pangri (M),पांगरी एम,M,m,,village_lead,manatha,5
-27,Maharashtra,Nanded,Hadgaon,181179,Pangri (Ta),पांगरी टिए,Ta,ta,,village_lead,tamsa,5
+27,Maharashtra,Nanded,Hadgaon,181178,Pangri (M),पांगरी एम,M,m,,village_lead,manatha,8
+27,Maharashtra,Nanded,Hadgaon,181179,Pangri (Ta),पांगरी टिए,Ta,ta,,village_lead,tamsa,8
 27,Maharashtra,Nanded,Hadgaon,181188,Ranwangaon (Ta),रंवानगाव ट‍ी ए,Ta,ta,,unresolved,,0
 27,Maharashtra,Nanded,Hadgaon,181190,Rui (Dha),रुई ध,Dha,dha,,unresolved,,0
 27,Maharashtra,Nanded,Hadgaon,181194,Shibdara (M),शिबदरा एम,M,m,,unresolved,,0
-27,Maharashtra,Nanded,Hadgaon,181203,Rawangaon (M),रांजनगाव एम,M,m,,village_lead,manatha,5
-27,Maharashtra,Nanded,Hadgaon,181207,Umri (D),उमरी डी,D,d,,village_lead,daryabai,5
+27,Maharashtra,Nanded,Hadgaon,181203,Rawangaon (M),रांजनगाव एम,M,m,,village_lead,manatha,8
+27,Maharashtra,Nanded,Hadgaon,181207,Umri (D),उमरी डी,D,d,,village_lead,daryabai,8
 27,Maharashtra,Nanded,Hadgaon,181208,Umri (J),उमरी जे,J,j,,unresolved,,0
 27,Maharashtra,Nanded,Hadgaon,181209,Umri (Kh),उमरी खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Hadgaon,181211,Unchegaon (Bk),उचेगाव बु,Bk,bk,Budruk,local_label,,0
@@ -1456,7 +1456,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Himayatnagar,181243,Kandli (Kh),कांडली खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Himayatnagar,181245,Karla (P),कारला प,P,p,,unresolved,,0
 27,Maharashtra,Nanded,Himayatnagar,181246,Kautha (J),कौठा ज,J,j,,unresolved,,0
-27,Maharashtra,Nanded,Himayatnagar,181248,Khairgaon (J),खैरगाव जे,J,j,,village_lead,jahagir,5
+27,Maharashtra,Nanded,Himayatnagar,181248,Khairgaon (J),खैरगाव जे,J,j,,village_lead,jahagir,8
 27,Maharashtra,Nanded,Himayatnagar,181249,Khairgaon (Ta),खैरगाव टिए,Ta,ta,,unresolved,,0
 27,Maharashtra,Nanded,Himayatnagar,181253,Pardi (J),पारडी ज,J,j,,unresolved,,0
 27,Maharashtra,Nanded,Himayatnagar,181254,Parwa (Bk),परवा बुद्रुक,Bk,bk,Budruk,local_label,,0
@@ -1477,10 +1477,10 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Kandhar,181318,Hadoli (Br),हाडोळी बु,Br,br,,village_lead,brham,4
 27,Maharashtra,Nanded,Kandhar,181321,Harbal (Pk),हारबळ पिके,Pk,pk,,unresolved,,0
 27,Maharashtra,Nanded,Kandhar,181340,Lath (Kh),लाठी खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Kandhar,181372,Sawargaon (Ni),सावरगाव नि,Ni,ni,,village_lead,nipani,5
+27,Maharashtra,Nanded,Kandhar,181372,Sawargaon (Ni),सावरगाव नि,Ni,ni,,village_lead,nipani,8
 27,Maharashtra,Nanded,Kandhar,181376,Shirshi (Bjk),शिरशी (बजक),Bjk,bjk,,unresolved,,0
 27,Maharashtra,Nanded,Kandhar,181377,Shirshi (Kh),शिरशी खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Kandhar,181383,Umarga (Kho),उमरगा खो,Kho,kho,,village_lead,khojan,5
+27,Maharashtra,Nanded,Kandhar,181383,Umarga (Kho),उमरगा खो,Kho,kho,,village_lead,khojan,8
 27,Maharashtra,Nanded,Kinwat,181395,Andhbori (Chi),आंदबोरी ची,Chi,chi,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181396,Andhbori (E),आंदबोरी ई,E,e,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181398,Bellori (Dha),बेलोरी ढा,Dha,dha,,unresolved,,0
@@ -1490,40 +1490,40 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Kinwat,181411,Chikhali (Bk),चिखली बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181412,Chikhali (E),चिखली ई,E,e,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181413,Chikhali (Kh),चिखली खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Kinwat,181419,Darsangvi (Ch),दरसांगवी चि,Ch,ch,,village_lead,chikhli,5
+27,Maharashtra,Nanded,Kinwat,181419,Darsangvi (Ch),दरसांगवी चि,Ch,ch,,village_lead,chikhli,8
 27,Maharashtra,Nanded,Kinwat,181420,Darsangvi (Si),दरसांगवी एस,Si,si,,unresolved,,0
-27,Maharashtra,Nanded,Kinwat,181424,Dhanora (Si),धानोरा एस,Si,si,,village_lead,sindkhed,5
-27,Maharashtra,Nanded,Kinwat,181425,Digadi (M),दिगडी एम,M,m,,village_lead,mangabodi,5
+27,Maharashtra,Nanded,Kinwat,181424,Dhanora (Si),धानोरा एस,Si,si,,village_lead,sindkhed,8
+27,Maharashtra,Nanded,Kinwat,181425,Digadi (M),दिगडी एम,M,m,,village_lead,mangabodi,8
 27,Maharashtra,Nanded,Kinwat,181444,Kanchali (E),कंचली इ,E,e,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181446,Karanji (E),करंजी इ,E,e,,unresolved,,0
-27,Maharashtra,Nanded,Kinwat,181451,Kothari (Chi),कोठरी सिएच,Chi,chi,,village_lead,chikhali,5
-27,Maharashtra,Nanded,Kinwat,181452,Kothari (Si),कोठारी एस,Si,si,,village_lead,sindkhed,5
+27,Maharashtra,Nanded,Kinwat,181451,Kothari (Chi),कोठरी सिएच,Chi,chi,,village_lead,chikhali,8
+27,Maharashtra,Nanded,Kinwat,181452,Kothari (Si),कोठारी एस,Si,si,,village_lead,sindkhed,8
 27,Maharashtra,Nanded,Kinwat,181453,Kupti (Bk),कुपटी बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181454,Kupti (Kh),कुपटी खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Kinwat,181457,Madnapur (Ch),मदनापूर च,Ch,ch,,village_lead,chikhali,5
+27,Maharashtra,Nanded,Kinwat,181457,Madnapur (Ch),मदनापूर च,Ch,ch,,village_lead,chikhali,8
 27,Maharashtra,Nanded,Kinwat,181464,Mandawa (Ki),मांडवा के,Ki,ki,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181468,Maregaon (B),मारेगाव बु,B,b,Budruk,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181486,Pardi (Kh),पारडी खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181487,Pardi (S),पारडी एस,S,s,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181491,Patoda (Bk),पाटोदा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181492,Patoda (Kh),पाटोदा खू,Kh,kh,,one_script,,0
-27,Maharashtra,Nanded,Kinwat,181495,Pimpalgaon (Ki),पिंपळगाव की,Ki,ki,,village_lead,kinwat,5
-27,Maharashtra,Nanded,Kinwat,181496,Pimpalgaon (Si),पिंपळगाव एस,Si,si,,village_lead,sindkhed,5
+27,Maharashtra,Nanded,Kinwat,181495,Pimpalgaon (Ki),पिंपळगाव की,Ki,ki,,village_lead,kinwat,8
+27,Maharashtra,Nanded,Kinwat,181496,Pimpalgaon (Si),पिंपळगाव एस,Si,si,,village_lead,sindkhed,8
 27,Maharashtra,Nanded,Kinwat,181511,Sindgi (M),शिंदगी एम,M,m,,unresolved,,0
 27,Maharashtra,Nanded,Kinwat,181519,Umri (B),उमरी बी,B,b,,ambiguous,,0
 27,Maharashtra,Nanded,Kinwat,181522,Walki (Bk),वाळकी बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Kinwat,181523,Wazhara (Bk),वझहारा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Loha,181530,Bamni (P.U.),बामणी पिओ,P.U.,pu,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181531,Berli (Kh),बेरळी खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Loha,181535,Borgaon (Ak),बोरगाव  एके,Ak,ak,,village_lead,aknak,5
+27,Maharashtra,Nanded,Loha,181535,Borgaon (Ak),बोरगाव  एके,Ak,ak,,village_lead,aknak,8
 27,Maharashtra,Nanded,Loha,181538,Chincholi (P.U.),चिंचोली पिओ,P.U.,pu,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181548,Dhanaj (Bk),धनंज बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Loha,181549,Dhanaj (Kh),धनंज खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Loha,181550,Dhanora (Mk),धानोरा एमके,Mk,mk,,village_lead,makta,5
-27,Maharashtra,Nanded,Loha,181551,Dhanora (S),धानोरा एस,S,s,,village_lead,shelgaon,5
+27,Maharashtra,Nanded,Loha,181550,Dhanora (Mk),धानोरा एमके,Mk,mk,,village_lead,makta,8
+27,Maharashtra,Nanded,Loha,181551,Dhanora (S),धानोरा एस,S,s,,village_lead,shelgaon,8
 27,Maharashtra,Nanded,Loha,181559,Goalegaon (Pk),गोलेगाव पिके,Pk,pk,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181560,Golegaon (P.U.),गोलेगाव पिओ,P.U.,pu,,unresolved,,0
-27,Maharashtra,Nanded,Loha,181562,Hadoli (J),हाडोळी जे,J,j,,village_lead,jagir,5
+27,Maharashtra,Nanded,Loha,181562,Hadoli (J),हाडोळी जे,J,j,,village_lead,jagir,8
 27,Maharashtra,Nanded,Loha,181565,Harbal (P.U.),हारबळ पिओ,P.U.,pu,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181577,Kalamber (Bk),कलंबर बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Loha,181578,Kalamber (Kh),कलंबर खु,Kh,kh,Khurd,local_label,,0
@@ -1531,8 +1531,8 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Loha,181583,Kapsi (Kh),कापसी खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Loha,181600,Malegaon (Y),मालेगाव वाय,Y,y,,village_lead,yatra,4
 27,Maharashtra,Nanded,Loha,181613,Pimpalgaon (Aib),पिंपळगाव ए आय बि,Aib,aib,,unresolved,,0
-27,Maharashtra,Nanded,Loha,181614,Pimpalgaon (D),पिंपळगाव डी,D,d,,village_lead,dhage,5
-27,Maharashtra,Nanded,Loha,181621,Sawargaon (N),सावरगाव एन,N,n,,village_lead,nasarat,5
+27,Maharashtra,Nanded,Loha,181614,Pimpalgaon (D),पिंपळगाव डी,D,d,,village_lead,dhage,8
+27,Maharashtra,Nanded,Loha,181621,Sawargaon (N),सावरगाव एन,N,n,,village_lead,nasarat,8
 27,Maharashtra,Nanded,Loha,181624,Shelgaon (Dha),शेलगाव डीएचए,Dha,dha,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181625,Shewdi (Baj),शेवडी बिएजे,Baj,baj,,unresolved,,0
 27,Maharashtra,Nanded,Loha,181626,Shivni (J),शिवणी जे,J,j,,unresolved,,0
@@ -1541,7 +1541,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Mahur,181653,Digdi(Dha),दिगडी (धा.),Dha,dha,,unresolved,,0
 27,Maharashtra,Nanded,Mahur,181654,Digdi(Ku),दिगडी (कु..),Ku,ku,,unresolved,,0
 27,Maharashtra,Nanded,Mahur,181705,Wazara(S.F.),वझरा (शे. फ.),S.F.,sf,,unresolved,,0
-27,Maharashtra,Nanded,Modkhed,181748,Vaijapur (Pa),वैजापूर प,Pa,pa,,village_lead,pardi,5
+27,Maharashtra,Nanded,Modkhed,181748,Vaijapur (Pa),वैजापूर प,Pa,pa,,village_lead,pardi,8
 27,Maharashtra,Nanded,Mokhed,181756,Adloor (N),आदलूर एन,N,n,,unresolved,,0
 27,Maharashtra,Nanded,Mokhed,181758,Ambulga (Bk),आंबुलगा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Mokhed,181767,Berli (Bk),बेरळी बु,Bk,bk,Budruk,local_label,,0
@@ -1583,16 +1583,16 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Naigaon (Kh),181958,Takli (T.M.),टाकळी त.ब.,T.M.,tm,,unresolved,,0
 27,Maharashtra,Nanded,Nanded,181968,Bondhar (H),बोंडार एच,H,h,,unresolved,,0
 27,Maharashtra,Nanded,Nanded,181969,Bondhar (N),बोंडार एन,N,n,,unresolved,,0
-27,Maharashtra,Nanded,Nanded,181970,Borgaon (T),बोरगाव टि,T,t,,village_lead,telang,5
+27,Maharashtra,Nanded,Nanded,181970,Borgaon (T),बोरगाव टि,T,t,,village_lead,telang,8
 27,Maharashtra,Nanded,Nanded,181972,Chickli (Bk),चिखली बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Nanded,181973,Chikhli (Kh),चिखली खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Nanded,181991,Kamtha (Kh),कामठा खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Nanded,182000,Marlak (Bk),मरळक बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Nanded,182006,Pangri (A),पांगरी अे,A,a,,unresolved,,0
-27,Maharashtra,Nanded,Nanded,182008,Pimpalgaon (K),पिंपळगाव के,K,k,,village_lead,korka,5
-27,Maharashtra,Nanded,Nanded,182009,Pimpalgaon (M),पिंपळगाव एम,M,m,,village_lead,mistri,5
-27,Maharashtra,Nanded,Nanded,182010,Pimpalgaon (N),पिंपळगाव एन,N,n,,village_lead,nimji,5
-27,Maharashtra,Nanded,Nanded,182011,Pimpri (M),पिंपरी एम,M,m,,village_lead,mahipal,5
+27,Maharashtra,Nanded,Nanded,182008,Pimpalgaon (K),पिंपळगाव के,K,k,,village_lead,korka,8
+27,Maharashtra,Nanded,Nanded,182009,Pimpalgaon (M),पिंपळगाव एम,M,m,,village_lead,mistri,8
+27,Maharashtra,Nanded,Nanded,182010,Pimpalgaon (N),पिंपळगाव एन,N,n,,village_lead,nimji,8
+27,Maharashtra,Nanded,Nanded,182011,Pimpri (M),पिंपरी एम,M,m,,village_lead,mahipal,8
 27,Maharashtra,Nanded,Nanded,182020,Sugaon (Bk),सुगाव बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Nanded,182021,Sugaon (Kh),सुगाव खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Nanded,182031,Wadi (Bk),वाडी बु,Bk,bk,Budruk,local_label,,0
@@ -1605,19 +1605,19 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nanded,Umri,182062,Yelegaon (Gp),येळेगाव जिपी,Gp,gp,,unresolved,,0
 27,Maharashtra,Nanded,Umri,182070,Kawalguda (Bk),कावलगुडा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Umri,182071,Kawalguda (Kh),कावलगुडा खु,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nanded,Umri,182076,Mokhandi (J),मोखांडी,J,j,,village_lead,jagir,5
+27,Maharashtra,Nanded,Umri,182076,Mokhandi (J),मोखांडी,J,j,,village_lead,jagir,8
 27,Maharashtra,Nanded,Umri,182077,Nagthana (Bk),नागठाणा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nanded,Umri,182078,Nagthana (Kh),नागठाणा खु,Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nanded,Umri,182081,Rahati (Kh),रहाटी बु,Kh,kh,,conflict,,0
-27,Maharashtra,Nanded,Umri,182083,Sawargaon (D),सावरगाव डी,D,d,,village_lead,dakshin,5
+27,Maharashtra,Nanded,Umri,182083,Sawargaon (D),सावरगाव डी,D,d,,village_lead,dakshin,8
 27,Maharashtra,Nanded,Umri,182090,Somthana (Pu),सोमठाणा पू,Pu,pu,,unresolved,,0
 27,Maharashtra,Nashik,Baglan,182619,Borhate (D),बो-हाटे डी,D,d,,village_lead,digar,4
 27,Maharashtra,Nashik,Baglan,182667,Malegaon (Bk),मालेगाव भा.,Bk,bk,,one_script,,0
 27,Maharashtra,Nashik,Baglan,182709,Tembhe (W),टेंभे व,W,w,,unresolved,,0
-27,Maharashtra,Nashik,Deola,182829,Kharde (W),खर्डे (वा),W,w,,village_lead,wakhari,1
+27,Maharashtra,Nashik,Deola,182829,Kharde (W),खर्डे (वा),W,w,,village_lead,wakhari,4
 27,Maharashtra,Nashik,Deola,182839,Pimpalgaon (W),पिंपळगाव (वा),W,w,,unresolved,,0
 27,Maharashtra,Nashik,Deola,182843,Savki (Lo),सावकी(लो),Lo,lo,,unresolved,,0
-27,Maharashtra,Nashik,Deola,182844,Sheri (Lo),शेरी(लो),Lo,lo,,village_lead,lohoner,1
+27,Maharashtra,Nashik,Deola,182844,Sheri (Lo),शेरी(लो),Lo,lo,,village_lead,lohoner,4
 27,Maharashtra,Nashik,Deola,182853,Vithewadi (Lo),विठेवाडी(लो),Lo,lo,,unresolved,,0
 27,Maharashtra,Nashik,Deola,182854,Wajgaon (W),वाजगाव (वा),W,w,,unresolved,,0
 27,Maharashtra,Nashik,Dindori,182927,Malegaon (Ka),माळेगाव का.,Ka,ka,,unresolved,,0
@@ -1626,7 +1626,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nashik,Kalwan,183097,Kalmathe (Pa),कळमथे पाळे,Pa,pa,,unresolved,,0
 27,Maharashtra,Nashik,Kalwan,183099,Kalwan (Kd),कळवण खुर्द,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Nashik,Kalwan,183100,Kanashi (K),कनाशी क,K,k,,ambiguous,,0
-27,Maharashtra,Nashik,Kalwan,183101,Karambhel (K),करंभेळ कनाशी,K,k,,village_lead,kanashi,1
+27,Maharashtra,Nashik,Kalwan,183101,Karambhel (K),करंभेळ कनाशी,K,k,,village_lead,kanashi,4
 27,Maharashtra,Nashik,Kalwan,183109,Kundane (K),कुंडाणे कनाशी,K,k,,village_lead,kanashi,4
 27,Maharashtra,Nashik,Kalwan,183110,Kundane (O),कुंडाण ओतुर,O,o,,unresolved,,0
 27,Maharashtra,Nashik,Kalwan,183112,Malgaon (Kh),मळगाव खुर्द,Kh,kh,Khurd,local_label,,0
@@ -1639,40 +1639,40 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Nashik,Malegaon,183149,Aghar (Bk),आघार बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183150,Aghar (Kd),आघार खु.,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183162,Chinchwe (Ga),चिंचवे गा.,Ga,ga,,unresolved,,0
-27,Maharashtra,Nashik,Malegaon,183188,Jalgaon (Ga),जळगाव गा.,Ga,ga,,village_lead,galane,1
-27,Maharashtra,Nashik,Malegaon,183189,Jalgaon (Ni),जळगाव नि.,Ni,ni,,village_lead,nimbait,1
+27,Maharashtra,Nashik,Malegaon,183188,Jalgaon (Ga),जळगाव गा.,Ga,ga,,village_lead,galane,4
+27,Maharashtra,Nashik,Malegaon,183189,Jalgaon (Ni),जळगाव नि.,Ni,ni,,village_lead,nimbait,4
 27,Maharashtra,Nashik,Malegaon,183193,Jwardi (Bk),ज्वार्डी बु.,Bk,bk,Budruk,local_label,,0
-27,Maharashtra,Nashik,Malegaon,183200,Kaulane (Ga),कौळाणे गा.,Ga,ga,,village_lead,galane,1
+27,Maharashtra,Nashik,Malegaon,183200,Kaulane (Ga),कौळाणे गा.,Ga,ga,,village_lead,galane,4
 27,Maharashtra,Nashik,Malegaon,183201,Kaulane (Ni),कौळाणे नि.,Ni,ni,,unresolved,,0
 27,Maharashtra,Nashik,Malegaon,183206,Kothare (Bk),कोठरे बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183221,Nagaon (Di),नगाव दिगर,Di,di,,unresolved,,0
 27,Maharashtra,Nashik,Malegaon,183224,Nandgaon (Bk),नांदगाव बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183229,Nimgaon (Kh),निंमगाव खु.,Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Nashik,Malegaon,183245,Sakuri (Ni),साकुरी नि.,Ni,ni,,village_lead,nimbait,5
+27,Maharashtra,Nashik,Malegaon,183245,Sakuri (Ni),साकुरी नि.,Ni,ni,,village_lead,nimbait,8
 27,Maharashtra,Nashik,Malegaon,183251,Sayne (Kd),सायणे खु.,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183274,Yesgaon (Bk),येसगांव (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nashik,Malegaon,183275,Yesgoan (Kd),येसगांव (खु.),Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Nashik,Nandgaon,183327,Malegaon (K),माळेगाव (क),K,k,,village_lead,karyat,5
+27,Maharashtra,Nashik,Nandgaon,183327,Malegaon (K),माळेगाव (क),K,k,,village_lead,karyat,8
 27,Maharashtra,Nashik,Nandgaon,183350,Rohile (Bk),रोहिले बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Nashik,Peth,183550,Aad (B),आड बु.,B,b,Budruk,local_label,,0
-27,Maharashtra,Nashik,Peth,183551,Adgaon (B),आडगांव भुवन,B,b,,village_lead,bhuvan,1
+27,Maharashtra,Nashik,Peth,183551,Adgaon (B),आडगांव भुवन,B,b,,village_lead,bhuvan,4
 27,Maharashtra,Nashik,Peth,183590,Kopurli (B),कोपुर्ली (बु),B,b,Budruk,local_label,,0
 27,Maharashtra,Nashik,Peth,183591,Kopurli (Kh),कोपुर्ली (खु.),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Nashik,Peth,183619,Umbarpada (Kh),उंबरपाडा (क),Kh,kh,,one_script,,0
 27,Maharashtra,Nashik,Surgana,183785,Umberpada(D),उंबरपाडा(द),D,d,,unresolved,,0
-27,Maharashtra,Nashik,Trimbak,183809,Ganeshgaon (W),गणेशगाव (वा),W,w,,village_lead,waghera,5
+27,Maharashtra,Nashik,Trimbak,183809,Ganeshgaon (W),गणेशगाव (वा),W,w,,village_lead,waghera,8
 27,Maharashtra,Nashik,Trimbak,183819,Kalmuste(H),कळमुस्ते (ह),H,h,,unresolved,,0
 27,Maharashtra,Nashik,Trimbak,183820,Kalmuste (T),कळमुस्ते (त्र्ये),T,t,,unresolved,,0
-27,Maharashtra,Nashik,Trimbak,183828,Kotambi (H),कोटंबी (ह),H,h,,village_lead,harsul,5
+27,Maharashtra,Nashik,Trimbak,183828,Kotambi (H),कोटंबी (ह),H,h,,village_lead,harsul,8
 27,Maharashtra,Nashik,Trimbak,183836,Nandgaon (K),नांदगाव (को),K,k,,ambiguous,,0
 27,Maharashtra,Nashik,Trimbak,183840,Pegalwadi (N),पेगलवाडी (ना),N,n,,village_lead,nashik,4
-27,Maharashtra,Nashik,Trimbak,183841,Pegalwadi (T),पेगलवाडी (त्र्यं),T,t,,village_lead,tryambak,5
-27,Maharashtra,Nashik,Trimbak,183842,Pimplad (T),पिंपळद (त्र्यं),T,t,,village_lead,trimbak,5
+27,Maharashtra,Nashik,Trimbak,183841,Pegalwadi (T),पेगलवाडी (त्र्यं),T,t,,village_lead,tryambak,8
+27,Maharashtra,Nashik,Trimbak,183842,Pimplad (T),पिंपळद (त्र्यं),T,t,,village_lead,trimbak,8
 27,Maharashtra,Nashik,Trimbak,183843,Pimpri (T),पिंपरी (त्र्यं),T,t,,unresolved,,0
 27,Maharashtra,Nashik,Trimbak,183851,Shirasgaon (H),शिरसगाव (ह),H,h,,village_lead,harsul,4
 27,Maharashtra,Nashik,Trimbak,183852,Shirasgaon (T),शिरसगाव (त्र्यं),T,t,,village_lead,tryambak,4
-27,Maharashtra,Nashik,Trimbak,183856,Talegaon (T),तळेगाव (त्र्यं),T,t,,village_lead,trimbak,5
-27,Maharashtra,Nashik,Trimbak,183858,Talwade(T),तळवाडे (त्र्यं),T,t,,village_lead,trimbak,5
+27,Maharashtra,Nashik,Trimbak,183856,Talegaon (T),तळेगाव (त्र्यं),T,t,,village_lead,trimbak,8
+27,Maharashtra,Nashik,Trimbak,183858,Talwade(T),तळवाडे (त्र्यं),T,t,,village_lead,trimbak,8
 27,Maharashtra,Nashik,Trimbak,183860,Torangan (H),तोरंगण (ह),H,h,,unresolved,,0
 27,Maharashtra,Nashik,Trimbak,183861,Torangan (T),तोरंगण (त्र्यं),T,t,,unresolved,,0
 27,Maharashtra,Dharashiv,Bhoom,183975,Chinchpur (D),चिंचपूर (ढ),D,d,,unresolved,,0
@@ -1682,17 +1682,17 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Dharashiv,Bhoom,184028,Wangi (Ku),वांगी (खु),Ku,ku,,one_script,,0
 27,Maharashtra,Dharashiv,Kalamb,184047,Borgaon (Bk),बोरगाव (बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Dharashiv,Kalamb,184048,Borgaon (Kd),बोरगाव (खु),Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Dharashiv,Kalamb,184065,Hasegaon (Kj),हासेगाव (केज),Kj,kj,,village_lead,kej,5
-27,Maharashtra,Dharashiv,Kalamb,184066,Hasegaon (Shi),हासेगाव (शी),Shi,shi,,village_lead,shirdhon,5
-27,Maharashtra,Dharashiv,Kalamb,184071,Jawala(Kd),जंवळा (खु),Kd,kd,Khurd,local_label,khurd,5
+27,Maharashtra,Dharashiv,Kalamb,184065,Hasegaon (Kj),हासेगाव (केज),Kj,kj,,village_lead,kej,8
+27,Maharashtra,Dharashiv,Kalamb,184066,Hasegaon (Shi),हासेगाव (शी),Shi,shi,,village_lead,shirdhon,8
+27,Maharashtra,Dharashiv,Kalamb,184071,Jawala(Kd),जंवळा (खु),Kd,kd,Khurd,local_label,khurd,8
 27,Maharashtra,Dharashiv,Kalamb,184083,Malkapur (Sdu),मलकापूर एस डी यु,Sdu,sdu,,unresolved,,0
 27,Maharashtra,Dharashiv,Kalamb,184086,Massa (Kh),मस्सा (ख),Kh,kh,,one_script,,0
-27,Maharashtra,Dharashiv,Kalamb,184094,Pimpalgaon (D),पिंपळगाव (डोळा),D,d,,village_lead,dola,5
-27,Maharashtra,Dharashiv,Kalamb,184102,Shelgaon (D),शेलगाव (दि),D,d,,village_lead,divani,5
-27,Maharashtra,Dharashiv,Kalamb,184103,Shelgaon (J),शेलगाव (ज),J,j,,village_lead,jagir,5
+27,Maharashtra,Dharashiv,Kalamb,184094,Pimpalgaon (D),पिंपळगाव (डोळा),D,d,,village_lead,dola,8
+27,Maharashtra,Dharashiv,Kalamb,184102,Shelgaon (D),शेलगाव (दि),D,d,,village_lead,divani,8
+27,Maharashtra,Dharashiv,Kalamb,184103,Shelgaon (J),शेलगाव (ज),J,j,,village_lead,jagir,8
 27,Maharashtra,Dharashiv,Kalamb,184107,Soundna (Amb),सौदणा (आंबा),Amb,amb,,unresolved,,0
-27,Maharashtra,Dharashiv,Kalamb,184112,Wadgaon (J),वडगाव (ज),J,j,,village_lead,jagir,5
-27,Maharashtra,Dharashiv,Kalamb,184113,Wadgaon (S),वडगाव (शी),S,s,,village_lead,shirdhon,5
+27,Maharashtra,Dharashiv,Kalamb,184112,Wadgaon (J),वडगाव (ज),J,j,,village_lead,jagir,8
+27,Maharashtra,Dharashiv,Kalamb,184113,Wadgaon (S),वडगाव (शी),S,s,,village_lead,shirdhon,8
 27,Maharashtra,Dharashiv,Kalamb,184115,Wakdi (Kej),वाकडी (केज),Kej,kej,,unresolved,,0
 27,Maharashtra,Dharashiv,Kalamb,184116,Wakdi (E),वाकडी (ई),E,e,,unresolved,,0
 27,Maharashtra,Dharashiv,Kalamb,184117,Wanewadi (S),वाणेवाडी (शी),S,s,,unresolved,,0
@@ -1703,9 +1703,9 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Dharashiv,Lohara,184145,Lohara (Kd),लोहारा खु,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Dharashiv,Lohara,184149,Mogha (Bk),मोघा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Dharashiv,Omerga,184167,Asta (J),आष्टा (ज),J,j,,unresolved,,0
-27,Maharashtra,Dharashiv,Omerga,184178,Chincholi (J),चिंचोली (ज),J,j,,village_lead,jahagir,5
-27,Maharashtra,Dharashiv,Omerga,184179,Chincholi (Bur),चिंचोली (भु),Bur,bur,,village_lead,bhuyar,5
-27,Maharashtra,Dharashiv,Omerga,184184,Dhanora (D),धानोरा (द),D,d,,village_lead,dagad,5
+27,Maharashtra,Dharashiv,Omerga,184178,Chincholi (J),चिंचोली (ज),J,j,,village_lead,jahagir,8
+27,Maharashtra,Dharashiv,Omerga,184179,Chincholi (Bur),चिंचोली (भु),Bur,bur,,village_lead,bhuyar,8
+27,Maharashtra,Dharashiv,Omerga,184184,Dhanora (D),धानोरा (द),D,d,,village_lead,dagad,8
 27,Maharashtra,Dharashiv,Omerga,184186,Yekundi (J),एकोंडी (ज),J,j,,unresolved,,0
 27,Maharashtra,Dharashiv,Omerga,184193,Hiparga(Rao),हिप्परगाव (राव),Rao,rao,,unresolved,,0
 27,Maharashtra,Dharashiv,Omerga,184208,Kolsur (Gu),कोळसुर (गु),Gu,gu,,village_lead,gunjoti,4
@@ -1731,20 +1731,20 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Dharashiv,Tuljapur,184420,Arali (Kd),आरळी खुर्द,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Dharashiv,Tuljapur,184452,Hangarga (Nal),हंगरगा नळ,Nal,nal,,unresolved,,0
 27,Maharashtra,Dharashiv,Tuljapur,184459,Jalkot Wadi (Nat),जळकोटवाडी नळ,Nat,nat,,unresolved,,0
-27,Maharashtra,Dharashiv,Tuljapur,184461,Jawalga (Me),जवळगा (मे),Me,me,,village_lead,mesai,5
+27,Maharashtra,Dharashiv,Tuljapur,184461,Jawalga (Me),जवळगा (मे),Me,me,,village_lead,mesai,8
 27,Maharashtra,Dharashiv,Tuljapur,184472,Khadki (S),खडकी स,S,s,,unresolved,,0
 27,Maharashtra,Dharashiv,Tuljapur,184490,Pimpla (Bk),पिंपळा बु,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Dharashiv,Tuljapur,184491,Pimpla (Kd),पिंपळा खु,Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Dharashiv,Tuljapur,184494,Salgara (D),सलगरा दि,D,d,,village_lead,divti,5
+27,Maharashtra,Dharashiv,Tuljapur,184494,Salgara (D),सलगरा दि,D,d,,village_lead,divti,8
 27,Maharashtra,Dharashiv,Tuljapur,184510,Tirth(Kd),तिर्थ खुर्द,Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Dharashiv,Tuljapur,184512,Wadgaon (Deo),वडगाव देव,Deo,deo,,unresolved,,0
-27,Maharashtra,Dharashiv,Washi,184544,Pimpalgaon (K),पिंपळगाव के,K,k,,village_lead,kamleshwari,5
+27,Maharashtra,Dharashiv,Washi,184544,Pimpalgaon (K),पिंपळगाव के,K,k,,village_lead,kamleshwari,8
 27,Maharashtra,Dharashiv,Washi,184545,Pimpalgaon (Ko),पिंपळगाव को,Ko,ko,,unresolved,,0
 27,Maharashtra,Dharashiv,Washi,184546,Pimpalgaon (L),पिंपळगाव ल,L,l,,unresolved,,0
 27,Maharashtra,Dharashiv,Washi,184550,Sarola (M),सरोला म,M,m,,unresolved,,0
-27,Maharashtra,Parbhani,Gangakhed,184583,Dongargaon (She),डोंगरगाव शे,She,she,,village_lead,shelgaon,5
+27,Maharashtra,Parbhani,Gangakhed,184583,Dongargaon (She),डोंगरगाव शे,She,she,,village_lead,shelgaon,8
 27,Maharashtra,Parbhani,Gangakhed,184627,Rumana (J),रुमाना ज,J,j,,unresolved,,0
-27,Maharashtra,Parbhani,Gangakhed,184629,Sayala (Su),सायला सु,Su,su,,village_lead,sunegaon,5
+27,Maharashtra,Parbhani,Gangakhed,184629,Sayala (Su),सायला सु,Su,su,,village_lead,sunegaon,8
 27,Maharashtra,Parbhani,Gangakhed,184634,Suppa (J),सुप्प ज,J,j,,village_lead,jagir,4
 27,Maharashtra,Sangli,Atpadi,188346,Pujarwadi(D),पुजारवाडी (डी),D,d,,village_lead,dighanchi,4
 27,Maharashtra,Sangli,Jath,188364,Asangi (Jat),आसंगी जत,Jat,jat,,unresolved,,0
@@ -1767,19 +1767,19 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Satara,Wai,190374,Bhivadi (R.H.V.),भिवडी पुर्नवसन,R.H.V.,rhv,,unresolved,,0
 27,Maharashtra,Satara,Wai,190392,Dhom (Reh),धोम पुर्नवसन,Reh,reh,,unresolved,,0
 27,Maharashtra,Sindhudurg,Kudal,190668,Parabwada(Pat),परबवाडा (पाट),Pat,pat,,unresolved,,0
-27,Maharashtra,Solapur,Akkalkot,190883,Andewadi (J),आदेवाडी  ज,J,j,,village_lead,jahangir,5
+27,Maharashtra,Solapur,Akkalkot,190883,Andewadi (J),आदेवाडी  ज,J,j,,village_lead,jahangir,8
 27,Maharashtra,Solapur,Akkalkot,190904,Chincholi (M),चिंचोळी  मै,M,m,,unresolved,,0
-27,Maharashtra,Solapur,Akkalkot,190905,Chincholi (N),चिंचोळी  न,N,n,,village_lead,najik,5
+27,Maharashtra,Solapur,Akkalkot,190905,Chincholi (N),चिंचोळी  न,N,n,,village_lead,najik,8
 27,Maharashtra,Solapur,Akkalkot,190924,Halhalli (A),हालहळळी  अ,A,a,,village_lead,akkalkot,4
 27,Maharashtra,Solapur,Akkalkot,190976,Sangogi (B),संगोगी ब,B,b,,ambiguous,,0
 27,Maharashtra,Solapur,Barshi,191017,Chincholidherewadi (N),चिंचोली ढेंबरेवाडी,N,n,,unresolved,,0
 27,Maharashtra,Solapur,Barshi,191022,Dhamangaon (A),धामणगाव (आ.),A,a,,unresolved,,0
-27,Maharashtra,Solapur,Barshi,191042,Jamgaon (A),जामगाव (आ.),A,a,,village_lead,agalgaon,5
+27,Maharashtra,Solapur,Barshi,191042,Jamgaon (A),जामगाव (आ.),A,a,,village_lead,agalgaon,8
 27,Maharashtra,Solapur,Barshi,191043,Jamgaon (P),जामगाव (पा.),P,p,,unresolved,,0
 27,Maharashtra,Solapur,Barshi,191045,Kalambawadi (A),कऴंबवाडी (आ.),A,a,,unresolved,,0
 27,Maharashtra,Solapur,Barshi,191046,Kalambwadi (P),कऴंबवाडी (पा.),P,p,,unresolved,,0
 27,Maharashtra,Solapur,Barshi,191071,Mungshi (Va),मुंगशी (वा.),Va,va,,unresolved,,0
-27,Maharashtra,Solapur,Barshi,191081,Pimpalgaon (Pan),पिंपळगाव पान,Pan,pan,,village_lead,pangaon,5
+27,Maharashtra,Solapur,Barshi,191081,Pimpalgaon (Pan),पिंपळगाव पान,Pan,pan,,village_lead,pangaon,8
 27,Maharashtra,Solapur,Karmala,191187,Nimgaon(H),निमगाव ह,H,h,,unresolved,,0
 27,Maharashtra,Solapur,Karmala,191212,Shelgaon (K),शेलगाव क,K,k,,ambiguous,,0
 27,Maharashtra,Solapur,Madha,191255,Chavhanwadi(T),चव्हाणवाडी टे,T,t,,village_lead,tembhurni,2
@@ -1790,20 +1790,20 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Solapur,Malshiras,191367,Garwadmagarwadi (Nv),गर्वाड मागरवादी अन्वी,Nv,nv,,unresolved,,0
 27,Maharashtra,Solapur,Malshiras,191396,Malewadi (Bo.),मालेवाडी बो,Bo.,bo,,village_lead,borgaon,4
 27,Maharashtra,Solapur,Malshiras,191413,Panivdhulenagar (Nv),पानीवधुळे नगर नवी,Nv,nv,,unresolved,,0
-27,Maharashtra,Solapur,Mangalvedhe,191497,Mahamadabad (H),महमदाबाद हु.,H,h,,village_lead,hunnar,5
-27,Maharashtra,Solapur,Mangalvedhe,191498,Mahamadabad (S),महमदाबाद शे.,S,s,,village_lead,shetfal,5
+27,Maharashtra,Solapur,Mangalvedhe,191497,Mahamadabad (H),महमदाबाद हु.,H,h,,village_lead,hunnar,8
+27,Maharashtra,Solapur,Mangalvedhe,191498,Mahamadabad (S),महमदाबाद शे.,S,s,,village_lead,shetfal,8
 27,Maharashtra,Solapur,Pandharpur,237330,Bitargaon (N.V.),बिटरगाव,N.V.,nv,,unresolved,,0
 27,Maharashtra,Solapur,Pandharpur,237392,Sugav Khurd (N),सुगाव खुर्द न,N,n,,unresolved,,0
 27,Maharashtra,Solapur,Pandharpur,237396,Takaligursale (N),गुरसाळे टाकळी,N,n,,unresolved,,0
 27,Maharashtra,Solapur,Pandharpur,237403,Ujani (N. V.),उजनी वसाहत,N. V.,nv,,unresolved,,0
-27,Maharashtra,Solapur,Solapur North,191702,Darfal (Bb),दारफळ बी बी,Bb,bb,,village_lead,bibi,5
+27,Maharashtra,Solapur,Solapur North,191702,Darfal (Bb),दारफळ बी बी,Bb,bb,,village_lead,bibi,8
 27,Maharashtra,Solapur,South Solapur,191757,Ghodatanda (Nv),घोडातांडा,Nv,nv,,unresolved,,0
-27,Maharashtra,Solapur,South Solapur,191799,Telgaon (M),तेलगाव मं.,M,m,,village_lead,mandrup,5
+27,Maharashtra,Solapur,South Solapur,191799,Telgaon (M),तेलगाव मं.,M,m,,village_lead,mandrup,8
 27,Maharashtra,Thane,Murbad,192175,Ambele(Bk),आंबेळे (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Thane,Murbad,192178,Ambele(Kh),आंबेळे (खु.),Kh,kh,Khurd,local_label,,0
-27,Maharashtra,Thane,Murbad,192211,Kalambhad(Bho),कळमभांड (भों.),Bho,bho,,village_lead,bhondivale,1
+27,Maharashtra,Thane,Murbad,192211,Kalambhad(Bho),कळमभांड (भों.),Bho,bho,,village_lead,bhondivale,4
 27,Maharashtra,Thane,Murbad,192241,Manivali(Bk),मानिवली (बु.),Bk,bk,Budruk,local_label,,0
-27,Maharashtra,Thane,Murbad,192243,Manivali(Shi),मानिवली (शि.),Shi,shi,,village_lead,shirvali,1
+27,Maharashtra,Thane,Murbad,192243,Manivali(Shi),मानिवली (शि.),Shi,shi,,village_lead,shirvali,4
 27,Maharashtra,Thane,Murbad,192277,Shirvali (Ma),शिरवली म,Ma,ma,,unresolved,,0
 27,Maharashtra,Thane,Murbad,192286,Tembhare(Bk),टेंभरे (बु),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Thane,Murbad,192292,Umbroli(Bk),उमरोली (बु.),Bk,bk,Budruk,local_label,,0
@@ -1811,13 +1811,13 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Wardha,Arvi,192709,Bothali(K),बोथाली (क),K,k,,village_lead,kasarkheda,4
 27,Maharashtra,Wardha,Arvi,192710,Bothali(N),बोथाली (न),N,n,,unresolved,,0
 27,Maharashtra,Wardha,Arvi,192711,Chincoli(D),चीनकॉली (द),D,d,,unresolved,,0
-27,Maharashtra,Wardha,Arvi,192712,Dahegaon(G),दहेगाव (ग),G,g,,village_lead,gondi,5
-27,Maharashtra,Wardha,Arvi,192713,Dahegaon(M),दहेगाव (म),M,m,,village_lead,mustafa,5
+27,Maharashtra,Wardha,Arvi,192712,Dahegaon(G),दहेगाव (ग),G,g,,village_lead,gondi,8
+27,Maharashtra,Wardha,Arvi,192713,Dahegaon(M),दहेगाव (म),M,m,,village_lead,mustafa,8
 27,Maharashtra,Wardha,Arvi,192720,Jalgaon(B),जळगाव (ब),B,b,,ambiguous,,0
-27,Maharashtra,Wardha,Arvi,192729,Malegaon(T),मालेगाव (त),T,t,,village_lead,theka,5
+27,Maharashtra,Wardha,Arvi,192729,Malegaon(T),मालेगाव (त),T,t,,village_lead,theka,8
 27,Maharashtra,Wardha,Arvi,192735,Nimboli(Sh),निंबोळी (श),Sh,sh,,unresolved,,0
 27,Maharashtra,Wardha,Arvi,192738,Pachod(Tha),पाचोड  (ठ),Tha,tha,,unresolved,,0
-27,Maharashtra,Wardha,Arvi,192739,Panjara(B),पांजरा (ब),B,b,,village_lead,bothali,5
+27,Maharashtra,Wardha,Arvi,192739,Panjara(B),पांजरा (ब),B,b,,village_lead,bothali,8
 27,Maharashtra,Wardha,Arvi,192742,Pimpalgaon(W),पिंपळगाव (व),W,w,,unresolved,,0
 27,Maharashtra,Wardha,Arvi,192743,Pimpalgaon(B),पिंपळगाव (ब),B,b,,ambiguous,,0
 27,Maharashtra,Wardha,Arvi,192745,Pipri (Pu),पिपरी (पु.),Pu,pu,,unresolved,,0
@@ -1837,18 +1837,18 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Wardha,Deoli,192820,Bopapur(W),बोपापूर (व),W,w,,unresolved,,0
 27,Maharashtra,Wardha,Deoli,192821,Bopapur(D),बोपापूर (द),D,d,,unresolved,,0
 27,Maharashtra,Wardha,Deoli,192822,Borgaon(A),बोरगाव (अलोडा ),A,a,,unresolved,,0
-27,Maharashtra,Wardha,Deoli,192825,Dahegaon(D),दहेगांव (धांदे),D,d,Dhande,local_and_village,dhande,5
+27,Maharashtra,Wardha,Deoli,192825,Dahegaon(D),दहेगांव (धांदे),D,d,Dhande,local_and_village,dhande,8
 27,Maharashtra,Wardha,Deoli,192828,Dighi(B),दिघी (बोपापूर),B,b,,ambiguous,,0
-27,Maharashtra,Wardha,Deoli,192833,Hiwara(K),हिवरा (कावरे),K,k,Kavare,local_and_village,kavare,5
-27,Maharashtra,Wardha,Deoli,192843,Kolona(C),कोळणा (चोरे),C,c,Chore,local_and_village,chore,5
-27,Maharashtra,Wardha,Deoli,192844,Kolona(G),कोळणा (घोडे),G,g,,village_lead,gho,5
+27,Maharashtra,Wardha,Deoli,192833,Hiwara(K),हिवरा (कावरे),K,k,Kavare,local_and_village,kavare,8
+27,Maharashtra,Wardha,Deoli,192843,Kolona(C),कोळणा (चोरे),C,c,Chore,local_and_village,chore,8
+27,Maharashtra,Wardha,Deoli,192844,Kolona(G),कोळणा (घोडे),G,g,,village_lead,gho,8
 27,Maharashtra,Wardha,Deoli,192848,Muratgaon(K),मुरदगांव (क),K,k,,ambiguous,,0
 27,Maharashtra,Wardha,Deoli,192849,Muratgaon(B),मुरदगांव (ब),B,b,,ambiguous,,0
 27,Maharashtra,Wardha,Deoli,192852,Nandora(D),नांदोरा (ड),D,d,,unresolved,,0
 27,Maharashtra,Wardha,Deoli,192861,Sonegaon(A),सोनेगांव (आ),A,a,,unresolved,,0
 27,Maharashtra,Wardha,Deoli,192862,Sonegaon(B),सोनेगांव (बा),B,b,,village_lead,bai,4
-27,Maharashtra,Wardha,Deoli,192866,Talni(B),तळणी (भा),B,b,,village_lead,bha|bhagwat,5
-27,Maharashtra,Wardha,Deoli,192867,Talni(K),तळणी (खासबा),K,k,,village_lead,kha|khanderao,5
+27,Maharashtra,Wardha,Deoli,192866,Talni(B),तळणी (भा),B,b,,village_lead,bha|bhagwat,8
+27,Maharashtra,Wardha,Deoli,192867,Talni(K),तळणी (खासबा),K,k,,village_lead,kha|khanderao,8
 27,Maharashtra,Wardha,Hinganghat,192878,Arvi(C),आर्वि (छोटी),C,c,,village_lead,chhoti,4
 27,Maharashtra,Wardha,Hinganghat,192881,Borgaon(D),बोरगांव (दा),D,d,,village_lead,datar,4
 27,Maharashtra,Wardha,Hinganghat,192912,Kosurla(L),कोसुर्ला लहान,L,l,,unresolved,,0
@@ -1865,42 +1865,42 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Wardha,Karanja,192996,Sawali(B),सावळी (बु.),B,b,Budruk,local_label,,0
 27,Maharashtra,Wardha,Karanja,192997,Sawli(Kh),सावली (खु.),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Wardha,Samudrapur,193063,Sawangi(Z),सावंगी(झा),Z,z,,unresolved,,0
-27,Maharashtra,Wardha,Samudrapur,193075,Waigaon (G),वाईगांव(गो),G,g,,village_lead,gond,5
+27,Maharashtra,Wardha,Samudrapur,193075,Waigaon (G),वाईगांव(गो),G,g,,village_lead,gond,8
 27,Maharashtra,Wardha,Samudrapur,193076,Waigaon(H),वाईगांव (ह),H,h,,unresolved,,0
 27,Maharashtra,Wardha,Samudrapur,289246,Kankati (Pu),Kankati (Pu),Pu,pu,,unresolved,,0
 27,Maharashtra,Wardha,Seloo,193081,Amgaon(Kh),आमगांव (खु.),Kh,kh,Khurd,local_label,,0
 27,Maharashtra,Wardha,Seloo,193082,Aamgaon(M),आमगांव (म),M,m,,unresolved,,0
 27,Maharashtra,Wardha,Seloo,193087,Borakhedi (K ),बोरखेडी (खुला),K ,k,,ambiguous,,0
-27,Maharashtra,Wardha,Seloo,193090,Dahegaon(Go),दहेगाव,Go,go,,village_lead,gosai|gosavi,5
-27,Maharashtra,Wardha,Seloo,193092,Dhanoli (M),धानोली (मेघे),M,m,Meghe,local_and_village,meghe,5
-27,Maharashtra,Wardha,Seloo,193111,Khapri(Dho),खापरी (डोने),Dho,dho,,village_lead,dhone,1
+27,Maharashtra,Wardha,Seloo,193090,Dahegaon(Go),दहेगाव,Go,go,,village_lead,gosai|gosavi,8
+27,Maharashtra,Wardha,Seloo,193092,Dhanoli (M),धानोली (मेघे),M,m,Meghe,local_and_village,meghe,8
+27,Maharashtra,Wardha,Seloo,193111,Khapri(Dho),खापरी (डोने),Dho,dho,,village_lead,dhone,4
 27,Maharashtra,Wardha,Seloo,193118,Nawrgaon (Pu),नवरगाव (पु),Pu,pu,,unresolved,,0
 27,Maharashtra,Wardha,Seloo,193119,Palsgaon(Ba),पळसगाव (बाई),Ba,ba,,unresolved,,0
-27,Maharashtra,Wardha,Seloo,193123,Salai (K ),सालई (कला),K ,k,Kala,local_and_village,kala,5
-27,Maharashtra,Wardha,Seloo,193124,Salai (P ),सालई (पेवठ),P ,p,Pevath,local_and_village,pevath,5
+27,Maharashtra,Wardha,Seloo,193123,Salai (K ),सालई (कला),K ,k,Kala,local_and_village,kala,8
+27,Maharashtra,Wardha,Seloo,193124,Salai (P ),सालई (पेवठ),P ,p,Pevath,local_and_village,pevath,8
 27,Maharashtra,Wardha,Seloo,193128,Sukali (Bai),सूकळी (बाई),Bai,bai,,unresolved,,0
-27,Maharashtra,Wardha,Seloo,193129,Sukali (St),सूकळी (स्टे),St,st,,village_lead,station,5
+27,Maharashtra,Wardha,Seloo,193129,Sukali (St),सूकळी (स्टे),St,st,,village_lead,station,8
 27,Maharashtra,Wardha,Seloo,193131,Takli (Ki),टाकळी (किटे),Ki,ki,,unresolved,,0
 27,Maharashtra,Wardha,Seloo,193132,Takli (Za),टाकळी (झ),Za,za,,unresolved,,0
-27,Maharashtra,Wardha,Seloo,193134,Wadgaon(J),वडगाव (जं),J,j,,village_lead,jangli,5
+27,Maharashtra,Wardha,Seloo,193134,Wadgaon(J),वडगाव (जं),J,j,,village_lead,jangli,8
 27,Maharashtra,Wardha,Seloo,193135,Wadgaon (Kur),वडगाव (खूर्द),Kur,kur,,unresolved,,0
 27,Maharashtra,Wardha,Seloo,193140,Ramna (Yen),रमणा येन,Yen,yen,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,192734,Neri (Pu),नेरी (पु),Pu,pu,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,193143,Aanji (M),आंजी(मोठी),M,m,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,193151,Borgaon ( M ),बोरगाव(मे), M ,m,,village_lead,meghe,4
-27,Maharashtra,Wardha,Wardha,193152,Borgaon (N),बोरगाव(नां),N,n,,village_lead,nandora,5
-27,Maharashtra,Wardha,Wardha,193153,Borgaon (S),बोरगाव(सा),S,s,,village_lead,savali,5
-27,Maharashtra,Wardha,Wardha,193156,Dahegaon (M),दहेगाव(मि),M,m,,village_lead,miskin,1
+27,Maharashtra,Wardha,Wardha,193152,Borgaon (N),बोरगाव(नां),N,n,,village_lead,nandora,8
+27,Maharashtra,Wardha,Wardha,193153,Borgaon (S),बोरगाव(सा),S,s,,village_lead,savali,8
+27,Maharashtra,Wardha,Wardha,193156,Dahegaon (M),दहेगाव(मि),M,m,,village_lead,miskin,4
 27,Maharashtra,Wardha,Wardha,193157,Dahegaon (St),दहेगाव(स्टे),St,st,,village_lead,station,3
 27,Maharashtra,Wardha,Wardha,193160,Dhotra (K ),धोत्रा(का),K ,k,,ambiguous,,0
 27,Maharashtra,Wardha,Wardha,193161,Dhotra (Rly),धोत्रा(रे),Rly,rly,,unresolved,,0
-27,Maharashtra,Wardha,Wardha,193169,Karanji (K ),करंजी(का),K ,k,,village_lead,kanji,5
-27,Maharashtra,Wardha,Wardha,193171,Kharangana (G),खरांगणा (गो),G,g,,village_lead,gode,5
+27,Maharashtra,Wardha,Wardha,193169,Karanji (K ),करंजी(का),K ,k,,village_lead,kanji,8
+27,Maharashtra,Wardha,Wardha,193171,Kharangana (G),खरांगणा (गो),G,g,,village_lead,gode,8
 27,Maharashtra,Wardha,Wardha,193172,Kurzadi(F),कुरझडी(फो),F,f,,village_lead,fort,4
 27,Maharashtra,Wardha,Wardha,193173,Kurzadi (J ),कुरझडी(जा),J ,j,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,193178,Aamji (M),आमजी मजरा,M,m,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,193192,Pipari (M),पिपरी (मे),M,m,,unresolved,,0
-27,Maharashtra,Wardha,Wardha,193196,Salod (H),सालोड(ही),H,h,,village_lead,hirapur,5
+27,Maharashtra,Wardha,Wardha,193196,Salod (H),सालोड(ही),H,h,,village_lead,hirapur,8
 27,Maharashtra,Wardha,Wardha,193198,Sawali (S),सावली(सा),S,s,,unresolved,,0
 27,Maharashtra,Wardha,Wardha,193199,Sawangi (M),सावंगी(मे),M,m,,village_lead,meghe,4
 27,Maharashtra,Wardha,Wardha,193203,Sindhi (M),सिंधी(मे),M,m,,village_lead,meghe,4
@@ -1911,21 +1911,21 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Wardha,Wardha,289247,Natala (Pu),नटाळा (पु.),Pu,pu,,village_lead,punarvasan,3
 27,Maharashtra,Washim,Karanja,193229,Dhanaj (Bk),धनज बु.,Bk,bk,Budruk,local_label,budruk,4
 27,Maharashtra,Washim,Karanja,193230,Dhanaj (Kd),धनज खु.,Kd,kd,Khurd,local_label,khurd,4
-27,Maharashtra,Washim,Karanja,193232,Dhanora (T),धानोरा ताथोडा,T,t,,village_lead,tathod,5
+27,Maharashtra,Washim,Karanja,193232,Dhanora (T),धानोरा ताथोडा,T,t,,village_lead,tathod,8
 27,Maharashtra,Washim,Karanja,193234,Dotra (Jh),धोता (जहा),Jh,jh,,unresolved,,0
 27,Maharashtra,Washim,Karanja,193236,Dond (Bk),दोनद्र बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Karanja,193254,Kherda (Bk),खेर्डी बु.,Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Karanja,193255,Kherda (Ka),खेर्डी कारंजा,Ka,ka,,village_lead,karanja,4
 27,Maharashtra,Washim,Karanja,193266,Mashalalodi (Kd),मशालाललोडी (खु.),Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Washim,Karanja,193269,Mokhad (P),मोखड,P,p,,unresolved,,0
-27,Maharashtra,Washim,Karanja,193271,Nimbha (J),निंभा जहा,J,j,,village_lead,jahangir,5
+27,Maharashtra,Washim,Karanja,193271,Nimbha (J),निंभा जहा,J,j,,village_lead,jahangir,8
 27,Maharashtra,Washim,Karanja,193275,Pimpalgaon (Bk),पिंपळगांव (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Karanja,193276,Pimpalgaon (Kd),पिंपळगांव (खु.),Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Washim,Karanja,193286,Shiwan (Bk),शिवणी (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Karanja,193291,Takli (Bk),टाकळी (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Karanja,193297,Wadgaon (R),वडगांव (रंगे),R,r,,village_lead,range,4
 27,Maharashtra,Washim,Karanja,193300,Wai (Ka),वाई (कारंजा),Ka,ka,,unresolved,,0
-27,Maharashtra,Washim,Malegaon,193311,Borala (Jha),बोराळा (जहा),Jha,jha,,village_lead,jahagir,5
+27,Maharashtra,Washim,Malegaon,193311,Borala (Jha),बोराळा (जहा),Jha,jha,,village_lead,jahagir,8
 27,Maharashtra,Washim,Malegaon,193312,Borala (Nk),बोराळा (न),Nk,nk,,unresolved,,0
 27,Maharashtra,Washim,Malegaon,193315,Bramhanawada (Nm),ब्राम्हणवाडा (नमा),Nm,nm,,unresolved,,0
 27,Maharashtra,Washim,Malegaon,193344,Kolgaon (Bk),कोळगांव (बु.),Bk,bk,Budruk,local_label,,0
@@ -1946,7 +1946,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Washim,Manora,193532,Talap (Bk),तळप (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Manora,193534,Umri (Bk),उमरी (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Manora,193535,Umari (Kd),उमरी (खु.),Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Washim,Risod,193548,Bhar (Jr),भरा जहागीर,Jr,jr,Jahagir,local_and_village,jahagir,5
+27,Maharashtra,Washim,Risod,193548,Bhar (Jr),भरा जहागीर,Jr,jr,Jahagir,local_and_village,jahagir,8
 27,Maharashtra,Washim,Risod,193557,Deulgaon (Bk),देऊळगांव (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Risod,193558,Dhodap (Bk),धोपड (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Risod,193559,Dhodap (Kd),धोपड खु.,Kd,kd,Khurd,local_label,,0
@@ -1960,15 +1960,15 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Washim,Washim,193633,Chikhali (Kd),चिखली (खु.),Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Washim,Washim,193635,Deothana (Bk),देवठाणा (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Washim,193636,Dhanora (Kd),धानोरा खु.,Kd,kd,Khurd,local_label,,0
-27,Maharashtra,Washim,Washim,193677,Sawanga (Jha),सावगा जहा,Jha,jha,,village_lead,jahagir,5
+27,Maharashtra,Washim,Washim,193677,Sawanga (Jha),सावगा जहा,Jha,jha,,village_lead,jahagir,8
 27,Maharashtra,Washim,Washim,193681,Shelu (Bk),शेलु (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Washim,Washim,193691,Tandli ( Bk),तांदळी (बु.), Bk,bk,Budruk,local_label,,0
-27,Maharashtra,Washim,Washim,193701,Walki(Jha),वाळकी (जहा),Jha,jha,,village_lead,jahagir,5
-27,Maharashtra,Washim,Washim,193703,Wara (Jha),वारा (जहा),Jha,jha,,village_lead,jahangir,5
+27,Maharashtra,Washim,Washim,193701,Walki(Jha),वाळकी (जहा),Jha,jha,,village_lead,jahagir,8
+27,Maharashtra,Washim,Washim,193703,Wara (Jha),वारा (जहा),Jha,jha,,village_lead,jahangir,8
 27,Maharashtra,Yavatmal,Arni,193723,Deaurwadi (Bu),देऊरवाडी (बु.),Bu,bu,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Arni,193734,Kawatha(Bk),कवठा (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Arni,193776,Umari (Kap).,उमरी (काप),Kap,kap,,unresolved,,0
-27,Maharashtra,Yavatmal,Babhulgaon,193827,Pimpri (I),पिंपरी (ई.),I,i,,village_lead,ijara,1
+27,Maharashtra,Yavatmal,Babhulgaon,193827,Pimpri (I),पिंपरी (ई.),I,i,,village_lead,ijara,4
 27,Maharashtra,Yavatmal,Darwha,193881,Kanjra (Bk),कांजरा (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Darwha,193890,Kurhad (Kd),कुऱ्हाड (खु.),Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Yavatmal,Darwha,193898,Majar (I),माजर (ई.),I,i,,unresolved,,0
@@ -1994,14 +1994,14 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 27,Maharashtra,Yavatmal,Kelapur,194170,Sakhara (Bk),साखरा (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Kelapur,194172,Sakhi (Bk),साखी (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Maregaon,194271,Buranda (K),बुरंडा (क),K,k,,ambiguous,,0
-27,Maharashtra,Yavatmal,Pusad,194453,Moha (I),मोहा (ई),I,i,,village_lead,ijara,5
+27,Maharashtra,Yavatmal,Pusad,194453,Moha (I),मोहा (ई),I,i,,village_lead,ijara,8
 27,Maharashtra,Yavatmal,Ralegaon,194504,Chikali (Vi),चिखली (वी),Vi,vi,,unresolved,,0
 27,Maharashtra,Yavatmal,Ralegaon,194516,Karnji (S),करंजी (एस),S,s,,unresolved,,0
-27,Maharashtra,Yavatmal,Ralegaon,194520,Khairgaon (Ka),खैरगांव,Ka,ka,,village_lead,kasar,1
+27,Maharashtra,Yavatmal,Ralegaon,194520,Khairgaon (Ka),खैरगांव,Ka,ka,,village_lead,kasar,4
 27,Maharashtra,Yavatmal,Umarkhed,194640,Soit(M),सोईत म,M,m,,unresolved,,0
 27,Maharashtra,Yavatmal,Yavatmal,194784,Dhanora (Ps),धानोरा (पीएस),Ps,ps,,unresolved,,0
 27,Maharashtra,Yavatmal,Yavatmal,194794,Jawala(I),जाावळा (ई),I,i,,unresolved,,0
-27,Maharashtra,Yavatmal,Yavatmal,194796,Kapra (M),काप्रा (म),M,m,,village_lead,method,1
+27,Maharashtra,Yavatmal,Yavatmal,194796,Kapra (M),काप्रा (म),M,m,,village_lead,method,4
 27,Maharashtra,Yavatmal,Yavatmal,194826,Saikheda (Bk),साईखेडा (बु.),Bk,bk,Budruk,local_label,,0
 27,Maharashtra,Yavatmal,Yavatmal,194830,Saikheda (Kd),साईखेडा (खु.),Kd,kd,Khurd,local_label,,0
 27,Maharashtra,Yavatmal,Yavatmal,194831,Shivni (Bk),शिवणी (बु.),Bk,bk,Budruk,local_label,,0
@@ -2026,11 +2026,11 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 28,Andhra Pradesh,Tirupati,Dakkili,234544,Vellampalli(M),వెల్లంపల్(యం),M,m,,unresolved,,0
 28,Andhra Pradesh,Tirupati,Venkatagiri,209156,Upparapalli(K),ఉప్పరపల్లి,K,k,,unresolved,,0
 29,Karnataka,Belagavi,Belagavi,215718,Sulage(U),SULAGE(U),U,u,,unresolved,,0
-29,Karnataka,Belagavi,Raybag,216090,Kudachi(R),KUDACHI(R),R,r,,village_lead,rural,5
-29,Karnataka,Belagavi,Raybag,216101,Raibag(R),RAIBAG(R),R,r,,village_lead,rural,5
+29,Karnataka,Belagavi,Raybag,216090,Kudachi(R),KUDACHI(R),R,r,,village_lead,rural,8
+29,Karnataka,Belagavi,Raybag,216101,Raibag(R),RAIBAG(R),R,r,,village_lead,rural,8
 29,Karnataka,Belagavi,Mudalagi,215882,Shivapur (H),SHIVAPUR (H),H,h,,unresolved,,0
-29,Karnataka,Bidar,Aurad,216297,Belkuni (Ch),BELKUNI (CH),Ch,ch,,village_lead,chaudhri,5
-29,Karnataka,Bidar,Aurad,216331,Wadgaon (D),WADGAON (D),D,d,,village_lead,deshmukh,5
+29,Karnataka,Bidar,Aurad,216297,Belkuni (Ch),BELKUNI (CH),Ch,ch,,village_lead,chaudhri,8
+29,Karnataka,Bidar,Aurad,216331,Wadgaon (D),WADGAON (D),D,d,,village_lead,deshmukh,8
 29,Karnataka,Bidar,Basavakalyan,216338,Dhanura (K),DHANURA (K),K,k,,unresolved,,0
 29,Karnataka,Bidar,Bhalki,216371,Beeri(B),BEERI(B),B,b,,unresolved,,0
 29,Karnataka,Bidar,Bhalki,216373,Byalhalli(K),BYALHALLI(K),K,k,,unresolved,,0
@@ -2049,7 +2049,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 29,Karnataka,Kalaburagi,Aland,273160,Mogha (K),Mogha (K),K,k,,unresolved,,0
 29,Karnataka,Kalaburagi,Kalaburagi,273179,Saradagi (B),Saradagi (B),B,b,,unresolved,,0
 29,Karnataka,Raichur,Lingsugur,219729,Rodalabanda (U.K.P.),RODALABANDA (U.K.P.),U.K.P.,ukp,,unresolved,,0
-29,Karnataka,Raichur,Maski,219832,Udbal (U),UDBAL (U),U,u,,village_lead,umli,5
+29,Karnataka,Raichur,Maski,219832,Udbal (U),UDBAL (U),U,u,,village_lead,umli,8
 3,Punjab,Amritsar,Verka,243951,Ram Nagar Colony (New),RAM NAGAR COLONY (NEW),New,new,,unresolved,,0
 3,Punjab,Faridkot,Kot Kapura,11093,Kotkapura (R),Kotkapura (R),R,r,,unresolved,,0
 3,Punjab,Jalandhar,Adampur,14888,Lohar (M),Lohar (M),M,m,,unresolved,,0
@@ -2069,34 +2069,34 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 3,Punjab,S.A.S Nagar,Mohali,244250,Dharamgarh (R),Dharamgarh (R),R,r,,unresolved,,0
 33,Tamil Nadu,Nagapattinam,Keelaiyur,225555,Thirupoondi(E),திருப்பூண்டி(கிழக்கு),E,e,East,local_label,,0
 33,Tamil Nadu,Nagapattinam,Keelaiyur,225556,Thirupoondi(W),திருப்பூண்டி(மேற்கு),W,w,West,local_label,,0
-33,Tamil Nadu,Pudukkottai,Thiruvarankulam,227001,Kulamangalam(N),குலமங்கலம் (வ),N,n,,village_lead,north,5
-33,Tamil Nadu,Pudukkottai,Thiruvarankulam,227002,Kulamangalam(S),குலமங்கலம் (தெ),S,s,,village_lead,south,5
+33,Tamil Nadu,Pudukkottai,Thiruvarankulam,227001,Kulamangalam(N),குலமங்கலம் (வ),N,n,,village_lead,north,8
+33,Tamil Nadu,Pudukkottai,Thiruvarankulam,227002,Kulamangalam(S),குலமங்கலம் (தெ),S,s,,village_lead,south,8
 33,Tamil Nadu,Tiruvannamalai,Keelpennathur,231214,Gudalur(Z),ஜமீன் கூடலூர்,Z,z,,unresolved,,0
 36,Telangana,Adilabad,Bela,281071,Pitgaon(L),పిట్గావ్ (ల్),L,l,,unresolved,,0
-36,Telangana,Adilabad,Boath,195047,Boath (B),భోథ్ (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Adilabad,Boath,195049,Dhannur (B),ధన్నూర్ (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Adilabad,Boath,195047,Boath (B),భోథ్ (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Adilabad,Boath,195049,Dhannur (B),ధన్నూర్ (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Adilabad,Ichoda,281138,Mukra (K),ముఖ్రా కె,K,k,,unresolved,,0
 36,Telangana,Adilabad,Ichoda,281146,Dubarpet (A),దుబార్పేట (ఎ),A,a,,unresolved,,0
 36,Telangana,Adilabad,Indervelly,195166,Dhannura (B),ధనోర (బి),B,b,,unresolved,,0
 36,Telangana,Adilabad,Jainath,195206,Sangvi(K),సాంగ్వి (కె),K,k,,unresolved,,0
-36,Telangana,Adilabad,Neradigonda,195569,Koratkal (B),కోరాటికల్ (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Adilabad,Neradigonda,195574,Tarnam (K),తర్నం (కె),K,k,,village_lead,khurd,5
+36,Telangana,Adilabad,Neradigonda,195569,Koratkal (B),కోరాటికల్ (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Adilabad,Neradigonda,195574,Tarnam (K),తర్నం (కె),K,k,,village_lead,khurd,8
 36,Telangana,Adilabad,Neradigonda,281449,Koratikal (K),కోరటికల్ (కె),K,k,,unresolved,,0
 36,Telangana,Adilabad,Neradigonda,281450,Lakhampur (G),లఖంపూర్ (జి),G,g,,unresolved,,0
-36,Telangana,Adilabad,Talamadugu,195658,Arli(K),ఆర్లి (కె),K,k,,village_lead,khurd,5
-36,Telangana,Adilabad,Talamadugu,195668,Palle(B),పల్లి (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Adilabad,Talamadugu,195658,Arli(K),ఆర్లి (కె),K,k,,village_lead,khurd,8
+36,Telangana,Adilabad,Talamadugu,195668,Palle(B),పల్లి (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Adilabad,Tamsi,195692,Tamsi (B),తాంసి (బి),B,b,,unresolved,,0
-36,Telangana,Adilabad,Utnoor,195745,Narsapur (B),నర్సాపూర్ (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Adilabad,Utnoor,195747,Salewada (B),సాలెవాడ (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Adilabad,Utnoor,195748,Salewada (K),సాలెవాడ (కె),K,k,,village_lead,khurd,5
-36,Telangana,Adilabad,Adilabad Rural,194911,Arli(B),అర్లి (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Adilabad,Utnoor,195745,Narsapur (B),నర్సాపూర్ (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Adilabad,Utnoor,195747,Salewada (B),సాలెవాడ (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Adilabad,Utnoor,195748,Salewada (K),సాలెవాడ (కె),K,k,,village_lead,khurd,8
+36,Telangana,Adilabad,Adilabad Rural,194911,Arli(B),అర్లి (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Adilabad,Bheempur,195676,Arli (T),ఆర్లి టి,T,t,,ambiguous,,0
 36,Telangana,Adilabad,Bheempur,195687,Karanji (T),కరంజి (టి),T,t,,ambiguous,,0
 36,Telangana,Adilabad,Bheempur,195693,Tamsi (K),తాంసీ (కె),K,k,,unresolved,,0
-36,Telangana,Adilabad,Bhoraj,195187,Gimma(K),గిమ్మ (కె),K,k,,village_lead,khurd,5
-36,Telangana,Adilabad,Sonala,195057,Pardi (K),పార్డీ (కె),K,k,,village_lead,khurd,5
+36,Telangana,Adilabad,Bhoraj,195187,Gimma(K),గిమ్మ (కె),K,k,,village_lead,khurd,8
+36,Telangana,Adilabad,Sonala,195057,Pardi (K),పార్డీ (కె),K,k,,village_lead,khurd,8
 36,Telangana,Adilabad,Sonala,281142,Kota (K),కోట (కె),K,k,,unresolved,,0
-36,Telangana,Adilabad,Sonala,288861,Pardi (B),పార్డీ (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Adilabad,Sonala,288861,Pardi (B),పార్డీ (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Karimnagar,Gangadhara,278004,Cherlapally (N),చర్లపల్లి (N),N,n,,unresolved,,0
 36,Telangana,Karimnagar,Gangadhara,281403,Cherlapally (R),చర్లపల్లి(R),R,r,,unresolved,,0
 36,Telangana,Khammam,Bonakal,202188,Govindarapuram(A),గోవిందపురం (ఏ),A,a,,unresolved,,0
@@ -2118,8 +2118,8 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 36,Telangana,Nizamabad,Bodhan,209352,Siddapur (K),సిద్దాపూర్ (కె),K,k,,unresolved,,0
 36,Telangana,Nizamabad,Dharpalle,209358,Danambanda (T),దనంబండా (టి),T,t,,ambiguous,,0
 36,Telangana,Nizamabad,Dichpalle,209377,Dharmaram (B),ధర్మరం (బి),B,b,,unresolved,,0
-36,Telangana,Nizamabad,Makloor,209603,Mullangi(B),ములంగి (బి),B,b,,village_lead,binala,5
-36,Telangana,Nizamabad,Nandipet,209666,Vannel (K),వన్నెల్ (కే),K,k,,village_lead,khurd,5
+36,Telangana,Nizamabad,Makloor,209603,Mullangi(B),ములంగి (బి),B,b,,village_lead,binala,8
+36,Telangana,Nizamabad,Nandipet,209666,Vannel (K),వన్నెల్ (కే),K,k,,village_lead,khurd,8
 36,Telangana,Nizamabad,Navipet,209688,Rampur (N),రాంపూర్ (ఎన్),N,n,,unresolved,,0
 36,Telangana,Nizamabad,Yedapalle,209871,Ambam(Y),అంబమ్ (వై),Y,y,,unresolved,,0
 36,Telangana,Nizamabad,Rudrur,209517,Siddapur (E),సిద్దాపూర్,E,e,,unresolved,,0
@@ -2129,32 +2129,32 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 36,Telangana,Warangal,Geesugonda,213512,Ookal(H),ఊకల్(హ),H,h,,unresolved,,0
 36,Telangana,Warangal,Geesugonda,213514,Shayampet(H),శాయంపేట్(హ),H,h,,unresolved,,0
 36,Telangana,Warangal,Raiparthy,280367,Jayaram Thanda(S),జయరాం తండ (ఎస్),S,s,,unresolved,,0
-36,Telangana,Nirmal,Bhainsa,280879,Hampoli (K),హంపోలి (కె),K,k,,village_lead,khurd,5
-36,Telangana,Nirmal,Bhainsa,280939,Boregaon (B),బోరెగావ్ (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Nirmal,Bhainsa,280879,Hampoli (K),హంపోలి (కె),K,k,,village_lead,khurd,8
+36,Telangana,Nirmal,Bhainsa,280939,Boregaon (B),బోరెగావ్ (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Nirmal,Khanapur,195328,Bavapur (K),బావపూర్ (కె),K,k,,unresolved,,0
 36,Telangana,Nirmal,Khanapur,281514,Dasnaik Thanda (R),దాస్నాయక్ తండా (ఆర్),R,r,,unresolved,,0
-36,Telangana,Nirmal,Kubeer,195401,Pardi (B),పార్డి (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Nirmal,Kubeer,195401,Pardi (B),పార్డి (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Nirmal,Kubeer,281481,Sirpelly(H),సిర్పెల్లి (H),H,h,,unresolved,,0
 36,Telangana,Nirmal,Kubeer,281491,Hampoli(B),హంపోలి (బి),B,b,,unresolved,,0
-36,Telangana,Nirmal,Kuntala,195414,Limba (K),లింబా (కె),K,k,,village_lead,khurd,5
-36,Telangana,Nirmal,Kuntala,195415,Limba(B),లింబా (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Nirmal,Kuntala,195414,Limba (K),లింబా (కె),K,k,,village_lead,khurd,8
+36,Telangana,Nirmal,Kuntala,195415,Limba(B),లింబా (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Nirmal,Laxmanchanda,195432,Narsapur(W),నర్సాపూర్ (w),W,w,,unresolved,,0
 36,Telangana,Nirmal,Lokeswaram,195448,New Raipur (K),న్యూ రాయ పూర్ (కె),K,k,,unresolved,,0
 36,Telangana,Nirmal,Lokeswaram,195451,Potpalle (B),పోట్పెల్లి (బి),B,b,,unresolved,,0
 36,Telangana,Nirmal,Lokeswaram,281505,Bamni (K),బామ్ని (కె),K,k,,unresolved,,0
-36,Telangana,Nirmal,Sarangapur,195620,Chincholi (B),చించోలి (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Nirmal,Sarangapur,195621,Chincholi (M),చించోలి (యం),M,m,,village_lead,malak,5
-36,Telangana,Nirmal,Sarangapur,195627,Kowtla (B),కౌట్ల (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Nirmal,Tanur,195712,Jewla (B),జౌళ (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Nirmal,Tanur,195713,Jewla (K),జౌళ (కె),K,k,,village_lead,khurd,5
-36,Telangana,Nirmal,Tanur,195714,Jhari (B),జరి (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Nirmal,Tanur,195721,Umri(K),ఉమ్రి (కె),K,k,,village_lead,khurd,5
+36,Telangana,Nirmal,Sarangapur,195620,Chincholi (B),చించోలి (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Nirmal,Sarangapur,195621,Chincholi (M),చించోలి (యం),M,m,,village_lead,malak,8
+36,Telangana,Nirmal,Sarangapur,195627,Kowtla (B),కౌట్ల (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Nirmal,Tanur,195712,Jewla (B),జౌళ (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Nirmal,Tanur,195713,Jewla (K),జౌళ (కె),K,k,,village_lead,khurd,8
+36,Telangana,Nirmal,Tanur,195714,Jhari (B),జరి (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Nirmal,Tanur,195721,Umri(K),ఉమ్రి (కె),K,k,,village_lead,khurd,8
 36,Telangana,Nirmal,Narsapur G,195127,Narsapur(G),నర్సాపూర్ (జి),G,g,,unresolved,,0
 36,Telangana,Nirmal,Narsapur G,281562,Burugupally (G),బూరుగుపల్లి (జి),G,g,,unresolved,,0
-36,Telangana,Nirmal,Narsapur G,281563,Bamini(B),బామిని (బి),B,b,,village_lead,buzurg,5
-36,Telangana,Nirmal,Narsapur G,281566,Arli(K),అర్లి (కె),K,k,,village_lead,khurd,5
+36,Telangana,Nirmal,Narsapur G,281563,Bamini(B),బామిని (బి),B,b,,village_lead,buzurg,8
+36,Telangana,Nirmal,Narsapur G,281566,Arli(K),అర్లి (కె),K,k,,village_lead,khurd,8
 36,Telangana,Nirmal,Dasturabad,281558,Gounduguda (G),గొండుగూడ (జి ),G,g,,unresolved,,0
-36,Telangana,Nirmal,Basar,195518,Kirgul (B),కిర్గుల్ (బి),B,b,,village_lead,buzurg,5
+36,Telangana,Nirmal,Basar,195518,Kirgul (B),కిర్గుల్ (బి),B,b,,village_lead,buzurg,8
 36,Telangana,Nirmal,Nirmal Rural,195589,Koutla (K),కౌట్ల (కె),K,k,,unresolved,,0
 36,Telangana,Jagitial,Gollapalli,201213,Thirumalapur(M),తిర్మలాపూర్((యం)),M,m,,unresolved,,0
 36,Telangana,Peddapalli,Dharmaram,278117,Lambadi Thanda (B),లంబాడి తండా (బి),B,b,,unresolved,,0
@@ -2219,7 +2219,7 @@ state_code,state_name,district_name,block_name,lgd_gp_code,english,local,printed
 36,Telangana,Suryapet,Atmakur(S),207160,Atmakur(S),ఆత్మకూర్(ఎస్),S,s,,unresolved,,0
 36,Telangana,Suryapet,Kodad,281974,Adluru(K),అడ్లూరు (కె),K,k,,unresolved,,0
 36,Telangana,Suryapet,Mella Chervu,280997,Kappala Kunta Thanda (Ht),కప్పలకుంట తండ (హెచ్ టి),Ht,ht,,unresolved,,0
-36,Telangana,Vikarabad,Basheerabad,277683,Allapur (B),అల్లాపూర్,B,b,,village_lead,basheerabad,5
+36,Telangana,Vikarabad,Basheerabad,277683,Allapur (B),అల్లాపూర్,B,b,,village_lead,basheerabad,8
 36,Telangana,Vikarabad,Basheerabad,277688,Kamsanpally (B),కంసాన్ పల్లి (B),B,b,,unresolved,,0
 36,Telangana,Vikarabad,Basheerabad,277692,Mansanpally (M),మన్సాన్ పల్లి (M),M,m,,unresolved,,0
 36,Telangana,Vikarabad,Basheerabad,277698,Kamsanpally (M),కంసాన్ పల్లి (M),M,m,,unresolved,,0

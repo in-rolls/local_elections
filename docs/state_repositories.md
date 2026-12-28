@@ -430,19 +430,19 @@ corresponding local form. The [individual expansions](council_expansions.csv)
 bind one LGD code to both printed labels and a village receipt. These rows
 were selected by reading the local suffix and checking its longer spelling
 against the village name. Each must still have the same village ID and
-spelling in all five annual maps. A village name alone is insufficient.
+spelling in all eight dated maps, including both 2020 observations. A village name alone is insufficient.
 
 Reproduce with the [LGD register](https://github.com/in-rolls/lgd/blob/e1042d9261256ed8d217b8c12dc76b4a35d1b6ed/data/release/lgd_gram_panchayats.parquet)
-and the [village panel](https://github.com/in-rolls/village_gp_panel/tree/13b5464910a76ba7ecd083081b0e3582de93ca44).
+and the [village panel](https://github.com/in-rolls/village_gp_panel/tree/d218f7b66500435d002faadd8322723080ef6154).
 The panel Parquet SHA-256 is
-`1768b2af9dc96fd4eb97994cae106202062bdea88cd1a3ecac55bfec0206cbd1`.
+`6d56dc03cbe3094ead40054a1f1ce4a727aba2aa99c05ff769e676d7fcb0baee`.
 
 ```sh
 mkdir -p dist
 git -C ../lgd show e1042d9261256ed8d217b8c12dc76b4a35d1b6ed:data/release/lgd_gram_panchayats.parquet > dist/lgd.parquet
 PYTHONPATH=src python -m local_elections.common.council_qualifiers dist/lgd.parquet dist
 PYTHONPATH=src python -m local_elections.tools.expand_council_qualifiers \
-    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_panel.parquet --register dist/lgd.parquet
+    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_memberships.parquet --register dist/lgd.parquet
 cmp dist/qualifier_expansions.csv docs/qualifier_expansions.csv
 cmp dist/qualifier_villages.csv docs/qualifier_villages.csv
 ```

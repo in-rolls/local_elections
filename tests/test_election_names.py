@@ -157,8 +157,7 @@ def test_direction_order_keeps_stem_and_direction():
     assert direction_parts("North Delhi", words)[:2] == ("delhi", "north")
     assert direction_parts("South A. Kodur", words)[0] == "a. kodur"
     assert (
-        direction_parts("मरर उत्तर", words)[:2]
-        == direction_parts("उत्तर मरर", words)[:2]
+        direction_parts("मरर उत्तर", words)[:2] == direction_parts("उत्तर मरर", words)[:2]
     )
     for name in [
         "Delhi (S)",

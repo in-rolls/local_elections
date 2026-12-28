@@ -7,9 +7,20 @@ from pathlib import Path
 import pandas as pd
 
 from local_elections.common.council_qualifiers import name_table, parse_qualifiers
+from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
 RULES = ROOT / "docs/council_qualifiers.csv"
+REVIEW_DATES = {
+    "2020-04-17",
+    "2020-11-28",
+    "2021-01-11",
+    "2022-02-05",
+    "2023-02-28",
+    "2024-01-31",
+    "2025-01-31",
+    "2026-12-08",
+}
 
 
 def _stem(series):
@@ -104,8 +115,7 @@ def expand(inventory, rules, panel, reviewed):
             or not source.loc[match, "status"].eq("village_lead").all()
             or set(proof.village_code) != {row.village_code}
             or set(proof.long_form.str.casefold()) != {row.long_form.casefold()}
-            or set(proof.snapshot_date.str[:4])
-            != {str(year) for year in range(2022, 2027)}
+            or set(proof.snapshot_date) != REVIEW_DATES
         ):
             raise ValueError(f"Review changed evidence for {row.lgd_gp_code}")
         source.loc[match, "expansion"] = row.long_form
@@ -128,6 +138,7 @@ def expand(inventory, rules, panel, reviewed):
     return source[fields], receipts
 
 
+@command("transform", artifact="council_qualifiers")
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("inventory", type=Path)
