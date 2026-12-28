@@ -26,12 +26,12 @@ def test_national_paths():
 def test_state_contract(tmp_path):
     path = tmp_path / "2017/gp_head_results.parquet"
     path.parent.mkdir()
-    fields = dict(
-        state=["Maharashtra"],
-        body_type=["gram_panchayat"],
-        tier=["gp_head"],
-        record_type=["result"],
-    )
+    fields = {
+        "state": ["Maharashtra"],
+        "body_type": ["gram_panchayat"],
+        "tier": ["gp_head"],
+        "record_type": ["result"],
+    }
     pq.write_table(pa.table(dict(year=[2017], **fields)), path)
     record = {
         "state": "Maharashtra",
@@ -121,6 +121,7 @@ def test_published_catalog():
             check_entry(row | {"path": row["path"].removeprefix(prefix)})
             tables[state] += 1
             records[state] += int(row["n_rows"])
-    assert pins and len(pins) == len(tables)
+    assert pins
+    assert len(pins) == len(tables)
     assert tables == {p["state"]: int(p["tables"]) for p in pins}
     assert records == {p["state"]: int(p["records"]) for p in pins}
