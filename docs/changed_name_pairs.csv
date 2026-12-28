@@ -1,0 +1,461 @@
+state,left_id,right_id,source,left_before,right_before,left_after,right_after,left_section_key,right_section_key,collision,used_other_endpoint,year,right_year,before,after
+Bihar,18c3965530a5,ec4b58e82137,election,मझौल 1,11 - Manjhaul 01,मझौल One,11 - Manjhaul One,1,11|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,801b2fa2a3ab,da3dfaac404b,election,मझौल 2,12 - manjhaul 02,मझौल Two,12 - manjhaul Two,2,12|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,faa16a7bbf96,d200c4da1ffc,election,मझौल 3,13 - manjhaul 03,मझौल Three,13 - manjhaul Three,3,13|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,3939b5f83379,a562e2255114,election,मझौल 4,14 - Manjhaul 04,मझौल Four,14 - Manjhaul Four,4,14|4,False,False,2011,2016,number_conflict,number_conflict
+Bihar,71b84e2365d1,b548533531ee,election,गोविन् दपुर 1,02 - GOVINDPUR 01,गोविन् दपुर One,02 - GOVINDPUR One,1,2|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,302151b6a80e,615b945b1155,election,गोविन् दपुर 2,03 - GOVINDPUR 02,गोविन् दपुर Two,03 - GOVINDPUR Two,2,3|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,9a8997ce106a,fb790f26e06c,election,समसा 1,07 - SAMSA 01,समसा One,07 - SAMSA One,1,7|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,62b7c2529682,e4b1da341cf7,election,समसा 2,08 - SAMSA 02,समसा Two,08 - SAMSA Two,2,8|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,ec83531b2806,8efc0c344cdd,election,चमथा 1,05 - chamtha 01,चमथा One,05 - chamtha One,1,5|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,5e8b28972584,3b57324b067d,election,चमथा 2,06 - chamtha -02,चमथा Two,06 - chamtha Two,2,6|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,1aad601ded05,a1f3473573b4,election,चमथा 3,07 - chamtha-03,चमथा Three,07 - chamtha Three,3,7|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,e0c5d5d083a1,019dfa82dcef,election,रानी 1,10 - Rani -01,रानी One,10 - Rani One,1,10|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,afebe9b53976,1723400f2cb5,election,रानी 2,11 - Rani-02,रानी Two,11 - Rani Two,2,11|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,038f22541eae,b35cd58fde42,election,रानी 3,12 - RANI -03,रानी Three,12 - RANI Three,3,12|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,0b08e734cec9,f6f93df2edc4,election,गौरा 2,04 - gaura-2,गौरा Two,04 - gaura Two,2,4|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,99ed11706c1e,520f1b66e510,election,गौरा 1,05 - gaura-1,गौरा One,05 - gaura One,1,5|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,0be4d6a1fc40,8be188554fa5,election,फुलवरिया 3,10 - phulwariya-3,फुलवरिया Three,10 - phulwariya Three,3,10|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,a5fd5110e7b1,bc9790b70097,election,बरौनी 3,11 - barauni-3,बरौनी Three,11 - barauni Three,3,11|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,cf5b2615b6b8,844078723fbd,election,बरौनी 1,12 - barauni-1,बरौनी One,12 - barauni One,1,12|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,05cfa14ecc51,69e8ae74093c,election,फुलबरिया 1,15 - phulwariya-1,फुलबरिया One,15 - phulwariya One,1,15|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,f2fde975eef1,cd2a484bcf42,election,फुलवरिया 2,16 - phulwariya-2,फुलवरिया Two,16 - phulwariya Two,2,16|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,ae94002de2d8,5d15aeccab50,election,शोकहरा 1,17 - shokhara-1,शोकहरा One,17 - shokhara One,1,17|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,fcdb56ab1237,c1df363a2c9f,election,सिमरिया 1,07 - simriya 1,सिमरिया One,07 - simriya One,1,7|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,d87f5e1a53b2,54250c13d0d0,election,सिमरिया 2,08 - simriya 2,सिमरिया Two,08 - simriya Two,2,8|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,fd7cb2b09bcf,75b8b7657c17,election,बीरपुर पूवी 4,05 - birpur purvi,बीरपुर पूवी Four,05 - birpur purvi,4,5,False,False,2011,2016,number_conflict,number_conflict
+Bihar,b0c072b2aabc,7580ef5c674a,election,पर्रा 8,06 - parra,पर्रा Eight,06 - parra,8,6,False,False,2011,2016,number_conflict,number_conflict
+Bihar,fc98e57b008e,cbe7071e7bdc,election,गेन् हरपुर 6,08 - genharpur,गेन् हरपुर Six,08 - genharpur,6,8,False,False,2011,2016,number_conflict,number_conflict
+Bihar,55030ef0fb75,d43890583736,election,रामदीरी 1,01 - RAMDIRI-1,रामदीरी One,01 - RAMDIRI One,1,1|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,ea7fbc315013,8d982efc16ec,election,रामदीरी 4,02 - RAMDIRI-4,रामदीरी Four,02 - RAMDIRI Four,4,2|4,False,False,2011,2016,number_conflict,number_conflict
+Bihar,9bc0dbb37778,208f2ace3477,election,रामदीरी 3,03 - RAMDIRI-3,रामदीरी Three,03 - RAMDIRI Three,3,3|3,False,False,2011,2016,number_conflict,number_conflict
+Bihar,3d94cfc7e417,83463a0b7f4d,election,रामदीरी 2,04 - RAMDIRI-2,रामदीरी Two,04 - RAMDIRI Two,2,4|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,79682bda6f70,05b757efa9ee,election,मटिहानी 2,07 - MATIHANI-2,मटिहानी Two,07 - MATIHANI Two,2,7|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,acead4d20cd0,b584258600ce,election,मटिहानी 1,08 - MATIHNI-1,मटिहानी One,08 - MATIHNI One,1,8|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,6b7e49c22908,a447e11c8ce8,election,बलहपुर 2,15 - BALAHAPUR-2,बलहपुर Two,15 - BALAHAPUR Two,2,15|2,False,False,2011,2016,number_conflict,number_conflict
+Bihar,01dcc383286f,5277caa7bd3b,election,बलहपुर 1,16 - BALAHAPUR-1,बलहपुर One,16 - BALAHAPUR One,1,16|1,False,False,2011,2016,number_conflict,number_conflict
+Bihar,236b9c977d01,a5a6f0573d5c,election,25 - MAHARAJGANJ-2,महाराजगंज-2,25 - MAHARAJGANJ Two,महाराजगंज Two,25|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,98a10a1179ea,797d4785d88b,election,02 - Sahugadh 1,साहुगढ -1,02 - Sahugadh One,साहुगढ One,2|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,ce1ae23960f9,1a542b9a0af9,election,03 - Sahugadh 2,साहुगढ -2,03 - Sahugadh Two,साहुगढ Two,3|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,39c740172f71,8ae5be962d8e,election,16 - KUNDAL 01,कुण्‍डल - 1,16 - KUNDAL One,कुण्‍डल One,16|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,607666b1a88c,9424a5443e8f,election,17 - KUNDAL 02,कुण्‍डल- 2,17 - KUNDAL Two,कुण्‍डल Two,17|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,da3dfaac404b,5135abc4bbf6,election,12 - manjhaul 02,मंझौल-2,12 - manjhaul Two,मंझौल Two,12|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,d200c4da1ffc,882cfa58c2ea,election,13 - manjhaul 03,मंझौल-3,13 - manjhaul Three,मंझौल Three,13|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,b548533531ee,c64fba6084e0,election,02 - GOVINDPUR 01,गोविन्दपुर - 1,02 - GOVINDPUR One,गोविन्दपुर One,2|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,615b945b1155,71c4e2ebd4d6,election,03 - GOVINDPUR 02,गोविन्दपुर - 2,03 - GOVINDPUR Two,गोविन्दपुर Two,3|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,fb790f26e06c,c0c58ed8edf9,election,07 - SAMSA 01,समसा - 1,07 - SAMSA One,समसा One,7|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,e4b1da341cf7,aed0e54e0b12,election,08 - SAMSA 02,समसा - 2,08 - SAMSA Two,समसा Two,8|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,7092a141d3cc,d727dde6c541,election,04 - GOVINDPUR-03,गोविन्दपुर-3,04 - GOVINDPUR Three,गोविन्दपुर Three,4|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,8efc0c344cdd,269ff4589ab8,election,05 - chamtha 01,चमथा -1,05 - chamtha One,चमथा One,5|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,3b57324b067d,e2f835f28849,election,06 - chamtha -02,चमथा - 2,06 - chamtha Two,चमथा Two,6|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,a1f3473573b4,a0769fbda5c3,election,07 - chamtha-03,चमथा - 3,07 - chamtha Three,चमथा Three,7|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,019dfa82dcef,3e86336ba1f4,election,10 - Rani -01,रानी - 1,10 - Rani One,रानी One,10|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,1723400f2cb5,59f72083f72d,election,11 - Rani-02,रानी - 2,11 - Rani Two,रानी Two,11|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,b35cd58fde42,80802b99ddca,election,12 - RANI -03,रानी - 3,12 - RANI Three,रानी Three,12|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,f6f93df2edc4,e4dec9768e3a,election,04 - gaura-2,गौरा  - 2,04 - gaura Two,गौरा Two,4|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,520f1b66e510,7290755edebb,election,05 - gaura-1,गौरा  - 1,05 - gaura One,गौरा One,5|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,bc9790b70097,b01aba51d32b,election,11 - barauni-3,बरौनी - 3,11 - barauni Three,बरौनी Three,11|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,c1df363a2c9f,adfc173552c4,election,07 - simriya 1,सिमरिया - 1,07 - simriya One,सिमरिया One,7|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,54250c13d0d0,5d00f56c879f,election,08 - simriya 2,सिमरीया - 2,08 - simriya Two,सिमरीया Two,8|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,208f2ace3477,da4bb1153bc1,election,03 - RAMDIRI-3,रामदीरी-3,03 - RAMDIRI Three,रामदीरी Three,3|3,3,False,False,2016,2021,number_conflict,number_conflict
+Bihar,83463a0b7f4d,4f3939a20888,election,04 - RAMDIRI-2,रामदीरी-2,04 - RAMDIRI Two,रामदीरी Two,4|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,05b757efa9ee,51d1bf87b4c7,election,07 - MATIHANI-2,मटिहानी-2,07 - MATIHANI Two,मटिहानी Two,7|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,a447e11c8ce8,3904eaba9a6e,election,15 - BALAHAPUR-2,बलहपुर-2,15 - BALAHAPUR Two,बलहपुर Two,15|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,1022e885e3fc,42593f519908,election,02 - SALAHA SAUDPUR BARARI-2,सलहा सैदपुर बरारी -2,02 - SALAHA SAUDPUR BARARI Two,सलहा सैदपुर बरारी Two,2|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,837c16b264d6,9e3ddbeb0c1f,election,03 - SALAH SAUDPUR BARARI-1,सलहा सैदपुर बरारी-1,03 - SALAH SAUDPUR BARARI One,सलहा सैदपुर बरारी One,3|1,1,False,False,2016,2021,number_conflict,number_conflict
+Bihar,bf1e218c10c5,3a9bc8ec320b,election,12 - Dariyapur-2,दरियापुर-2,12 - Dariyapur Two,दरियापुर Two,12|2,2,False,False,2016,2021,number_conflict,number_conflict
+Bihar,d370697bbb1f,a18d87c486d9,election,17 - BHALUHA 2,भलुआ-2,17 - BHALUHA Two,भलुआ Two,17|2,2,False,False,2016,2021,number_conflict,number_conflict
+Haryana,68f55f23a2ae,af89273e5e6c,election,DHANANA-1,Dhanana I,DHANANA One,Dhanana One,1,1,False,False,2000,2005,one_sided_number,same
+Haryana,bcfaffcebe7e,6dc0c5b258de,election,KUSHLIPUR,Kushlipur No.1,KUSHLIPUR,Kushlipur No One,,1,False,False,2000,2005,one_sided_number,one_sided_number
+Haryana,e7d9f98f7283,e495177f35a6,election,MOHAMMADPUR ROHI,Mahmadpur Rohi-1,MOHAMMADPUR ROHI,Mahmadpur Rohi One,,1,False,False,2000,2005,one_sided_number,one_sided_number
+Haryana,7996af61ffb4,1062ccb89bce,election,JHINVREHRI -1,Jhivarheri-I,JHINVREHRI One,Jhivarheri One,1,1,False,False,2000,2005,one_sided_number,other
+Haryana,217bc6c7f372,bbb15795a4e2,election,JHINVERHERHI - 2,Jhivarheri-II,JHINVERHERHI Two,Jhivarheri Two,2,2,False,False,2000,2005,one_sided_number,other
+Haryana,b4c45cb00b17,fdcd043bad6e,election,SHAHPUR -1,Shahpur - I,SHAHPUR One,Shahpur - I,1,,False,False,2000,2005,one_sided_number,one_sided_number
+Haryana,3d89b2e847bb,30c8e3f7d41c,election,JALALPUR-II,JALLPUR II,JALALPUR Two,JALLPUR II,2,,False,False,2000,2005,one_edit,one_sided_number
+Haryana,094eb95455af,c529a6eddd93,election,JALALPUR-I,JALAPUR - I,JALALPUR One,JALAPUR - I,1,,False,False,2000,2005,one_edit,one_sided_number
+Haryana,dd3c6b1bd86a,a0be5d47b4ed,election,CHOKI NO-2,Choki No 2,CHOKI NO Two,Choki No Two,2,2,False,False,2000,2005,same,same
+Haryana,047864cae2fe,32ffd799894d,election,CHOKI NO-1,Choki No 1,CHOKI NO One,Choki No One,1,1,False,False,2000,2005,same,same
+Haryana,790774e75441,0078f55eafe5,election,SAHUWALA-1,Sahuwala-1,SAHUWALA One,Sahuwala One,1,1,False,False,2000,2005,same,same
+Haryana,942b92565476,ccaa3c5a0cf5,election,BARUWALI-1,Baruwali Ist,BARUWALI One,Baruwali Ist,1,,False,False,2000,2005,one_sided_number,one_sided_number
+Haryana,15cf76da481d,b725aa55ff47,election,JUAN-1,Juan-1,JUAN One,Juan One,1,1,False,False,2000,2005,same,same
+Haryana,6285899665d0,79ed6940bf80,election,JUAN-2,Juan-2,JUAN Two,Juan Two,2,2,False,False,2000,2005,same,same
+Haryana,7c147b4f6eb0,9bea14465bd6,election,MANAKPUR - 1,Manakpur-I,MANAKPUR One,Manakpur One,1,1,False,False,2000,2005,one_sided_number,same
+Haryana,56dfe3ab90fd,9875e3015531,election,MANAK PUR-2,Manakpur -Ii,MANAK PUR Two,Manakpur Two,2,2,False,False,2000,2005,one_sided_number,other
+Haryana,bec540cf6428,f34f42dda839,election,KARERA KHURD-I,Karhera Khurd-1,KARERA KHURD One,Karhera Khurd One,1,1,False,False,2000,2005,one_sided_number,one_edit
+Haryana,6a7ca287fddf,7d61bc25367b,election,KARERA KHURD-II,Karhera Khurd-Ii,KARERA KHURD Two,Karhera Khurd Two,2,2,False,False,2000,2005,one_edit,one_edit
+Haryana,304c9b17d1ad,1767691b6dba,election,Rahroda Kl.,Rahroda Kalan,Rahroda Kalan,Rahroda Kalan,,,False,True,2005,2010,other,same
+Haryana,af89273e5e6c,f5a6936133b8,election,Dhanana I,Dhanana I,Dhanana One,Dhanana One,1,1,False,False,2005,2010,same,same
+Haryana,e38969f10536,8f8563bbff87,election,Dhanana-II,Dhanana ii,Dhanana Two,Dhanana Two,2,2,False,False,2005,2010,same,same
+Haryana,be575143808a,91edd3748946,election,Dhanana-III,Dhanana III,Dhanana Three,Dhanana Three,3,3,False,False,2005,2010,same,same
+Haryana,ffd5bf995e33,4debaa35f331,election,Bamla,Bamla I,Bamla,Bamla One,,1,False,False,2005,2010,marker_review,one_sided_number
+Haryana,33a0e800feda,42f5d4fc9cd8,election,Bamla II,Bamla ii,Bamla II,Bamla Two,,2,False,False,2005,2010,same,asymmetric_expansion
+Haryana,ec487a34bfd4,ac484f578e88,election,Kairu (K),Kairu-I,Kairu (K),Kairu One,,1,False,False,2005,2010,marker_review,one_sided_number
+Haryana,3b75f5b9181c,aa9b8d8100be,election,Kairu (Kh),Kairu-Ii,Kairu (Kh),Kairu Two,,2,False,False,2005,2010,marker_review,one_sided_number
+Haryana,6dc0c5b258de,d263a916919c,election,Kushlipur No.1,Kushlipur,Kushlipur No One,Kushlipur,1,,False,False,2005,2010,one_sided_number,one_sided_number
+Haryana,0d4cee5b3965,e326ee9daac0,election,Kushlipur No.2,Kushlipur,Kushlipur No Two,Kushlipur,2,,False,False,2005,2010,one_sided_number,one_sided_number
+Haryana,e495177f35a6,df1ab123364e,election,Mahmadpur Rohi-1,MohmadPur Rohi I,Mahmadpur Rohi One,MohmadPur Rohi One,1,1,False,False,2005,2010,one_sided_number,one_edit
+Haryana,b55fc03e66c9,bd9424a0ab0a,election,Mahmadpur Rohi-II,MohmadPur Rohi II,Mahmadpur Rohi Two,MohmadPur Rohi Two,2,2,False,False,2005,2010,one_edit,one_edit
+Haryana,1062ccb89bce,d7908ef734e5,election,Jhivarheri-I,Jhinwheri-1,Jhivarheri One,Jhinwheri One,1,1,False,False,2005,2010,one_sided_number,other
+Haryana,bbb15795a4e2,74339e9b68a8,election,Jhivarheri-II,Jhinwheri-2,Jhivarheri Two,Jhinwheri Two,2,2,False,False,2005,2010,one_sided_number,other
+Haryana,c529a6eddd93,c6c37e77a7dd,election,JALAPUR - I,Jallalpur-1,JALAPUR - I,Jallalpur One,,1,False,False,2005,2010,one_sided_number,one_sided_number
+Haryana,30c8e3f7d41c,eed3aad12ac7,election,JALLPUR II,Jallalpur-Ii,JALLPUR II,Jallalpur Two,,2,False,False,2005,2010,other,one_sided_number
+Haryana,32ffd799894d,cdfca189c0f8,election,Choki No 1,Choki No.1,Choki No One,Choki No One,1,1,False,False,2005,2010,same,same
+Haryana,a0be5d47b4ed,2fe7bcf53bc5,election,Choki No 2,Choki No.2,Choki No Two,Choki No Two,2,2,False,False,2005,2010,same,same
+Haryana,0078f55eafe5,cbbd21f58a06,election,Sahuwala-1,Sahuwala I,Sahuwala One,Sahuwala I,1,,False,False,2005,2010,one_sided_number,one_sided_number
+Haryana,a1f94c557de9,0052fce519b4,election,SISANA-I,Sisana,SISANA One,Sisana,1,,False,False,2005,2010,marker_review,one_sided_number
+Haryana,c9eb3cfa7744,3086a6274d62,election,SISANA-II,Sisana 2,SISANA Two,Sisana Two,2,2,False,False,2005,2010,one_sided_number,same
+Haryana,b725aa55ff47,95f5ecb197de,election,Juan-1,Juan 1,Juan One,Juan One,1,1,False,False,2005,2010,same,same
+Haryana,79ed6940bf80,f2272a77a904,election,Juan-2,Juan 2,Juan Two,Juan Two,2,2,False,False,2005,2010,same,same
+Haryana,9bea14465bd6,c69eea62aae9,election,Manakpur-I,Manakpur-1,Manakpur One,Manakpur One,1,1,False,False,2005,2010,one_sided_number,same
+Haryana,f34f42dda839,747abae8db6b,election,Karhera Khurd-1,Karera Khurd-I,Karhera Khurd One,Karera Khurd One,1,1,False,False,2005,2010,one_sided_number,one_edit
+Haryana,7d61bc25367b,c8b4c2ff818b,election,Karhera Khurd-Ii,Karera Khurd- Ii,Karhera Khurd Two,Karera Khurd Two,2,2,False,False,2005,2010,one_edit,one_edit
+Haryana,f5a6936133b8,bd3dd1e35c57,election,Dhanana I,Dhanana -I,Dhanana One,Dhanana One,1,1,False,False,2010,2016,same,same
+Haryana,8f8563bbff87,9d7e75c9ce40,election,Dhanana ii,Dhanana -II,Dhanana Two,Dhanana Two,2,2,False,False,2010,2016,same,same
+Haryana,91edd3748946,b41d364784af,election,Dhanana III,Dhanana -III,Dhanana Three,Dhanana Three,3,3,False,False,2010,2016,same,same
+Haryana,4debaa35f331,fab7595c8d82,election,Bamla I,Bamla - I,Bamla One,Bamla One,1,1,False,False,2010,2016,same,same
+Haryana,42f5d4fc9cd8,197c5bc0ab49,election,Bamla ii,Bamla -II,Bamla Two,Bamla Two,2,2,False,False,2010,2016,same,same
+Haryana,aa9b8d8100be,6ef491403bc1,election,Kairu-Ii,Kairu-2,Kairu Two,Kairu Two,2,2,False,False,2010,2016,one_sided_number,same
+Haryana,df1ab123364e,cbcb46163d34,election,MohmadPur Rohi I,Mohmadpur Rohi-1,MohmadPur Rohi One,Mohmadpur Rohi One,1,1,False,False,2010,2016,one_sided_number,same
+Haryana,bd9424a0ab0a,385bf5e17e90,election,MohmadPur Rohi II,Mohmmadpur Rohi 2,MohmadPur Rohi Two,Mohmmadpur Rohi Two,2,2,False,False,2010,2016,one_sided_number,one_edit
+Haryana,d7908ef734e5,c96bfe724d04,election,Jhinwheri-1,Jhinvrehri-1,Jhinwheri One,Jhinvrehri One,1,1,False,False,2010,2016,other,other
+Haryana,311c1eab63ff,e6232da24bf4,election,Shahpur-I,Shahpur-1,Shahpur-I,Shahpur One,,1,False,False,2010,2016,one_sided_number,one_sided_number
+Haryana,c6c37e77a7dd,34e7fdd417ed,election,Jallalpur-1,Jalalpur-1,Jallalpur One,Jalalpur One,1,1,False,False,2010,2016,one_edit,one_edit
+Haryana,eed3aad12ac7,376c8afc4783,election,Jallalpur-Ii,Jalajpur-2,Jallalpur Two,Jalajpur Two,2,2,False,False,2010,2016,one_sided_number,other
+Haryana,2fe7bcf53bc5,5e05825411fa,election,Choki No.2,Choki No.2,Choki No Two,Choki No Two,2,2,False,False,2010,2016,same,same
+Haryana,b4a2a74f17da,6f64eb16a025,election,Bhakli,Bhakli-1,Bhakli,Bhakli One,,1,False,False,2010,2016,one_sided_number,one_sided_number
+Haryana,0052fce519b4,5e87825e4df1,election,Sisana,Sisana-1,Sisana,Sisana One,,1,False,False,2010,2016,one_sided_number,one_sided_number
+Haryana,3086a6274d62,26df0badee1e,election,Sisana 2,Sisana-2,Sisana Two,Sisana Two,2,2,False,False,2010,2016,same,same
+Haryana,95f5ecb197de,063eeeb72bf2,election,Juan 1,Juan-1,Juan One,Juan One,1,1,False,False,2010,2016,same,same
+Haryana,f2272a77a904,2d7e557757c3,election,Juan 2,Juan-2,Juan Two,Juan Two,2,2,False,False,2010,2016,same,same
+Haryana,c69eea62aae9,8c4b02c50a59,election,Manakpur-1,Manak Pur-I,Manakpur One,Manak Pur-I,1,,False,False,2010,2016,one_sided_number,one_sided_number
+Haryana,747abae8db6b,a8c4ac667177,election,Karera Khurd-I,Karera Khurd-1,Karera Khurd One,Karera Khurd One,1,1,False,False,2010,2016,one_sided_number,same
+Haryana,c8b4c2ff818b,173cade736f6,election,Karera Khurd- Ii,Karera Khurd-2,Karera Khurd Two,Karera Khurd Two,2,2,False,False,2010,2016,one_sided_number,same
+Haryana,99d822959eea,ab7fbc3b8efd,election,Jamalpur II,Jamalpur-2,Jamalpur II,Jamalpur Two,,2,False,False,2016,2022,one_sided_number,one_sided_number
+Haryana,bd3dd1e35c57,989843721cb4,election,Dhanana -I,Dhanana-I,Dhanana One,Dhanana One,1,1,False,False,2016,2022,same,same
+Haryana,9d7e75c9ce40,4710f73786d6,election,Dhanana -II,Dhanana-II,Dhanana Two,Dhanana Two,2,2,False,False,2016,2022,same,same
+Haryana,b41d364784af,80c800e80b93,election,Dhanana -III,Dhanana-III,Dhanana Three,Dhanana Three,3,3,False,False,2016,2022,same,same
+Haryana,fab7595c8d82,8c99b886d255,election,Bamla - I,Bamla-I,Bamla One,Bamla One,1,1,False,False,2016,2022,same,same
+Haryana,197c5bc0ab49,543974a55d18,election,Bamla -II,Bamla-II,Bamla Two,Bamla Two,2,2,False,False,2016,2022,same,same
+Haryana,6ef491403bc1,90bafb4d4fdf,election,Kairu-2,Kairu-2,Kairu Two,Kairu Two,2,2,False,False,2016,2022,same,same
+Haryana,0a0359171e0f,fa5b1d5d5f80,election,Bighar I,Bighar I,Bighar One,Bighar One,1,1,False,False,2016,2022,same,same
+Haryana,74407e871ac3,ca38c6f68ebf,election,Bighar II,Bighar Ii,Bighar Two,Bighar Two,2,2,False,False,2016,2022,same,same
+Haryana,385bf5e17e90,fe28414dc9a0,election,Mohmmadpur Rohi 2,Mohammadpur Rohi 2,Mohmmadpur Rohi Two,Mohammadpur Rohi Two,2,2,False,False,2016,2022,one_edit,one_edit
+Haryana,cbcb46163d34,80eb62c77055,election,Mohmadpur Rohi-1,Mohammadpur Rohi 1,Mohmadpur Rohi One,Mohammadpur Rohi One,1,1,False,False,2016,2022,other,other
+Haryana,c96bfe724d04,df24837deaaa,election,Jhinvrehri-1,Jhinwarheri,Jhinvrehri One,Jhinwarheri,1,,False,False,2016,2022,one_sided_number,one_sided_number
+Haryana,34e7fdd417ed,7045d959b23e,election,Jalalpur-1,Jalalpur-1,Jalalpur One,Jalalpur One,1,1,False,False,2016,2022,same,same
+Haryana,376c8afc4783,8cd67e2940c5,election,Jalajpur-2,Jalalpur-2,Jalajpur Two,Jalalpur Two,2,2,False,False,2016,2022,one_edit,one_edit
+Haryana,5e05825411fa,050aa53a93f8,election,Choki No.2,Chowki No.2,Choki No Two,Chowki No Two,2,2,False,False,2016,2022,one_edit,one_edit
+Haryana,6f64eb16a025,17dcd5a0834c,election,Bhakli-1,Bhakli,Bhakli One,Bhakli,1,,False,False,2016,2022,one_sided_number,one_sided_number
+Haryana,8b582efab1d7,80ff8665f6f5,election,Bhakli-2,Bhakali -II,Bhakli Two,Bhakali -II,2,,False,False,2016,2022,one_sided_number,one_sided_number
+Haryana,5e87825e4df1,6cafcc2994f1,election,Sisana-1,Sisana-1,Sisana One,Sisana One,1,1,False,False,2016,2022,same,same
+Haryana,26df0badee1e,1c462b98d0e9,election,Sisana-2,Sisana-2,Sisana Two,Sisana Two,2,2,False,False,2016,2022,same,same
+Haryana,063eeeb72bf2,66cff222a9ce,election,Juan-1,Juan-1,Juan One,Juan One,1,1,False,False,2016,2022,same,same
+Haryana,2d7e557757c3,f362395a5e0a,election,Juan-2,Juan-Ii,Juan Two,Juan Two,2,2,False,False,2016,2022,one_sided_number,same
+Haryana,8c4b02c50a59,24bebe286d8a,election,Manak Pur-I,Manakpur 1,Manak Pur-I,Manakpur One,,1,False,False,2016,2022,one_sided_number,one_sided_number
+Haryana,a8c4ac667177,5afd97c883c5,election,Karera Khurd-1,Karera Khurd-1,Karera Khurd One,Karera Khurd One,1,1,False,False,2016,2022,same,same
+Haryana,173cade736f6,686d9af870f0,election,Karera Khurd-2,Karera Khurd-2,Karera Khurd Two,Karera Khurd Two,2,2,False,False,2016,2022,same,same
+Jharkhand,477ea9328c41,456828ffec9c,election,जरका-1,जरका 1,जरका One,जरका One,1,1,True,False,2015,2022,same,expansion_collision
+Jharkhand,3cca04af801f,d58ae4881961,election,जरका-2,जरका 2,जरका Two,जरका Two,2,2,True,False,2015,2022,same,expansion_collision
+Jharkhand,818d96710935,d588cd3d8573,election,आसनबनी-1,आसनबनी-1,आसनबनी One,आसनबनी One,1,1,False,False,2015,2022,same,same
+Jharkhand,1adb9673973e,cb718ebaa906,election,आसनबनी-02,आसनबनी-02,आसनबनी Two,आसनबनी Two,2,2,False,False,2015,2022,same,same
+Jharkhand,4dc85a89d6a1,43eeb86fd098,election,महुबनी-1,महुबनी-1,महुबनी One,महुबनी One,1,1,False,False,2015,2022,same,same
+Jharkhand,dacca9848fdf,234ef30454fa,election,महुबनी-2,महुबनी-2,महुबनी Two,महुबनी Two,2,2,False,False,2015,2022,same,same
+Jharkhand,f5698c239f51,87cfbc2bddfc,election,महेशपुर-1,महेशपुर-1,महेशपुर One,महेशपुर One,1,1,False,False,2015,2022,same,same
+Jharkhand,9655fa860e23,11f6e62aa0bb,election,निचितपुर 1,निचितपुर 1,निचितपुर One,निचितपुर One,1,1,False,False,2015,2022,same,same
+Jharkhand,deddf86aacd4,17ede3e83202,election,निचितपुर 2,निचितपुर 2,निचितपुर Two,निचितपुर Two,2,2,False,False,2015,2022,same,same
+Jharkhand,72f874d262a5,8a13b10d7c2a,election,महेशपुर 2,महेशपुर 2,महेशपुर Two,महेशपुर Two,2,2,False,False,2015,2022,same,same
+Jharkhand,36c78e34e227,b4d6c0f5002e,election,तेतुलिया 1,तेतुलिया 1,तेतुलिया One,तेतुलिया One,1,1,False,False,2015,2022,same,same
+Jharkhand,7c41150fc2b0,644b8f283d13,election,तेतुलिया 2,तेतुलिया 2,तेतुलिया Two,तेतुलिया Two,2,2,False,False,2015,2022,same,same
+Jharkhand,67cdb92ec602,54579059a114,election,बदडीहा 2,बदडीहा-2,बदडीहा Two,बदडीहा Two,2,2,False,False,2015,2022,same,same
+Jharkhand,7794fe01cfce,b3783bbb5ac5,election,बरमसिया 1,बरमसिया-1,बरमसिया One,बरमसिया One,1,1,False,False,2015,2022,same,same
+Jharkhand,6bd8196b2b5b,877052fae12f,election,बरमसिया 2,बरमसिया-2,बरमसिया Two,बरमसिया Two,2,2,False,False,2015,2022,same,same
+Jharkhand,1457be5364b6,d2c610455229,election,लीलातरी-II,लीलातरी-II,लीलातरी Two,लीलातरी Two,2,2,False,False,2015,2022,same,same
+Jharkhand,0cb538d39600,82bf7b432a0f,election,लीलातरी-I,लीलातरी-I,लीलातरी One,लीलातरी One,1,1,False,False,2015,2022,same,same
+Jharkhand,3e4337bc25ba,82e585e68c35,election,चराई 2,चरांई 2,चराई Two,चरांई Two,2,2,False,False,2015,2022,other,other
+Jharkhand,96a8e34496bc,c59212d6c492,election,चराई 1,चराई -1,चराई One,चराई One,1,1,False,False,2015,2022,same,same
+Jharkhand,2b0680ec690f,d34368825db9,election,मंझौली 1,मंझौली 1,मंझौली One,मंझौली One,1,1,False,False,2015,2022,same,same
+Jharkhand,67bedbc0cb98,429a52595165,election,उदयपुरा-1,उदयपुरा-1,उदयपुरा One,उदयपुरा One,1,1,False,False,2015,2022,same,same
+Jharkhand,43302b5a417d,2222dcffdc03,election,मंझौली-2,मंझौली-2,मंझौली Two,मंझौली Two,2,2,False,False,2015,2022,same,same
+Jharkhand,3f145689a14e,d73b3f894758,election,उदयपुरा-2,उदयपुरा-2,उदयपुरा Two,उदयपुरा Two,2,2,False,False,2015,2022,same,same
+Rajasthan,d2d71422efdb,07a3d4432b76,election,DAULATPURA - I,DAULATPURA - I,DAULATPURA One,DAULATPURA One,1,1,False,False,2010,2015,same,same
+Rajasthan,b2c82852b0c3,332630e2f90d,election,DAULATPURA - II,DAULATPURA - II,DAULATPURA Two,DAULATPURA Two,2,2,False,False,2010,2015,same,same
+Tamil Nadu,a2511c39b94d,68156cf11eaf,election,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,146f3e7b4218,3844d2a7a8f4,election,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,a6efbcfdb44a,1c5918949c80,election,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2019,same,expansion_collision
+Tamil Nadu,5b0677e4f0e9,4f06b0bb97e3,election,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2019,same,expansion_collision
+Telangana,904344b9f243,ab2a8f09765d,election,Singavaram-2,Singavaram-2,Singavaram Two,Singavaram Two,2,2,False,False,2019,2025,same,same
+Telangana,d891658a41bf,7bc43989fdf5,election,Maramunagala-2,Maramunagala-2,Maramunagala Two,Maramunagala Two,2,2,False,False,2019,2025,same,same
+Uttarakhand,bb80049d1743,f2df757310af,election,नेवलगांव -2,113-नेवलगांव-2,नेवलगांव Two,113-नेवलगांव Two,2,113|2,False,False,2008,2014,number_conflict,number_conflict
+Uttarakhand,4ea58ea70448,278746223014,election,मनोरथपुर 1,11-मनोरथपुर नं० 1,मनोरथपुर One,11-मनोरथपुर नं० 1,1,11|0|1,False,False,2008,2014,number_conflict,number_conflict
+Uttarakhand,572173f5287b,ca4d357e37a6,election,धारी-1,13-धारी- २,धारी One,13-धारी Two,1,13|2,False,False,2008,2014,number_conflict,number_conflict
+Uttarakhand,f22eea9f12de,2013deccd1bc,election,धारी-2,82-धारी-१,धारी Two,82-धारी One,2,82|1,False,False,2008,2014,number_conflict,number_conflict
+Uttarakhand,e60cbb532d33,610364c550a1,election,सिमतोली-2,163-सिमतोली &1,सिमतोली Two,163-सिमतोली &1,2,163|1,False,False,2008,2014,number_conflict,number_conflict
+Uttarakhand,f2df757310af,a9deef4aaca9,election,113-नेवलगांव-2,मवलगांव,113-नेवलगांव Two,मवलगांव,113|2,,False,False,2014,2019,one_sided_number,one_sided_number
+Uttarakhand,e0e7537c89b9,bb1acb6bf19a,election,5-मझौला २,मझौला 2,5-मझौला Two,मझौला Two,5|2,2,False,False,2014,2019,number_conflict,number_conflict
+Uttarakhand,b8db1462b986,dd278eb121e4,election,9-कल्याणपुर २,कल्याणपुर 2,9-कल्याणपुर Two,कल्याणपुर Two,9|2,2,False,False,2014,2019,number_conflict,number_conflict
+Uttarakhand,24cca647c7dd,c8d57e342029,election,47-बडोली,बडोली 2,47-बडोली,बडोली Two,47,2,False,False,2014,2019,number_conflict,number_conflict
+Uttarakhand,c985b8e0f2e7,a9f646911763,election,5-मजेड़ातल्ला,मजेडा त0,5-मजेड़ातल्ला,मजेडा तल्ला,5,,False,False,2014,2019,number_conflict,one_sided_number
+Uttarakhand,a0ca5ce09dbe,b66e3420bd3e,election,66-किनाथ म०,किनाथ म0,66-किनाथ म०,किनाथ मल्ला,66|0,,False,False,2014,2019,number_conflict,one_sided_number
+Uttarakhand,fc21dadf2481,4a81b1d76e08,election,84-नलाई म०,नलाई म0,84-नलाई म०,नलाई मल्ली,84|0,,False,False,2014,2019,number_conflict,one_sided_number
+Uttarakhand,ebcee6c9caa6,9f5536c3648a,election,27-खनेता त०,खनेता त0,27-खनेता त०,खनेता तल्ला,27|0,,False,False,2014,2019,number_conflict,one_sided_number
+Uttarakhand,707f71c3f132,118d427c9f25,election,51-ग्वीन म०,ग्वीन म0,51-ग्वीन म०,ग्वीन मल्ला,51|0,,False,False,2014,2019,number_conflict,one_sided_number
+Uttarakhand,7592420f5918,5a6f7bf87bd2,election,97-सीली त०,सीली म0,97-सीली त०,सीली मल्ली,97|0,,False,False,2014,2019,number_conflict,one_sided_number
+Andhra Pradesh,430c6cb278b9,208268,lgd,Devarayapalli - Bil -Ii,Devarayapalli Bit-Ii,Devarayapalli - Bil -Ii,Devarayapalli Bit Two,,2,False,False,2020,2026,other,one_sided_number
+Andhra Pradesh,6938dea59a4d,296494,lgd,KUMBALNUR CAMP -1,Kumbalnur Camp-1,KUMBALNUR CAMP One,Kumbalnur Camp One,1,1,False,False,2020,2026,same,same
+Andhra Pradesh,afd36ebad498,198755,lgd,Madhavaram 1,Madhavaram -I,Madhavaram One,Madhavaram One,1,1,False,False,2020,2026,one_sided_number,same
+Andhra Pradesh,e2070e6b9384,208280,lgd,Devarayapalli - Bit -l,Devarayapalli Bit-1,Devarayapalli - Bit -l,Devarayapalli Bit One,,1,False,False,2020,2026,one_sided_number,one_sided_number
+Bihar,334f2ad7e65b,94382,lgd,मंझौल-1,मंझौल -१,मंझौल One,मंझौल One,1,1,False,False,2001,2026,same,same
+Bihar,343443135084,244960,lgd,गोबिन्दपुर-1,गोविन्दपुर-१,गोबिन्दपुर One,गोविन्दपुर One,1,1,False,False,2001,2026,one_edit,one_edit
+Bihar,6765d41975c4,94427,lgd,समसा-1,समसा-१,समसा One,समसा One,1,1,False,False,2001,2026,same,same
+Bihar,6daa9e87a3c7,94314,lgd,सिमरिया-1,सिमरिया-१,सिमरिया One,सिमरिया One,1,1,False,False,2001,2026,same,same
+Bihar,a88f23ffa50f,94472,lgd,सलहा सैदपुर बरारी 1,सैदपुर सलहा बरारी-१,सलहा सैदपुर बरारी One,सैदपुर सलहा बरारी One,1,1,False,False,2001,2026,other,other
+Bihar,b024009b4c3d,100409,lgd,कुण्डल -1,कुंडल-I,कुण्डल One,कुंडल-I,1,,False,False,2001,2026,one_sided_number,one_sided_number
+Bihar,ba2b019bf6a8,94381,lgd,मंझौल-4,मंझौल -४,मंझौल Four,मंझौल Four,4,4,False,False,2001,2026,same,same
+Bihar,002251277fd0,95687,lgd,दरियापुर (9),दरियापुर,दरियापुर Nine,दरियापुर,9,,False,False,2001,2026,one_sided_number,one_sided_number
+Bihar,b4b79d2cb77b,94472,lgd,सलहा सैदपुर बरारी 2,सैदपुर सलहा बरारी-१,सलहा सैदपुर बरारी Two,सैदपुर सलहा बरारी One,2,1,False,False,2001,2026,number_conflict,number_conflict
+Bihar,4708c116f4c2,95487,lgd,भलुआ-1,भलुआ-I,भलुआ One,भलुआ-I,1,,False,False,2006,2026,one_sided_number,one_sided_number
+Bihar,8b62127787df,94430,lgd,बलहपुर-1,बलह्पुर-१,बलहपुर One,बलह्पुर One,1,1,False,False,2006,2026,one_edit,one_edit
+Bihar,bdaa7eaa8c30,100409,lgd,कुण्डल 1,कुंडल-I,कुण्डल One,कुंडल-I,1,,False,False,2006,2026,one_sided_number,one_sided_number
+Bihar,df1f0d4daa8d,97558,lgd,करहरिया पू0,करहरिया (दक्षिण),करहरिया पूर्वी,करहरिया (दक्षिण),,,True,False,2006,2026,one_sided_number,expansion_collision
+Bihar,f51393d024ab,99539,lgd,महाराजगंज 1,महाराज गंज,महाराजगंज One,महाराज गंज,1,,False,False,2006,2026,one_sided_number,one_sided_number
+Bihar,fbee93faf93f,94314,lgd,सिमरिया-1,सिमरिया-१,सिमरिया One,सिमरिया One,1,1,False,False,2006,2026,same,same
+Bihar,5912c6e2c597,97591,lgd,दरियापुर-1,दरियापुर.1,दरियापुर One,दरियापुर One,1,1,False,False,2006,2026,same,same
+Bihar,01dcc383286f,94430,lgd,बलहपुर 1,बलह्पुर-१,बलहपुर One,बलह्पुर One,1,1,False,False,2011,2026,one_edit,one_edit
+Bihar,038f22541eae,94257,lgd,रानी 3,रानी-१,रानी Three,रानी One,3,1,False,False,2011,2026,number_conflict,number_conflict
+Bihar,1aad601ded05,94248,lgd,चमथा 3,चमथा-१,चमथा Three,चमथा One,3,1,False,False,2011,2026,number_conflict,number_conflict
+Bihar,71b84e2365d1,244960,lgd,गोविन् दपुर 1,गोविन्दपुर-१,गोविन् दपुर One,गोविन्दपुर One,1,1,False,False,2011,2026,other,other
+Bihar,9231ee099244,95487,lgd,भलुआ-1,भलुआ-I,भलुआ One,भलुआ-I,1,,False,False,2011,2026,one_sided_number,one_sided_number
+Bihar,99ed11706c1e,94484,lgd,गौरा 1,गौड़ा-1,गौरा One,गौड़ा One,1,1,False,False,2011,2026,other,other
+Bihar,9bc0dbb37778,94439,lgd,रामदीरी 3,रामदीरी-१,रामदीरी Three,रामदीरी One,3,1,False,False,2011,2026,number_conflict,number_conflict
+Bihar,a5fd5110e7b1,94477,lgd,बरौनी 3,बरौनी-१,बरौनी Three,बरौनी One,3,1,False,False,2011,2026,number_conflict,number_conflict
+Bihar,acead4d20cd0,94436,lgd,मटिहानी 1,मटिहानी-१,मटिहानी One,मटिहानी One,1,1,False,False,2011,2026,same,same
+Bihar,b0c072b2aabc,94373,lgd,पर्रा 8,पर्रा,पर्रा Eight,पर्रा,8,,False,False,2011,2026,one_sided_number,one_sided_number
+Bihar,fc98e57b008e,94370,lgd,गेन् हरपुर 6,गेन्हरपुर,गेन् हरपुर Six,गेन्हरपुर,6,,False,False,2011,2026,one_sided_number,one_sided_number
+Bihar,fcdb56ab1237,94314,lgd,सिमरिया 1,सिमरिया-१,सिमरिया One,सिमरिया One,1,1,False,False,2011,2026,same,same
+Bihar,9a8997ce106a,94454,lgd,समसा 1,समसा,समसा One,समसा,1,,False,False,2011,2026,one_sided_number,one_sided_number
+Bihar,cf5b2615b6b8,94477,lgd,बरौनी 1,बरौनी-१,बरौनी One,बरौनी One,1,1,False,False,2011,2026,same,same
+Bihar,05b757efa9ee,94436,lgd,07 - MATIHANI-2,Matihani - I,07 - MATIHANI Two,Matihani One,7|2,1,False,False,2016,2026,one_sided_number,number_conflict
+Bihar,2a5f1f9c7f4e,94430,lgd,बलहपुर-1,बलह्पुर-१,बलहपुर One,बलह्पुर One,1,1,False,False,2021,2026,one_edit,one_edit
+Bihar,2d13a195aa99,94477,lgd,बरौनी-1,बरौनी-१,बरौनी One,बरौनी One,1,1,False,False,2021,2026,same,same
+Bihar,8ae5be962d8e,100409,lgd,कुण्‍डल - 1,कुंडल-I,कुण्‍डल One,कुंडल-I,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Bihar,9e3ddbeb0c1f,94472,lgd,सलहा सैदपुर बरारी-1,सैदपुर सलहा बरारी-१,सलहा सैदपुर बरारी One,सैदपुर सलहा बरारी One,1,1,False,False,2021,2026,other,other
+Bihar,a5a6f0573d5c,99539,lgd,महाराजगंज-2,महाराज गंज,महाराजगंज Two,महाराज गंज,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Bihar,a8ed2bce527e,94382,lgd,मंझौल-1,मंझौल -१,मंझौल One,मंझौल One,1,1,False,False,2021,2026,same,same
+Bihar,adfc173552c4,94314,lgd,सिमरिया - 1,सिमरिया-१,सिमरिया One,सिमरिया One,1,1,False,False,2021,2026,same,same
+Bihar,b9504b48b1e9,94381,lgd,मंझौल-4,मंझौल -४,मंझौल Four,मंझौल Four,4,4,False,False,2021,2026,same,same
+Bihar,c64fba6084e0,244960,lgd,गोविन्दपुर - 1,गोविन्दपुर-१,गोविन्दपुर One,गोविन्दपुर One,1,1,False,False,2021,2026,same,same
+Bihar,fa008cb23300,95487,lgd,भलुआ-1,भलुआ-I,भलुआ One,भलुआ-I,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Bihar,42593f519908,94472,lgd,सलहा सैदपुर बरारी -2,सैदपुर सलहा बरारी-१,सलहा सैदपुर बरारी Two,सैदपुर सलहा बरारी One,2,1,False,False,2021,2026,number_conflict,number_conflict
+Bihar,6b583ad1c7f8,99539,lgd,महाराजगंज-1,महाराज गंज,महाराजगंज One,महाराज गंज,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Bihar,73f08df3fccb,97591,lgd,दरियापुर-1,दरियापुर.1,दरियापुर One,दरियापुर One,1,1,False,False,2021,2026,same,same
+Haryana,047864cae2fe,32132,lgd,CHOKI NO-1,Chowki No.1,CHOKI NO One,Chowki No One,1,1,False,False,2000,2026,one_edit,one_edit
+Haryana,68f55f23a2ae,28318,lgd,DHANANA-1,Dhanana-1,DHANANA One,Dhanana One,1,1,False,False,2000,2026,same,same
+Haryana,6a7ca287fddf,33381,lgd,KARERA KHURD-II,Karera Khurd-Ii,KARERA KHURD Two,Karera Khurd Two,2,2,False,False,2000,2026,same,same
+Haryana,6f0f81e936e8,28494,lgd,KAIRU,Kairu-1,KAIRU,Kairu One,,1,False,False,2000,2026,one_sided_number,one_sided_number
+Haryana,790774e75441,32549,lgd,SAHUWALA-1,Sahuwala -I,SAHUWALA One,Sahuwala -I,1,,False,False,2000,2026,one_sided_number,one_sided_number
+Haryana,7c147b4f6eb0,33340,lgd,MANAKPUR - 1,Manakpur 1,MANAKPUR One,Manakpur One,1,1,False,False,2000,2026,same,same
+Haryana,942b92565476,32796,lgd,BARUWALI-1,Baruwali -Ist,BARUWALI One,Baruwali -Ist,1,,False,False,2000,2026,one_sided_number,one_sided_number
+Haryana,bec540cf6428,33380,lgd,KARERA KHURD-I,Karera Khurd-I,KARERA KHURD One,Karera Khurd One,1,1,False,False,2000,2026,same,same
+Haryana,dd3c6b1bd86a,32133,lgd,CHOKI NO-2,Chowki No.2,CHOKI NO Two,Chowki No Two,2,2,False,False,2000,2026,one_edit,one_edit
+Haryana,094eb95455af,31879,lgd,JALALPUR-I,Jalalpur-I,JALALPUR One,Jalalpur One,1,1,False,False,2000,2026,same,same
+Haryana,3d89b2e847bb,31880,lgd,JALALPUR-II,Jalalpur-Ii,JALALPUR Two,Jalalpur Two,2,2,False,False,2000,2026,same,same
+Haryana,56dfe3ab90fd,33203,lgd,MANAK PUR-2,Manak Pur,MANAK PUR Two,Manak Pur,2,,False,False,2000,2026,one_sided_number,one_sided_number
+Haryana,0078f55eafe5,32549,lgd,Sahuwala-1,Sahuwala -I,Sahuwala One,Sahuwala -I,1,,False,False,2005,2026,one_sided_number,one_sided_number
+Haryana,32ffd799894d,32132,lgd,Choki No 1,Chowki No.1,Choki No One,Chowki No One,1,1,False,False,2005,2026,one_edit,one_edit
+Haryana,7d61bc25367b,33381,lgd,Karhera Khurd-Ii,Karera Khurd-Ii,Karhera Khurd Two,Karera Khurd Two,2,2,False,False,2005,2026,one_edit,one_edit
+Haryana,9bea14465bd6,33340,lgd,Manakpur-I,Manakpur 1,Manakpur One,Manakpur One,1,1,False,False,2005,2026,one_sided_number,same
+Haryana,a0be5d47b4ed,32133,lgd,Choki No 2,Chowki No.2,Choki No Two,Chowki No Two,2,2,False,False,2005,2026,one_edit,one_edit
+Haryana,a1f94c557de9,32998,lgd,SISANA-I,Sisana-I,SISANA One,Sisana One,1,1,False,False,2005,2026,same,same
+Haryana,c9eb3cfa7744,32999,lgd,SISANA-II,Sisana-Ii,SISANA Two,Sisana Two,2,2,False,False,2005,2026,same,same
+Haryana,e495177f35a6,29041,lgd,Mahmadpur Rohi-1,Mohammadpur Rohi 1,Mahmadpur Rohi One,Mohammadpur Rohi One,1,1,False,False,2005,2026,other,other
+Haryana,ec487a34bfd4,28494,lgd,Kairu (K),Kairu-1,Kairu (K),Kairu One,,1,False,False,2005,2026,one_sided_number,one_sided_number
+Haryana,30c8e3f7d41c,31880,lgd,JALLPUR II,Jalalpur-Ii,JALLPUR II,Jalalpur Two,,2,False,False,2005,2026,one_edit,one_sided_number
+Haryana,9875e3015531,33340,lgd,Manakpur -Ii,Manakpur 1,Manakpur Two,Manakpur One,2,1,False,False,2005,2026,one_sided_number,number_conflict
+Haryana,c529a6eddd93,31879,lgd,JALAPUR - I,Jalalpur-I,JALAPUR - I,Jalalpur One,,1,False,False,2005,2026,one_edit,one_sided_number
+Haryana,2fe7bcf53bc5,32133,lgd,Choki No.2,Chowki No.2,Choki No Two,Chowki No Two,2,2,False,False,2010,2026,one_edit,one_edit
+Haryana,747abae8db6b,33380,lgd,Karera Khurd-I,Karera Khurd-I,Karera Khurd One,Karera Khurd One,1,1,False,False,2010,2026,same,same
+Haryana,aa9b8d8100be,28495,lgd,Kairu-Ii,Kairu-Ii,Kairu Two,Kairu Two,2,2,False,False,2010,2026,same,same
+Haryana,c69eea62aae9,33340,lgd,Manakpur-1,Manakpur 1,Manakpur One,Manakpur One,1,1,False,False,2010,2026,same,same
+Haryana,c8b4c2ff818b,33381,lgd,Karera Khurd- Ii,Karera Khurd-Ii,Karera Khurd Two,Karera Khurd Two,2,2,False,False,2010,2026,same,same
+Haryana,cdfca189c0f8,32132,lgd,Choki No.1,Chowki No.1,Choki No One,Chowki No One,1,1,False,False,2010,2026,one_edit,one_edit
+Haryana,ac484f578e88,28495,lgd,Kairu-I,Kairu-Ii,Kairu One,Kairu Two,1,2,False,False,2010,2026,marker_review,number_conflict
+Haryana,d7908ef734e5,246027,lgd,Jhinwheri-1,Jhiweri-1,Jhinwheri One,Jhiweri One,1,1,False,False,2010,2026,other,other
+Haryana,eed3aad12ac7,31880,lgd,Jallalpur-Ii,Jalalpur-Ii,Jallalpur Two,Jalalpur Two,2,2,False,False,2010,2026,one_edit,one_edit
+Haryana,0a0359171e0f,265524,lgd,Bighar I,Bighar I,Bighar One,Bighar One,1,1,False,False,2016,2026,same,same
+Haryana,34e7fdd417ed,31879,lgd,Jalalpur-1,Jalalpur-I,Jalalpur One,Jalalpur One,1,1,False,False,2016,2026,one_sided_number,same
+Haryana,385bf5e17e90,29040,lgd,Mohmmadpur Rohi 2,Mohammadpur Rohi 2,Mohmmadpur Rohi Two,Mohammadpur Rohi Two,2,2,False,False,2016,2026,one_edit,one_edit
+Haryana,5e05825411fa,32133,lgd,Choki No.2,Chowki No.2,Choki No Two,Chowki No Two,2,2,False,False,2016,2026,one_edit,one_edit
+Haryana,6ef491403bc1,28495,lgd,Kairu-2,Kairu-Ii,Kairu Two,Kairu Two,2,2,False,False,2016,2026,one_sided_number,same
+Haryana,74407e871ac3,265525,lgd,Bighar II,Bighar II,Bighar Two,Bighar Two,2,2,False,False,2016,2026,same,same
+Haryana,cbcb46163d34,29041,lgd,Mohmadpur Rohi-1,Mohammadpur Rohi 1,Mohmadpur Rohi One,Mohammadpur Rohi One,1,1,False,False,2016,2026,other,other
+Haryana,050aa53a93f8,32133,lgd,Chowki No.2,Chowki No.2,Chowki No Two,Chowki No Two,2,2,False,False,2022,2026,same,same
+Haryana,24bebe286d8a,33340,lgd,Manakpur 1,Manakpur 1,Manakpur One,Manakpur One,1,1,False,False,2022,2026,same,same
+Haryana,80eb62c77055,29041,lgd,Mohammadpur Rohi 1,Mohammadpur Rohi 1,Mohammadpur Rohi One,Mohammadpur Rohi One,1,1,False,False,2022,2026,same,same
+Haryana,ab7fbc3b8efd,265448,lgd,Jamalpur-2,Jamalpur-2,Jamalpur Two,Jamalpur Two,2,2,False,False,2022,2026,same,same
+Haryana,ca38c6f68ebf,265525,lgd,Bighar Ii,Bighar II,Bighar Two,Bighar Two,2,2,False,False,2022,2026,same,same
+Haryana,ccc09023f587,28494,lgd,Kairu-1,Kairu-1,Kairu One,Kairu One,1,1,False,False,2022,2026,same,same
+Haryana,db90b8782934,32132,lgd,Chowki No.1,Chowki No.1,Chowki No One,Chowki No One,1,1,False,False,2022,2026,same,same
+Haryana,f362395a5e0a,33119,lgd,Juan-Ii,Juan-Ii,Juan Two,Juan Two,2,2,False,False,2022,2026,same,same
+Haryana,fa5b1d5d5f80,265524,lgd,Bighar I,Bighar I,Bighar One,Bighar One,1,1,False,False,2022,2026,same,same
+Haryana,fe28414dc9a0,29040,lgd,Mohammadpur Rohi 2,Mohammadpur Rohi 2,Mohammadpur Rohi Two,Mohammadpur Rohi Two,2,2,False,False,2022,2026,same,same
+Jammu & Kashmir,05e4a29cdb06,240199,lgd,Saaj-1,Saj-1,Saaj One,Saj One,1,1,False,False,2016,2026,other,other
+Jammu & Kashmir,19f0e6f98675,239604,lgd,Pochal-A-2,Pochhal-A-2,Pochal-A Two,Pochhal-A Two,2,2,False,False,2016,2026,one_edit,one_edit
+Jammu & Kashmir,20201ef32f23,239605,lgd,Pochal-B-2,Pochhal-B-2,Pochal-B Two,Pochhal-B Two,2,2,False,False,2016,2026,one_edit,one_edit
+Jammu & Kashmir,20f8cf053132,239757,lgd,Jatwal-IV,Jatwal,Jatwal Four,Jatwal,4,,False,False,2016,2026,marker_review,one_sided_number
+Jammu & Kashmir,278e6354f1be,239996,lgd,Khah No.1,Khah No. 1,Khah No One,Khah No One,1,1,False,False,2016,2026,same,same
+Jammu & Kashmir,3a81ff4fd401,239753,lgd,Ghagwal-III,Ghagwal,Ghagwal Three,Ghagwal,3,,False,False,2016,2026,marker_review,one_sided_number
+Jammu & Kashmir,46598d2ff2f4,239767,lgd,Sangwali-II,Sangwali,Sangwali Two,Sangwali,2,,False,False,2016,2026,marker_review,one_sided_number
+Jammu & Kashmir,4a0775f26b31,239617,lgd,Sigdi-B2,Sigdi-B-2,Sigdi-B2,Sigdi-B Two,2,2,False,False,2016,2026,marker_review,marker_review
+Jammu & Kashmir,5f35d2517895,240442,lgd,Rehmbal Lower,Rehmbal Lower I,Rehmbal Lower,Rehmbal Lower One,,1,False,False,2016,2026,marker_review,one_sided_number
+Jammu & Kashmir,6feab0aa31cc,239997,lgd,Khah No.2,Khah No. 2,Khah No Two,Khah No Two,2,2,False,False,2016,2026,same,same
+Jammu & Kashmir,714ed4eb44af,276517,lgd,Thruoo-A-1,Thuroo-A-1,Thruoo-A One,Thuroo-A One,1,1,False,False,2016,2026,other,other
+Jammu & Kashmir,a01ca395ba1d,239763,lgd,Patyari Kattlian-II,Patyari Katal,Patyari Kattlian Two,Patyari Katal,2,,False,False,2016,2026,marker_review,one_sided_number
+Jammu & Kashmir,a5334634b5f3,7091,lgd,Sigdi-B1,Sigdi-B-1,Sigdi-B1,Sigdi-B One,1,1,False,False,2016,2026,marker_review,directory_number_conflict
+Jammu & Kashmir,4a4098297124,7107,lgd,Pochal-A-1,Pochhal-A-I,Pochal-A One,Pochhal-A One,1,1,False,False,2016,2026,one_sided_number,one_edit
+Jammu & Kashmir,e4e8f875e4fb,7108,lgd,Pochal-B-1,Pochhal-B-I,Pochal-B One,Pochhal-B One,1,1,False,False,2016,2026,one_sided_number,one_edit
+Jharkhand,011a1c6b5cb4,113859,lgd,कोरीडीह 1,कोरीडीह-१,कोरीडीह One,कोरीडीह One,1,1,False,False,2015,2026,same,same
+Jharkhand,30fbcb7474ec,113549,lgd,परासी-(9),PARASI,परासी- Nine,PARASI,9,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,354009660463,113543,lgd,करियातपुर- (18),KARIYATPUR,करियातपुर- Eighteen,KARIYATPUR,18,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,48781ee2e047,111614,lgd,सुग्गापहाड़ी-2,SUGGAPAHARI 2,सुग्गापहाड़ी Two,SUGGAPAHARI Two,2,2,False,False,2015,2026,different_scripts,different_scripts
+Jharkhand,4d13c3f39584,113802,lgd,बनुडीह-15,वनुडीह,बनुडीह Fifteen,वनुडीह,15,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,4dc85a89d6a1,111837,lgd,महुबनी-1,MAHUBANI 1,महुबनी One,MAHUBANI One,1,1,False,False,2015,2026,different_scripts,different_scripts
+Jharkhand,5b3121be2489,113533,lgd,चम्पानगर नावाडीह-(1),CHAMPANAGAR NAWADIH,चम्पानगर नावाडीह- One,CHAMPANAGAR NAWADIH,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,5c137903af97,113805,lgd,फतेहपुर-09,फतेहपुर,फतेहपुर Nine,फतेहपुर,9,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,5ec714141250,113529,lgd,बरकाकला-(11),BARKAKALA,बरकाकला- Eleven,BARKAKALA,11,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,6c0d29a90b5b,113843,lgd,सिमलडुबी-07,सिमलडूबी,सिमलडुबी Seven,सिमलडूबी,7,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,7e98773635d5,113796,lgd,आसनबेड़िया-14,आसनबेड़िया,आसनबेड़िया Fourteen,आसनबेड़िया,14,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,818d96710935,111814,lgd,आसनबनी-1,ASANBANI 1,आसनबनी One,ASANBANI One,1,1,False,False,2015,2026,different_scripts,different_scripts
+Jharkhand,85d40b4bf7fc,113535,lgd,डाडीघाघर-(13),DADIGHAGHAR,डाडीघाघर- Thirteen,DADIGHAGHAR,13,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,91a2a4785e1b,113527,lgd,अलौजाखुर्द-(19),ALAUNJAKHURD,अलौजाखुर्द- Nineteen,ALAUNJAKHURD,19,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,97ed955f03f6,113819,lgd,बिन्दापाथर-04,वृन्दापाथर,बिन्दापाथर Four,वृन्दापाथर,4,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,98bfcff7522f,113528,lgd,बरियठ(5),BARIYATH,बरियठ Five,BARIYATH,5,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,a07b0c900425,113799,lgd,वामनडीहा-12,वामनडीह,वामनडीहा Twelve,वामनडीह,12,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,a6dd7166168a,113825,lgd,डुमरिया-06,डुमरिया,डुमरिया Six,डुमरिया,6,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,aa5269a734c8,113536,lgd,दरिया-(15),DARIYA,दरिया- Fifteen,DARIYA,15,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,b5279971d9a5,113532,lgd,बोंगा-(6),BONGA,बोंगा- Six,BONGA,6,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,b530b5e7c0bd,113542,lgd,कारीमाटी-(7),KARIMATI,कारीमाटी- Seven,KARIMATI,7,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,b55b0345177d,113823,lgd,धसनियाँ-03,धशनिया,धसनियाँ Three,धशनिया,3,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,bd68b59b0564,115164,lgd,तिरूलडीह,TIRULDIH-2,तिरूलडीह,TIRULDIH Two,,2,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,c5e7b761e58a,113831,lgd,खमारबाद-05,खमारबाद,खमारबाद Five,खमारबाद,5,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,d31cce05828f,111613,lgd,सुग्गापहाड़ी,SUGGAPAHARI 1,सुग्गापहाड़ी,SUGGAPAHARI One,,1,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,d481addbc550,113547,lgd,मंगुरा-(17),MANGURA,मंगुरा- Seventeen,MANGURA,17,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,d5aa8b9de689,113840,lgd,पालाजोरी-01,पालाजोड़ी,पालाजोरी One,पालाजोड़ी,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,e287e791f054,113539,lgd,गोबरबन्दा-(3),GOBARBANDA,गोबरबन्दा- Three,GOBARBANDA,3,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,e5d3942f2f11,113540,lgd,हदारी-(4),HADARI,हदारी- Four,HADARI,4,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,e7893c61be88,113793,lgd,अगैया सरमुण्डी-08,अगैयासरमुंडी,अगैया सरमुण्डी Eight,अगैयासरमुंडी,8,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,f22becf9055d,113530,lgd,बरकाखुर्द-(12),BARKAKHURD,बरकाखुर्द- Twelve,BARKAKHURD,12,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,f5698c239f51,111756,lgd,महेशपुर-1,MAHESHPUR 1,महेशपुर One,MAHESHPUR One,1,1,False,False,2015,2026,different_scripts,different_scripts
+Jharkhand,477ea9328c41,111708,lgd,जरका-1,JARKA 1,जरका One,JARKA One,1,1,True,False,2015,2026,different_scripts,expansion_collision
+Jharkhand,67bedbc0cb98,114475,lgd,उदयपुरा-1,UDAIPURA  - II,उदयपुरा One,UDAIPURA  - II,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Jharkhand,2222dcffdc03,114464,lgd,मंझौली-2,MANJHAULI (B),मंझौली Two,MANJHAULI (B),2,,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,25376c9e781c,115163,lgd,तिरूलडीह,TIRULDIH -1,तिरूलडीह,TIRULDIH One,,1,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,35f388b107da,111613,lgd,सुग्गापहाडी,SUGGAPAHARI 1,सुग्गापहाडी,SUGGAPAHARI One,,1,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,429a52595165,114475,lgd,उदयपुरा-1,UDAIPURA  - II,उदयपुरा One,UDAIPURA  - II,1,,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,43eeb86fd098,111837,lgd,महुबनी-1,MAHUBANI 1,महुबनी One,MAHUBANI One,1,1,False,False,2022,2026,different_scripts,different_scripts
+Jharkhand,568bf67669ab,112929,lgd,बदडीहा-1,BADDIHA-1,बदडीहा One,BADDIHA One,1,1,False,False,2022,2026,different_scripts,different_scripts
+Jharkhand,87cfbc2bddfc,111756,lgd,महेशपुर-1,MAHESHPUR 1,महेशपुर One,MAHESHPUR One,1,1,False,False,2022,2026,different_scripts,different_scripts
+Jharkhand,b3783bbb5ac5,112850,lgd,बरमसिया-1,BARMASIYA 1,बरमसिया One,BARMASIYA One,1,1,False,False,2022,2026,different_scripts,different_scripts
+Jharkhand,d34368825db9,114463,lgd,मंझौली 1,MANJHAULI (A),मंझौली One,MANJHAULI (A),1,,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,d588cd3d8573,111814,lgd,आसनबनी-1,ASANBANI 1,आसनबनी One,ASANBANI One,1,1,False,False,2022,2026,different_scripts,different_scripts
+Jharkhand,e6ed97cd5219,111614,lgd,सुग्गापहाड़ी,SUGGAPAHARI 2,सुग्गापहाड़ी,SUGGAPAHARI Two,,2,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,f612c064f0ef,115164,lgd,तिरूलडीह •,TIRULDIH-2,तिरूलडीह •,TIRULDIH Two,,2,False,False,2022,2026,one_sided_number,one_sided_number
+Jharkhand,e27260f00f3e,113859,lgd,कोरीडीह1,कोरीडीह-१,कोरीडीह1,कोरीडीह One,1,1,False,False,2022,2026,other,other
+Rajasthan,4c8a2e0b5c7f,294754,lgd,Dedha Chak Tritya,Dedha Chak 3,Dedha Chak Tritya,Dedha Chak Three,,3,False,False,2020,2026,one_sided_number,one_sided_number
+Rajasthan,1f0e44a658bd,36450,lgd,Bichhor-11,Bichhor,Bichhor Eleven,Bichhor,11,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,29d389ab0acc,309068,lgd,Dekadikheda-2,Dekdikheda,Dekadikheda Two,Dekdikheda,2,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,35d086a53ed6,307322,lgd,Bheelo ki dhani kallan,Bheelo Ki Dhani Chak No 1,Bheelo ki dhani kallan,Bheelo Ki Dhani Chak No One,,1,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,4d9c62ac760b,36469,lgd,Parsoli-9,Parsoli,Parsoli Nine,Parsoli,9,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,5080fcbb2ee9,36447,lgd,Anoppura-17,Anoppura,Anoppura Seventeen,Anoppura,17,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,5921aae1784f,304936,lgd,Siyagaon Ki Dhani Chak No.1,Siyago Ki Dhani Chak No.1,Siyagaon Ki Dhani Chak No One,Siyago Ki Dhani Chak No One,1,1,False,False,2026,2026,other,other
+Rajasthan,5d3e9ba4cb25,36455,lgd,Dugar-5,Dugar,Dugar Five,Dugar,5,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,6574649eb8fc,36453,lgd,Dorai-18,Dorai,Dorai Eighteen,Dorai,18,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,66df3f8c0c15,306636,lgd,nadi 1,Nadi 1,nadi One,Nadi One,1,1,False,False,2026,2026,same,same
+Rajasthan,6816c42bee8b,36458,lgd,Itawa-3,Itawa,Itawa Three,Itawa,3,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,6f91efbcbba0,36449,lgd,Barniyas-7,Barniyas,Barniyas Seven,Barniyas,7,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,7435df8a7aa8,36467,lgd,Motipura-8,Motipura,Motipura Eight,Motipura,8,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,89f633c62d89,36462,lgd,Kheri-13,Kheri,Kheri Thirteen,Kheri,13,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,8b9974ec422a,307580,lgd,Karanpura chak no. 1,Karanpura Chak No.1,Karanpura chak no One,Karanpura Chak No One,1,1,False,False,2026,2026,same,same
+Rajasthan,ae9877ccaf68,36466,lgd,Meghpura-19,Meghpura,Meghpura Nineteen,Meghpura,19,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,c0d719fa4fe6,36463,lgd,Madhopur-14,Madhopur,Madhopur Fourteen,Madhopur,14,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,c85a1c3798b3,36468,lgd,Nandwai-15,Nandwai,Nandwai Fifteen,Nandwai,15,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,dc2dbb83ad1c,306615,lgd,Bhojo ki Bap chak 1 va 2,Bhojo Ki Baap Chak 1 And 2,Bhojo ki Bap chak 1 va Two,Bhojo Ki Baap Chak 1 And Two,1|2,1|2,False,False,2026,2026,other,other
+Rajasthan,e502c78ffd8e,36470,lgd,Rajgarh-6,Raj Garh,Rajgarh Six,Raj Garh,6,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,ea44a34b518d,307263,lgd,Dholera No. 1,Dholera No.1,Dholera No One,Dholera No One,1,1,False,False,2026,2026,same,same
+Rajasthan,ef7bd4fcc8ad,36461,lgd,Kherpura-10,Kerpura,Kherpura Ten,Kerpura,10,,False,False,2026,2026,one_sided_number,one_sided_number
+Rajasthan,d875fdbb8ce6,294754,lgd,DEDA CHAK 3,Dedha Chak 3,DEDA CHAK Three,Dedha Chak Three,3,3,False,False,2026,2026,other,other
+Tamil Nadu,146f3e7b4218,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,5b0677e4f0e9,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,a2511c39b94d,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,a6efbcfdb44a,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2011,2026,same,expansion_collision
+Tamil Nadu,1c5918949c80,225938,lgd,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் 3,ஆயக்காரன்புலம் Three,ஆயக்காரன்புலம் Three,3,3,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,3844d2a7a8f4,225937,lgd,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் 2,ஆயக்காரன்புலம் Two,ஆயக்காரன்புலம் Two,2,2,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,4f06b0bb97e3,225939,lgd,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் 4,ஆயக்காரன்புலம் Four,ஆயக்காரன்புலம் Four,4,4,True,False,2019,2026,same,expansion_collision
+Tamil Nadu,68156cf11eaf,225936,lgd,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் 1,ஆயக்காரன்புலம் One,ஆயக்காரன்புலம் One,1,1,True,False,2019,2026,same,expansion_collision
+Telangana,110477702fe7,280980,lgd,Linga,Linga-1,Linga,Linga One,,1,False,False,2019,2026,one_sided_number,one_sided_number
+Telangana,248db8242a6b,281480,lgd,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda One,,1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,44e82e8f0df3,281054,lgd,Garkampet-I,Garkampet - I,Garkampet-I,Garkampet One,,1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,75567210e13f,204817,lgd,Maramunagala-1,Maramunagala - 1,Maramunagala One,Maramunagala One,1,1,False,False,2019,2026,same,same
+Telangana,8f0e449b8487,278563,lgd,Gokhul (T),Gokul (T),Gokhul (T),Gokul Thanda,,,False,False,2019,2026,one_edit,marker_review
+Telangana,904344b9f243,278540,lgd,Singavaram-2,Singavaram - 2,Singavaram Two,Singavaram Two,2,2,False,False,2019,2026,same,same
+Telangana,9eb5ba257697,281482,lgd,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda One,,1,False,False,2019,2026,same,asymmetric_expansion
+Telangana,d891658a41bf,278684,lgd,Maramunagala-2,Maramunagala-2,Maramunagala Two,Maramunagala Two,2,2,False,False,2019,2026,same,same
+Telangana,f31efc58fcf2,204821,lgd,Singavaram-1,Singavaram - 1,Singavaram One,Singavaram One,1,1,False,False,2019,2026,same,same
+Telangana,f7186626656c,278088,lgd,Battu Thanda -2,Bathu Thanda-2,Battu Thanda Two,Bathu Thanda Two,2,2,False,False,2019,2026,one_edit,one_edit
+Telangana,0d7aa8056f4f,278563,lgd,Gokhul (T),Gokul (T),Gokhul (T),Gokul Thanda,,,False,False,2025,2026,one_edit,marker_review
+Telangana,1fc49f52f2d2,278088,lgd,BATTU THANDA,Bathu Thanda-2,BATTU THANDA,Bathu Thanda Two,,2,False,False,2025,2026,one_sided_number,one_sided_number
+Telangana,5c523815f41f,281054,lgd,GARKAMPET -I,Garkampet - I,GARKAMPET -I,Garkampet One,,1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,7bc43989fdf5,278684,lgd,Maramunagala-2,Maramunagala-2,Maramunagala Two,Maramunagala Two,2,2,False,False,2025,2026,same,same
+Telangana,814b4c94e93b,280980,lgd,Linga,Linga-1,Linga,Linga One,,1,False,False,2025,2026,one_sided_number,one_sided_number
+Telangana,85abc64f1ac7,281480,lgd,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda-I,Palsi Tanda One,,1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,ab2a8f09765d,278540,lgd,Singavaram-2,Singavaram - 2,Singavaram Two,Singavaram Two,2,2,False,False,2025,2026,same,same
+Telangana,b2dd26fc7319,281482,lgd,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda-I,Belgaon Tanda One,,1,False,False,2025,2026,same,asymmetric_expansion
+Telangana,fdf9f913adf0,278561,lgd,Sajja Nayak Thanda,Sajja Nayak T,Sajja Nayak Thanda,Sajja Nayak Thanda,,,False,False,2025,2026,marker_review,same
+Uttar Pradesh,08defb5d7b2a,45699,lgd,मोहीयुद्दीनपुर,MOHIUDDINPUR 2,मोहीयुद्दीनपुर,MOHIUDDINPUR Two,,2,False,False,2005,2026,one_sided_number,one_sided_number
+Uttar Pradesh,1f8c5af2295d,266706,lgd,विशुनपुरा,Vishunpura-2,विशुनपुरा,Vishunpura Two,,2,False,False,2005,2026,one_sided_number,one_sided_number
+Uttar Pradesh,2104d431f0c3,70133,lgd,छांगापुर नं ०,CHHANGAPUR NO. 2,छांगापुर नं ०,CHHANGAPUR NO Two,0,2,False,False,2005,2026,number_conflict,number_conflict
+Uttar Pradesh,27ec3bc0b3ad,45699,lgd,मोहीयुद्दीनपुर,MOHIUDDINPUR 2,मोहीयुद्दीनपुर,MOHIUDDINPUR Two,,2,False,False,2010,2026,one_sided_number,one_sided_number
+Uttar Pradesh,b6247e0faa64,266706,lgd,विशुनपुरा,Vishunpura-2,विशुनपुरा,Vishunpura Two,,2,False,False,2010,2026,one_sided_number,one_sided_number
+Uttar Pradesh,01a667681f1f,66565,lgd,मंझरिया 1,MANJHARIA,मंझरिया One,MANJHARIA,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,20c82bbf3384,89600,lgd,रमद्वारी 2,RAMDWARI,रमद्वारी Two,RAMDWARI,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,2c570cd2ffb4,70173,lgd,नेवादा .1,NEWADHIYA,नेवादा One,NEWADHIYA,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,371348e78d89,266706,lgd,विशुनपुरा 1,Vishunpura-2,विशुनपुरा One,Vishunpura Two,1,2,False,False,2015,2026,number_conflict,number_conflict
+Uttar Pradesh,46791616c30b,272413,lgd,बदरा 2,Badra,बदरा Two,Badra,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,4bad5d65f441,89589,lgd,मझिंगवा.2,MAJHIGAWAN,मझिंगवा Two,MAJHIGAWAN,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,58ba5fce199d,271053,lgd,जमुआनं0-1,Jamua No.-1,जमुआनं0-1,Jamua No One,0|1,1,False,False,2015,2026,number_conflict,number_conflict
+Uttar Pradesh,5b4f900955b6,59567,lgd,कंचनपुर आसे न01,KANCHANPUR ASE No.1,कंचनपुर आसे न01,KANCHANPUR ASE No One,1,1,False,False,2015,2026,different_scripts,different_scripts
+Uttar Pradesh,7b76549ec899,58561,lgd,बरारी 1,BARARI-II,बरारी One,BARARI-II,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,82f5d36ac557,63897,lgd,महेशपुर 1,MAHESHPUR  SECOND,महेशपुर One,MAHESHPUR  SECOND,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,bebba379b16c,66751,lgd,जंगल गौरी नं0-1,JUNGLE GAURI NO.1,जंगल गौरी नं0-1,JUNGLE GAURI NO One,0|1,1,False,False,2015,2026,number_conflict,number_conflict
+Uttar Pradesh,caa6c4ab2e82,53777,lgd,हथिया.2,HATHIYA,हथिया Two,HATHIYA,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,d748fa4158d2,58598,lgd,महुअवां 1,MAHUAVA-I,महुअवां One,MAHUAVA-I,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,f8c26c06c98c,52570,lgd,बल्लोपुर 1,BALLOPUR,बल्लोपुर One,BALLOPUR,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,fefab93da903,53438,lgd,बहादुरपुर 1,BAHADURPUR,बहादुरपुर One,BAHADURPUR,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,29c5d209a1c2,64855,lgd,रामपुर पट्टी सरनाम खां,RAMPUR PATTI SARNAM KHAN NO.1,रामपुर पट्टी सरनाम खां,RAMPUR PATTI SARNAM KHAN NO One,,1,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,4efd5e73f7cc,271306,lgd,बरवाटोला-2,Barwatola,बरवाटोला Two,Barwatola,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,6fae9230d7f7,271307,lgd,बरवाटोला-1,Barvatola,बरवाटोला One,Barvatola,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,9e520df993b3,66368,lgd,ठाकुरपुर न0.1,THAKURPUR NO.1,ठाकुरपुर न0.1,THAKURPUR NO One,0|1,1,False,False,2015,2026,number_conflict,number_conflict
+Uttar Pradesh,ae13344e457f,53777,lgd,हथिया-1,HATHIYA,हथिया One,HATHIYA,1,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,d9d16f1a9319,269626,lgd,वहादुरपुर 2,Vahadurpur,वहादुरपुर Two,Vahadurpur,2,,False,False,2015,2026,one_sided_number,one_sided_number
+Uttar Pradesh,03edc87f537e,58561,lgd,बरारी 1,BARARI-II,बरारी One,BARARI-II,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,08070087ef6c,66565,lgd,मंझरिया 2,MANJHARIA,मंझरिया Two,MANJHARIA,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,1c71dba2bd9a,266706,lgd,विशुनपुरा 1,Vishunpura-2,विशुनपुरा One,Vishunpura Two,1,2,False,False,2021,2026,number_conflict,number_conflict
+Uttar Pradesh,2cc50675932d,70173,lgd,नेवादा .1,NEWADHIYA,नेवादा One,NEWADHIYA,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,49026d565800,89589,lgd,मझिंगवा.2,MAJHIGAWAN,मझिंगवा Two,MAJHIGAWAN,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,60a38f4ad94c,53438,lgd,बहादुरपुर 1,BAHADURPUR,बहादुरपुर One,BAHADURPUR,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,62f32bd9bb5e,58598,lgd,महुअवां 1,MAHUAVA-I,महुअवां One,MAHUAVA-I,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,65b3f79c134b,59567,lgd,कंचनपुर आसे न01,KANCHANPUR ASE No.1,कंचनपुर आसे न01,KANCHANPUR ASE No One,1,1,False,False,2021,2026,different_scripts,different_scripts
+Uttar Pradesh,6a6dab228fa3,89600,lgd,रमद्वारी 2,RAMDWARI,रमद्वारी Two,RAMDWARI,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,bef4847f0588,63897,lgd,महेशपुर 1,MAHESHPUR  SECOND,महेशपुर One,MAHESHPUR  SECOND,1,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,de308ba44e0c,53777,lgd,हथिया.2,HATHIYA,हथिया Two,HATHIYA,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,e2484d6e68c0,66566,lgd,मंझरिया 1,MANJHARIA2,मंझरिया One,MANJHARIA2,1,2,False,False,2021,2026,number_conflict,number_conflict
+Uttar Pradesh,341561906562,66368,lgd,ठाकुरपुर न0.1,THAKURPUR NO.1,ठाकुरपुर न0.1,THAKURPUR NO One,0|1,1,False,False,2021,2026,number_conflict,number_conflict
+Uttar Pradesh,6ad78f597a9a,269626,lgd,वहादुरपुर 2,Vahadurpur,वहादुरपुर Two,Vahadurpur,2,,False,False,2021,2026,one_sided_number,one_sided_number
+Uttar Pradesh,d35e880426cd,64855,lgd,रामपुर पट्टी सरनाम खां,RAMPUR PATTI SARNAM KHAN NO.1,रामपुर पट्टी सरनाम खां,RAMPUR PATTI SARNAM KHAN NO One,,1,False,False,2021,2026,one_sided_number,one_sided_number
+Uttarakhand,572173f5287b,21764,lgd,धारी-1,DHARI-1,धारी One,DHARI One,1,1,False,False,2008,2026,different_scripts,different_scripts
+Uttarakhand,7b33d6527af7,21138,lgd,मटेला,MATELA 1,मटेला,MATELA One,,1,False,False,2008,2026,one_sided_number,one_sided_number
+Uttarakhand,e60cbb532d33,21864,lgd,सिमतोली-2,SIMTOLI,सिमतोली Two,SIMTOLI,2,,False,False,2008,2026,one_sided_number,one_sided_number
+Uttarakhand,f6804694764f,21031,lgd,नायल (1),NAYAL-I,नायल One,NAYAL-I,1,,False,False,2008,2026,one_sided_number,one_sided_number
+Uttarakhand,93e22e0c11c9,21138,lgd,94-मटेला,MATELA 1,94-मटेला,MATELA One,94,1,False,False,2014,2026,number_conflict,number_conflict
+Uttarakhand,9f5536c3648a,24919,lgd,खनेता त0,Khaneta Talla,खनेता तल्ला,Khaneta Talla,,,False,False,2019,2026,one_sided_number,different_scripts
+Uttarakhand,a9f646911763,24656,lgd,मजेडा त0,Manjeda Talla,मजेडा तल्ला,Manjeda Talla,,,False,False,2019,2026,one_sided_number,different_scripts
+Uttarakhand,c8d57e342029,25039,lgd,बडोली 2,Badoli Badi,बडोली Two,Badoli Badi,2,,False,False,2019,2026,one_sided_number,one_sided_number

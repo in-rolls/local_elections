@@ -9,6 +9,8 @@ from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from local_elections.common.runlog import command
+
 
 def inventory(repo, ref):
     # Sparse checkouts omit many tables. Read the selected Git tree, never local edits.
@@ -47,6 +49,7 @@ def inventory(repo, ref):
         }
 
 
+@command("inventory", artifact="state_tables")
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("repositories", nargs="+", type=Path)

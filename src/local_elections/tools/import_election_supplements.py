@@ -4,10 +4,12 @@ import shutil
 import tempfile
 from pathlib import Path
 
+from local_elections.common.runlog import command
 from local_elections.common.sources import resolve
 from local_elections.paths import ROOT
 
 
+@command("import", artifact="election_supplements")
 def main():
     delhi = [
         "persistence/ward_area_overlaps.csv",

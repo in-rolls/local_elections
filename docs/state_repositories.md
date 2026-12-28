@@ -313,3 +313,339 @@ manifest and statewide tracking, not a second mutable copy of those bundles.
 Existing UP releases remain in `data/fin/` until the four-wave import contract,
 2021 winner conflict, and existing document/page lineage are handled together.
 Haryana's active production OCR files remain in place until a safe handoff.
+
+## Linking councils across sources or elections
+
+A link is a claim about the same local body in two specified snapshots.
+Start with the complete list on each side. Keep the source ID, printed names,
+dates, block and district, including records that remain unmatched. Comparing
+two election lists is different from attaching a current directory code to
+a historical seat. Splits and mergers need dated geographic evidence.
+
+1. Review the district and block crosswalk first. A block key must be unique
+   statewide, such as a district and block pair or a verified block code.
+   Give split blocks a common comparison group only with documented evidence.
+   Exclude unmapped blocks from automatic matches and count them separately.
+2. Where both sources supply independent village IDs, compare the complete
+   sets within the reviewed district and block **before comparing names**.
+   Use [dated LGD memberships](https://github.com/in-rolls/village_gp_panel)
+   and require one known district and block, no shared villages at either
+   endpoint, and an exact, unique set on each side. Keep both source dates.
+   Two sets looked up from a proposed GP code cannot validate that proposal.
+   The last preceding snapshot can support a historical comparison. A later
+   file alone cannot establish earlier membership.
+3. Combine aliases only with evidence that they denote one council. Preserve
+   the original rows. Use common administrative IDs only when both sources
+   actually use the same coding system. Then accept unambiguous exact names
+   within the block, subject to the same number and qualifier checks below.
+4. Compare the remaining councils in both directions. A pair must be each
+   other's unique first choice and beat both runners-up by a specified
+   margin, including rivals below the score cutoff. Require the same
+   geographic evidence when applying the rule to all candidates.
+5. Compare section numbers in the printed labels before accepting any
+   spelling match. A different number or a conflicting qualifier blocks
+   the link. A qualifier or number on just one side requires review.
+   A rejected first choice cannot promote a runner-up. Review village
+   membership across years when several village names form a council label.
+6. Preserve scores, codes, evidence, competing proposals, decisions and
+   reasons. Report both linked and unlinked counts at the council and record
+   levels by year and district. Check disagreements against the source pages
+   and a reviewed sample, including close alternatives and missing targets.
+   Candidate names and vote totals stay out of any link used to validate them.
+
+### Shared implementation
+
+Use [council_linkage.py](../src/local_elections/common/council_linkage.py)
+with [preclink at f2b8087](https://github.com/finite-sample/preclink/commit/f2b80871df9dde54f802ec72044847abdc78c401)
+or a release with reciprocal margins. Pin the dependency for each build.
+The module is optional. It does not rebuild or reclassify state releases.
+
+Build and save the name table first using the steps below. Read the
+table with `dtype=str, keep_default_na=False`. Supply one row per council
+per side, indexed by the source ID, with the printed `english` or `name`,
+`expanded_name`, `section_key`, and `qualifier`. Supply a reviewed `block` key unique
+within the comparison. Keep the original ID, state, district, block and
+snapshot. The preclink wrapper generates `key` from `expanded_name`.
+Pass `spelling_key=` to apply a local spelling fold after expansion.
+Preclink groups by block, qualifier, numbers and literal letters before
+scoring. Unknown or conflicting interpretations stay out of automatic
+expansion. After scoring, the shared check allows a single edit in one
+aligned word only when both spellings contain at least five letters. Each
+other word must agree. Short words must agree after documented expansions.
+An exception requires review, even with a high whole-name score. The
+following values illustrate a sensitivity check.
+
+```python
+from preclink import StringComparison
+from local_elections.common.council_linkage import propose_councils
+
+proposals = propose_councils(
+    left, right,
+    comparisons=[StringComparison("key", algorithm="jaro_winkler")],
+    min_score=0.90, margin=0.05,
+)
+```
+
+`candidate` means the pair passed this screen. `review` means information is
+missing on one side. `conflict` means the two records disagree. Unselected
+inputs do not appear in the proposals. Join back by source ID for coverage.
+For exact links, pass the same paired fields with `_left` and `_right` suffixes
+and columns `left_index` and `right_index` to `check_council_pairs`.
+
+States own spelling variants, directions, settlement suffixes, number
+conventions and validation thresholds. Decimal digits compare across scripts.
+Enable `roman=True` only where standalone I through XX designate sections.
+For example, an initial I can abbreviate a place name. An abbreviation
+containing a printed zero can also require local review. Calibrate on local
+records before using any threshold in a release.
+
+For example, the [UP 2021 crosswalk](https://github.com/in-rolls/local_elections_up/blob/15618681f8498482549af87a048b97e24b7d8f2b/data/manual/crosswalks/active/up_2021_lgd_gp_xwalk.parquet)
+links `up2021__51060` (मंझरिया 1, Bharohiya block) to 66566 (Manjharia2).
+The spelling score is 0.944. The different numbers warrant source review
+before accepting the link or changing either printed name.
+
+### What is in parentheses?
+
+Keep the printed labels. A single letter can identify a direction, a
+settlement, a section or another place. In the Local Government Directory
+(LGD), Bihar's Andhratharhi (N), code 97147, has उत्तर in the Hindi label.
+Maharashtra's Bori(N), code 180306, has नाईक in Marathi. The former means
+North. The latter is Naik. Never expand N across an entire state by default.
+
+For two registers in the same reviewed blocks, `propose_abbreviations(left, right)`
+in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
+returns candidate pairs and the printed prefixes, longer forms and competing
+IDs. Each input has `id`, `state_code`, `district`, `block`, `english` and
+`local`. Require a proper prefix in the same position in both scripts.
+One-letter initials require identical remaining words. For longer prefixes
+only one remaining word in one script may differ by one edit, with at least
+five letters in each spelling. Numbers and Roman sections cannot serve as
+abbreviations. Even an English rival with no translation can block the pair.
+A state must still check conflicting qualifiers, geography and prior claims
+before accepting a proposal. Keep the expansion specific to the source pair.
+
+See the [expansions by council](qualifier_expansions.csv) and [dated village receipts](qualifier_villages.csv).
+The [state rules](council_qualifiers.csv) require an English form and a
+corresponding local form. The [individual expansions](council_expansions.csv)
+bind one LGD code to both printed labels and a village receipt. These rows
+were selected by reading the local suffix and checking its longer spelling
+against the village name. Each must still have the same village ID and
+spelling in all eight dated maps, including both 2020 observations. A village name alone is insufficient.
+
+Reproduce with the [LGD register](https://github.com/in-rolls/lgd/blob/e1042d9261256ed8d217b8c12dc76b4a35d1b6ed/data/release/lgd_gram_panchayats.parquet)
+and the [village panel](https://github.com/in-rolls/village_gp_panel/tree/d218f7b66500435d002faadd8322723080ef6154).
+The panel Parquet SHA-256 is
+`6d56dc03cbe3094ead40054a1f1ce4a727aba2aa99c05ff769e676d7fcb0baee`.
+
+```sh
+mkdir -p dist
+git -C ../lgd show e1042d9261256ed8d217b8c12dc76b4a35d1b6ed:data/release/lgd_gram_panchayats.parquet > dist/lgd.parquet
+PYTHONPATH=src python -m local_elections.common.council_qualifiers dist/lgd.parquet dist
+PYTHONPATH=src python -m local_elections.tools.expand_council_qualifiers \
+    dist/parentheticals.csv ../village_gp_panel/data/release/village_gp_memberships.parquet --register dist/lgd.parquet
+cmp dist/qualifier_expansions.csv docs/qualifier_expansions.csv
+cmp dist/qualifier_villages.csv docs/qualifier_villages.csv
+```
+
+- `parentheticals_by_state.csv` counts all 258,778 distinct councils in
+  the file. `parentheticals.csv` preserves 4,353 with a parenthesis in
+  either label, including malformed examples.
+- `qualifier_expansions.csv` is keyed by LGD code. It covers 2,289 English
+  labels ending in a single parenthesis group with one to three Latin
+  letters after ignoring spaces and periods. Some are already words.
+  `local_label` (364) indicates a supported state rule and
+  `local_and_village` (20) a reviewed individual expansion. All other
+  rows have a blank expansion. Keep ambiguous, conflicting, unmatched
+  and single-script forms available for review.
+- `qualifier_villages.csv` gives dated evidence, including competing forms.
+  We search for a village under the same council with an identical folded
+  English stem and a longer last word containing the letters in order,
+  starting with the same initial. A `village_lead` (281) needs review.
+  `review` flags a disagreement between a state rule and the village
+  evidence. These comparisons cannot establish a historical election link.
+
+### Comparing qualified names
+
+The command with `--register` writes `dist/council_names.csv`. Each of
+258,778 rows retains the original English and local labels, source code,
+expansion, evidence, and the actual `expanded_name` to compare. It also
+covers standalone suffixes outside parentheses. The Hindi labels चमथा-१,
+चमथा-२ and चमथा-३ corroborate Chamatha One, Chamatha Two and Chamatha Three.
+The matching form spells out terminal section numbers 1 through 20
+in English even when the stem is in another script. For example,
+`expanded_local` gives चमथा Two. These are comparison strings. Cite the
+original label. Keep `section_key` and `local_section_key` as strings
+with all numbers in order, separated by `|`. For example, 07 - Kairu 02
+has key `7|2`. An existing word such as Ten supplies no numeric evidence.
+The pair check uses the local key when the English key is empty.
+Conflicting nonempty keys within either register or across the pair
+block the match, even when the expanded English names agree. A number
+on only one side of the pair requires review. Larger codes such as
+Khanpur (114) and leading serials retain their printed form.
+Only convert Roman sections automatically when the local decimal sequence
+agrees. There are 37 such records. A literal I remains distinct from II
+even where the reading is unknown. Preserve A and B in A. Kodur and
+B. Kodur. Likewise Delhi (S) and Delhi (N) cannot compete. An absent
+marker on one side requires review. A missing expansion is not permission
+to delete the marker.
+
+For another register use `name_table` in [council_qualifiers.py](../src/local_elections/common/council_qualifiers.py)
+with one state's rules and columns `state_code, district, block, id, english, local`.
+Supply reviewed geographic keys and one row per council per snapshot. The
+parser recognizes terminal forms with and without parentheses. An unknown,
+compound or conflicting ending stays out of this comparison. The local
+column must have a local-script base and suffix. Duplicated English cannot
+supply the second reading.
+
+Save one table per source and read it back with strings and empty fields
+intact. For LGD only, pass the reviewed table filtered to that register
+as `reviewed=`. Its IDs and both printed labels must agree. The SEC uses
+its own namespace. Identical numbers across registers imply no link.
+
+Run `propose_qualified(left, right, min_length=5)` on the saved rows with
+RapidFuzz 4.0.1. The state, district, block, qualifier and printed numbers
+must agree before spelling is compared. At least one base must match
+word for word. In the other script allow at most one edit to one word,
+and only when both versions of that word have at least five letters.
+Vowel signs count when computing edits but do not increase the letter count.
+Word boundaries are preserved. A change from Pa to Ka fails even after a
+long identical stem. Every proposal that shares either endpoint with
+another proposal is marked contested. Retain the inputs to count unmatched
+councils. This optional comparison does not modify any state crosswalk.
+
+Set `include_plain=True` to compare the whole register in the same pass.
+Unqualified names compare only with each other using the printed words
+and a local label with at least one non-ASCII letter. Unresolved one-sided
+expansions and conflicting interpretations stay out. Count competitors
+before removing councils that already have a code.
+
+### What does an abbreviation mean in this register?
+
+Start with the [election labels and supporting rows](election_expansions.csv).
+For example, the suffix म0 in यजुआर म0 in Bihar in 2006 has the full form
+मध्य in 2021. In Uttarakhand, किनाथ म0 in 2019 has मल्ला in 2008.
+The [state rules](election_suffixes.csv) list possible readings. To use
+one, the register must show exactly one permitted full spelling for
+the same stem, state, district and block. Ignore case and extra spaces
+in these keys. Never use a generated transliteration, a previous link,
+or another expansion as the full spelling. A year from the future is
+permitted in this retrospective comparison. A historical prediction
+would need a cutoff.
+
+The statewide rules for bilingual directory entries still require the
+local spelling. LGD 181411 prints Chikhali (Bk) and चिखली बु, supporting
+Budruk. The same block has 181413 Chikhali (Kh), supporting Khurd, and
+181412 Chikhali (E), which stays literal. A bare B cannot stand for
+Budruk everywhere. The Maharashtra single-script rules are available
+for registers with a printed full form. The national master files do
+not contain Maharashtra election labels.
+
+There is a separate test for terminal Roman I through IV. Require
+sections 1 and 2 (Roman or decimal) under the same stem, geography,
+year and election type, with no competing single-letter endings.
+For example, LGD 28494 Kairu-1 supports reading 28495 Kairu-Ii as
+Kairu Two. Kairu-2 also expands to Kairu Two. Both have key `2`.
+Do not infer that Kairu (K) is Kairu One. Preserve leading
+numbers because some states use them in place names.
+
+Run from a checkout with the master files in Git and a sibling LGD
+checkout containing commit `e1042d9261256ed8d217b8c12dc76b4a35d1b6ed`.
+This fixes the comparison to the bridge before the
+[district fallback correction](https://github.com/in-rolls/lgd/pull/1).
+
+```sh
+PYTHONPATH=src python -m local_elections.tools.compare_election_names ../lgd
+diff docs/election_name_counts.csv dist/election_name_counts.csv
+diff docs/election_expansions.csv dist/election_expansions.csv
+diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
+diff docs/name_checks_by_state_year.csv dist/name_checks_by_state_year.csv
+```
+
+- [State counts](election_name_counts.csv) cover the GP head, vice head,
+  ward and village court rows in all 16 master files. Two files have
+  no eligible rows. Of 1,962,387 source rows, 1,208 have no printed
+  council name. The rest give 595,513 distinct combinations of state,
+  year, election type, district, block, GP number and name. These are
+  labels. Counting them as distinct councils would overstate coverage.
+- `dist/election_names.parquet` uses the smallest contributing row ID
+  as the label key. `dist/election_name_rows.parquet` maps every named
+  source row to that key. The review CSV includes 109 Roman and 700 decimal expansions,
+  17 supported word expansions and 68 unconfirmed abbreviations from
+  the vocabulary. It also includes the four unchanged counterparts
+  of changed names in collision groups. Review all 82 flagged labels
+  before linking. Different GP numbers can share a printed name.
+- `dist/directory_names.parquet` contains all 258,778 LGD entries.
+  The same-block series rule adds 995 readings to the 37 supported by
+  local digits. It is separate from the bilingual register above.
+- [All pair counts by state and year](name_checks_by_state_year.csv)
+  compare the same endpoints across seven states with cross-year links
+  and twelve with LGD links. The LGD rows use the pinned bridge above.
+  The year is the left endpoint. `dist/name_review.parquet` retains both
+  printed and expanded labels for every result outside `same` and
+  `one_edit`. This includes missing or different numbers, cases in which
+  two printed directory labels disagree on the number, and expansions
+  that merge distinct labels. Compare numbers before checking whether
+  the scripts allow a spelling comparison. Across 429,229 pairs, 198
+  have different numeric sequences on the two sides (`number_conflict`,
+  e.g. मंझरिया 1 and MANJHARIA2). Another 30,982 have a number on
+  only one side (`one_sided_number`, e.g. हरपुर and 01 - HARPUR).
+  Inspect the printed labels. A zero can be part of an abbreviation
+  and a leading number can be a list position. Neither flag establishes
+  an incorrect link. Two further pairs have conflicting numbers within
+  the directory itself (`directory_number_conflict`).
+- [Changed pairs](changed_name_pairs.csv) shows the 460 pairs with a
+  changed input among 100,619 cross-year links and 328,610 accepted
+  directory links. The comparison reads the saved tables. It checks
+  numbers and initials before allowing one edit in one long word.
+  Seven pairs that originally agreed have an expansion on only one
+  side. They need consistent evidence before a number can be compared.
+  Fifteen pairs newly agree, including Rahroda Kl. where the other
+  endpoint supplied the expansion (`used_other_endpoint`). Agreement
+  here measures spelling only. No new link is made.
+- `dist/reused_lgd_codes.csv` lists both source rows for each of the
+  3,984 accepted codes reused within a state and year in the pinned
+  bridge. This check is independent of any spelling change.
+
+### Does a direction change position?
+
+The same command writes [direction_pairs.csv](direction_pairs.csv).
+It compares `South, Delhi`, `Delhi, South` and `South Delhi` as the same
+stem (delhi) and direction (south). It keeps the order of every other
+word and requires identical numbers. It accepts one compass word at an
+edge from the English, Hindi or Tamil forms in
+[council_qualifiers.csv](council_qualifiers.csv). It does not translate
+between languages or guess what an initial means. Only opposite word
+orders enter the table.
+
+Read each row as a comparison to review. The table uses three comparisons.
+
+| Sources A and B | Identifiers and geography | Result |
+|---|---|---|
+| Election and election | Label IDs within the same printed state, district and block | 17 pairs across Bihar elections |
+| Election and LGD | Election row ID and LGD code in a mapped district and block | 30 previously unmatched rows pointing to 19 codes |
+| LGD and LGD | Two LGD codes in the same directory district and block | One collision in Khagaria, Bihar |
+
+The election-to-LGD check uses the published block crosswalk for GP heads.
+Ignore capitalization and outer spaces in the administrative keys, e.g.,
+PATNA and patna. Normalize Unicode to NFC to compare equivalent encodings
+of letters such as ड़. Keep the original strings in the table.
+The district and block columns contain LGD codes when LGD is involved.
+The directory year refers to its snapshot. The `contested` fields flag
+more than one ID with the same key in the same geography and year.
+`is_accepted` describes the election row's existing link. `target_in_use`
+checks whether any accepted link already claims the proposed code in
+that election year. Blank fields are inapplicable.
+
+The 30 proposals cover Bihar in 2001 (12), 2006 (5), 2011 (4) and
+2021 (8), plus Andhra Pradesh in 2020 (1). All proposed codes were free
+in the relevant year. Thirteen proposals rely on approximate block names.
+The directory itself assigns different codes to
+मरर उत्तर (96727) and उत्तर मरर (96740) in block 1818. The comparison
+leaves both entries intact and never updates a link.
+
+The LGD build applies direction reordering only after its earlier passes.
+It counts distinct source IDs and directory codes before removing occupied
+entries. A unique pair must also have two free endpoints. Compare
+`code_a` and `code_b` on election-to-LGD rows with the bridge's
+`row_id` and `lgd_gp_code` for `unique_direction_order_within_block`.
+The 17 cross-year comparisons are outside that bridge.

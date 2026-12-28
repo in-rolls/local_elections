@@ -25,8 +25,10 @@ classifiers = [
 # without a single value changing, and `make verify` would report the whole
 # corpus altered. Until now nothing enforced it; uv.lock does.
 dependencies = [
+    "rapidfuzz==4.0.1",
     "pyarrow==23.0.1",
     "pdfplumber",
+    "beautifulsoup4",
     "requests",
     "requests-ratelimiter",
     # local_elections_rajasthan publishes its historical panels as pandas
@@ -55,7 +57,10 @@ dev = [
     { include-group = "test" },
     "ruff",
 ]
-test = ["pytest", { include-group = "table-ocr" }]
+test = [
+    "pytest",
+    { include-group = "table-ocr" },
+]
 
 # Reading the scans. Apple Silicon only; Savitr's MLX runtime has no CPU
 # fallback. Kept separate so parser-only work does not install the model stack.

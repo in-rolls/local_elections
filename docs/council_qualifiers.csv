@@ -1,0 +1,12 @@
+state_code,code,expansion,english,local,conditional,evidence
+10,north,North,north,उत्तर|उत्तरी,n,LGD 97147
+10,south,South,south,दक्षिण|दक्षिणी,s,LGD 97148
+10,east,East,east,पूर्वी|पूर्व,e,LGD 100884
+10,west,West,west,पश्चिमी|पश्चिम,w,LGD 100885
+10,middle,Middle,middle,मध्य,m,LGD 97502
+23,forest,Forest,forest,वन|वनग्राम,f|fv,LGD 132960 and 132971
+27,bk,Budruk,budruk|budrukh|bk|bdk|bu,बु|बुद्रुक,b,LGD 181411
+27,kh,Khurd,khurd|kh|khu,खुर्द|खु,k|kd,LGD 181413
+33,east,East,east,கிழக்கு,e,LGD 225555
+33,west,West,west,மேற்கு,w,LGD 225556
+36,thanda,Thanda,thanda,తండా,t,LGD 278563

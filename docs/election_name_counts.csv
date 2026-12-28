@@ -1,0 +1,17 @@
+state,source_rows,missing_name,labels,expanded,collision_labels
+Andhra Pradesh,80021,0,7368,2,0
+Assam,1503,0,153,0,0
+Bihar,662725,129,42397,325,44
+Goa,2948,4,438,0,0
+Gujarat,0,0,0,0,0
+Haryana,325109,622,30229,108,0
+Jammu & Kashmir,28498,30,4131,74,0
+Jharkhand,28406,124,10478,87,4
+Karnataka,26548,166,26382,5,0
+Kerala,48514,0,2858,0,0
+Rajasthan,164150,3,163357,54,18
+Tamil Nadu,224418,1,50812,18,16
+Telangana,137566,0,25091,7,0
+Uttar Pradesh,212524,129,212371,115,0
+Uttarakhand,19457,0,19448,31,0
+West Bengal,0,0,0,0,0

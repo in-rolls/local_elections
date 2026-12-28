@@ -4,6 +4,13 @@ One rule set for every table this repository publishes and every state
 repository it pools. A column's name says what it describes, which concept, and
 how the value was obtained. `tools/naming.py` checks it.
 
+The checker applies these rules to every pooled table and every pinned
+Parquet file from a pooled state repository. Delhi supplies only original
+supplements. A source marked `supplement_state` in `data/sources.json` must
+have no pooled adapter. Every copied file must be registered as a supplement
+and match its pinned checksum, including the original column names. Passing a
+file explicitly to the naming command always checks its column names.
+
 ## 1. Shape
 
     <subject>_<concept>[_<form>][_<year>]
