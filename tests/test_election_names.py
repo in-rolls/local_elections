@@ -88,14 +88,17 @@ def test_sections_require_a_series_and_preserve_other_initials():
 @pytest.mark.parametrize(
     ("left", "right", "result"),
     [
-        ("Kairu 2", "Kairu-1", "number_review"),
-        ("Sangam1", "Sangam2", "number_review"),
+        ("Kairu 2", "Kairu-1", "number_conflict"),
+        ("Sangam1", "Sangam2", "number_conflict"),
         ("Chikhli Budruk", "Chikhali Budruk", "one_edit"),
         ("Chikhli Bu", "Chikhli Bk", "other"),
         ("Chamatha-1", "Chamatha १", "same"),
         ("A. Kodur", "B. Kodur", "marker_review"),
         ("Delhi (N)", "Delhi (S)", "marker_review"),
         ("खेड़ा", "Kheda", "different_scripts"),
+        ("मंझरिया 1", "MANJHARIA2", "number_conflict"),
+        ("मंझरिया २", "Manjharia 2", "different_scripts"),
+        ("मंझरिया २", "Manjharia", "one_sided_number"),
     ],
 )
 def test_compare_labels(left, right, result):
@@ -143,7 +146,9 @@ def test_section_keys_are_saved_separately_from_words():
 
 
 def test_saved_keys_control_comparison_before_word_edits():
-    assert compare_labels("Kairu Two", "Kairu Two", keys=("2", "3")) == "number_review"
+    assert (
+        compare_labels("Kairu Two", "Kairu Two", keys=("2", "3")) == "number_conflict"
+    )
     names = ["Kairu No.2", "Kairu No. 2", "Kairu No.२", "Kairu No.02"]
     forms = expand("Haryana", names)
     assert forms.expanded_name.unique().tolist() == ["Kairu No Two"]

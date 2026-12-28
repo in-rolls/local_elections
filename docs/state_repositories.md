@@ -558,6 +558,7 @@ PYTHONPATH=src python -m local_elections.tools.compare_election_names ../lgd
 diff docs/election_name_counts.csv dist/election_name_counts.csv
 diff docs/election_expansions.csv dist/election_expansions.csv
 diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
+diff docs/name_checks_by_state_year.csv dist/name_checks_by_state_year.csv
 ```
 
 - [State counts](election_name_counts.csv) cover the GP head, vice head,
@@ -583,8 +584,15 @@ diff docs/changed_name_pairs.csv dist/changed_name_pairs.csv
   printed and expanded labels for every result outside `same` and
   `one_edit`. This includes missing or different numbers, cases in which
   two printed directory labels disagree on the number, and expansions
-  that merge distinct labels. Different scripts mean the test cannot
-  compare the labels. These counts do not estimate linkage errors.
+  that merge distinct labels. Compare numbers before checking whether
+  the scripts allow a spelling comparison. Across 429,229 pairs, 198
+  have different numeric sequences on the two sides (`number_conflict`,
+  e.g. मंझरिया 1 and MANJHARIA2). Another 30,982 have a number on
+  only one side (`one_sided_number`, e.g. हरपुर and 01 - HARPUR).
+  Inspect the printed labels. A zero can be part of an abbreviation
+  and a leading number can be a list position. Neither flag establishes
+  an incorrect link. Two further pairs have conflicting numbers within
+  the directory itself (`directory_number_conflict`).
 - [Changed pairs](changed_name_pairs.csv) shows the 460 pairs with a
   changed input among 100,619 cross-year links and 328,610 accepted
   directory links. The comparison reads the saved tables. It checks

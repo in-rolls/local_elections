@@ -128,15 +128,15 @@ def compare_labels(left, right, *, keys=None):
     """Check spelling only, independently of any claim about council identity."""
     if not left or not right:
         return "missing"
-    if left.isascii() != right.isascii() and any(
-        c.isalpha() and not c.isascii() for c in left + right
-    ):
-        return "different_scripts"
     a, b = (canonical_sections(x) for x in (left, right))
     if keys is None:
         keys = section_key(a), section_key(b)
     if keys[0] != keys[1]:
-        return "number_review"
+        return "number_conflict" if all(keys) else "one_sided_number"
+    if left.isascii() != right.isascii() and any(
+        c.isalpha() and not c.isascii() for c in left + right
+    ):
+        return "different_scripts"
     if protected_letters(a) != protected_letters(b):
         return "marker_review"
     edits = word_edits(base_words(a), base_words(b), min_length=5)
