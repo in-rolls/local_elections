@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "9635e859e34c686b421dc3fdaa6c11c11efd0204",
+  "built_from_commit": "cd658303e18d7b35292990a828ed47fbce7cb82a",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,8 +43,8 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-06T23:22:31-08:00",
-  "dirty": true,
+  "committed_utc": "2026-12-27T19:38:48-08:00",
+  "dirty": false,
   "files": [
     {
       "bytes": 47968601,
@@ -4629,6 +4629,16 @@
       "repo": "local_elections_bihar",
       "state": "Bihar",
       "url": "https://github.com/in-rolls/local_elections_bihar"
+    },
+    {
+      "commit": "d192fdbc41b168fdca9976070e3590a9cef5c4ff",
+      "committed_utc": "2026-12-06T22:43:31-08:00",
+      "dirty": false,
+      "pinned": true,
+      "present": true,
+      "repo": "local_elections_delhi",
+      "state": "Delhi",
+      "url": "https://github.com/in-rolls/local_elections_delhi"
     },
     {
       "commit": "b052e5efdecc952400a5280f0a4c2079597f7915",
