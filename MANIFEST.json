@@ -1,5 +1,5 @@
 {
-  "built_from_commit": "cd658303e18d7b35292990a828ed47fbce7cb82a",
+  "built_from_commit": "6415c39a1b78f1c9d856f39d434c5fb67ab9f550",
   "candidate_columns": [
     "dataset_id",
     "candidate_id",
@@ -43,7 +43,7 @@
     "source_path",
     "source_page"
   ],
-  "committed_utc": "2026-12-27T19:38:48-08:00",
+  "committed_utc": "2026-12-30T19:18:58-08:00",
   "dirty": false,
   "files": [
     {
@@ -1926,10 +1926,10 @@
       "sha256": "a55b4ea4ed62c49b73896ba4b950bd9b590aa91ae3fa3fa08124e063ae50705c"
     },
     {
-      "bytes": 2781,
+      "bytes": 2853,
       "kind": "supplemental",
       "path": "data/delhi/release/schema.json",
-      "sha256": "80a1008ab1539d90a2ec260817fb043e411328e178d7e578c3a19c2c33e45502"
+      "sha256": "be6d1447ce6cc40b3bb4e5bfef37ab63c1b61b6f40e1bccb17ba33f4f2c17cc7"
     },
     {
       "bytes": 149042,
@@ -2005,7 +2005,7 @@
         "winner_party": "large_string",
         "year": "int64"
       },
-      "sha256": "2317d77103537a772d3cafeb82749c321c29149dfe599c394774b64aee9fc8aa"
+      "sha256": "fc94dd111fc04fb0d1efea58fa4118c57a2aafdef520e89e0b57f88eb7e1891e"
     },
     {
       "bytes": 95186,
@@ -2031,7 +2031,7 @@
         "winner_party": "large_string",
         "year": "int64"
       },
-      "sha256": "e975369320e2cdf4dc4ed20c37d49e787d153577678904ec01e92749b373ebf9"
+      "sha256": "06b7ae9b825b091b97b6173d8111c221e2813eec48c4b51fad5455dec77d70eb"
     },
     {
       "bytes": 127357,
