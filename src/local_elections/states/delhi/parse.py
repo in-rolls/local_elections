@@ -89,6 +89,12 @@ def universe(root, gazette):
     mapping = mapping.rename(
         columns={"election": "year", "commonname": "ward_number", "acno": "assembly_id"}
     )
+    # SEC district election officers notification, p. 7. The 2012 schedule
+    # places New Ashok Nagar in Trilokpuri. Other years have different maps.
+    target = mapping.year.eq(2012) & mapping.ward_number.eq("212")
+    if mapping.loc[target, "assembly_id"].tolist() != [57]:
+        raise ValueError("Review the 2012 New Ashok Nagar mapping")
+    mapping.loc[target, "assembly_id"] = 55
     old = old.merge(
         mapping[["year", "ward_number", "assembly_id"]],
         on=["year", "ward_number"],
@@ -180,7 +186,7 @@ def build(root, gazette):
     d["assembly_id"] = d.assembly_id.astype("int64")
     for col in ["age", "pending_cases", "convicted_cases"]:
         d[col] = d[col].astype("Int64")
-    release = root.parent / "release"
+    release = root.parents[1] / "release"
     release.mkdir(exist_ok=True)
     d.to_parquet(release / "winner_source_audit.parquet", index=False)
     d.drop(
@@ -195,7 +201,9 @@ def build(root, gazette):
     )
     summary.to_csv(release / "coverage.csv")
     manifest = []
-    for path in sorted(release.glob("*.parquet")):
+    # The persistence panel in this directory is a separate imported product.
+    for name in ("winner_source_audit.parquet", "winners.parquet"):
+        path = release / name
         manifest.append(
             {
                 "path": path.name,
@@ -212,7 +220,9 @@ def build(root, gazette):
         ),
         "reservation_raw": "Source seat category: W/WOMAN, G/GENERAL, SC or SCW.",
         "assembly_id": (
-            "Assembly constituency; Goyal mapping in 2012/2017, SEC gazette in 2022."
+            "Assembly constituency from Goyal in 2012/2017 except ward 212 in "
+            "2012 (SEC district election officers notification, p. 7). "
+            "SEC gazette in 2022."
         ),
         "winner_party": (
             "Election roster party; Goyal in 2012/2017, OpenCity/Lok Dhaba in 2022."

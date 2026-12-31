@@ -48,6 +48,14 @@
     "bytes": 2166927
   },
   {
+    "file": "district_election_officers_2012.pdf",
+    "url": "https://sec.delhi.gov.in/sites/default/files/SEC/universal-tab/district_election_officers-2012.pdf",
+    "sha256": "2325bf85a226660e96567b812a407ee482d081da74fb81a0dca6c99643dfc874",
+    "bytes": 1852574,
+    "pages": "7, East Delhi, New Ashok Nagar (ward 212)",
+    "retrieved": "2026-12-30"
+  },
+  {
     "file": "../delhi_2022.pdf",
     "url": "https://sec.delhi.gov.in/sites/default/files/SEC/generic_multiple_files/reservationorder_0.pdf",
     "sha256": "4e8cfc2d49fa8e736289930a100c8dc6d3a2932db35fd26723107a659c345fe7",
