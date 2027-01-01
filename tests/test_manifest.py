@@ -15,6 +15,7 @@ from local_elections.paths import ROOT, resolve_path
 BUILD = ROOT / "src" / "local_elections" / "tools" / "build_manifest.py"
 VERIFY = ROOT / "src" / "local_elections" / "tools" / "verify_manifest.py"
 MANIFEST = ROOT / "MANIFEST.json"
+README = ROOT / "README.md"
 
 
 def run(script, *args):
@@ -38,7 +39,7 @@ def test_two_builds_from_one_tree_are_byte_identical():
     """
     # both files are restored: a test run that leaves the tree dirty makes
     # release-check refuse, and the cause is not obvious from what it prints
-    saved = {p: p.read_bytes() for p in (MANIFEST,) if p.exists()}
+    saved = {p: p.read_bytes() for p in (MANIFEST, README) if p.exists()}
     try:
         run(BUILD)
         first = MANIFEST.read_bytes()
@@ -48,6 +49,14 @@ def test_two_builds_from_one_tree_are_byte_identical():
         for path, content in saved.items():
             path.write_bytes(content)
     assert first == second
+
+
+def test_readme_coverage_matches_the_manifest():
+    from local_elections.tools import build_manifest
+
+    text = README.read_text(encoding="utf-8")
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    assert build_manifest.update_readme(text, manifest) == text
 
 
 def test_manifest_only_commits_do_not_advance_the_build_commit(tmp_path):

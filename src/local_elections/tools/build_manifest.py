@@ -5,7 +5,8 @@ enough either: it pins this repository's tree, but the master is built from
 siblings that live elsewhere and move on their own schedule, so a row's origin
 is only reproducible if the sibling's commit is written down beside it.
 
-Writes MANIFEST.json with file hashes, schemas and input revisions.
+Writes MANIFEST.json with file hashes, schemas and input revisions, and the
+coverage table in README.md, which is counted from it.
 
 **Two builds from the same tree must be byte-identical**, or verification fails
 on somebody else's machine for no reason. That rules out a wall-clock timestamp,
@@ -32,6 +33,8 @@ from local_elections.common.runlog import command
 from local_elections.paths import ROOT
 
 MANIFEST_JSON = ROOT / "MANIFEST.json"
+README = ROOT / "README.md"
+START, END = "<!-- coverage:start -->", "<!-- coverage:end -->"
 
 # Bumped whenever MASTER_COLUMNS changes, so a consumer can tell a schema change
 # from a data change without diffing the header.
@@ -50,10 +53,10 @@ def git(directory, *args):
         return ""
 
 
-# The manifest itself does not count. Writing it dirties the tree, so a build
+# The files this writes do not count. Writing them dirties the tree, so a build
 # that checked plain `git status` reported clean on its first run and dirty on
 # its second - the manifest recording a fact its own existence changed.
-GENERATED = ("MANIFEST.json",)
+GENERATED = ("MANIFEST.json", "README.md")
 RELEASE_INPUTS = [".", *(f":(exclude){path}" for path in GENERATED)]
 
 
@@ -265,6 +268,36 @@ def build():
     }
 
 
+def coverage_block(manifest):
+    states = [
+        f
+        for f in manifest["files"]
+        if f["kind"] == "master" and f.get("states") and f.get("tiers")
+    ]
+    totals = manifest["totals"]
+    lines = [
+        f"{totals['master_rows']:,} rows, one per seat per election, in "
+        f"{totals['master_states']} states, and {totals['candidate_rows']:,} "
+        "candidate rows.",
+        "",
+        "| State | Election years | Offices (`tier`) | Rows |",
+        "|---|---|---|---:|",
+    ]
+    for entry in states:
+        years = ", ".join(str(year) for year in entry["years"])
+        tiers = ", ".join(f"`{tier}`" for tier in entry["tiers"])
+        lines.append(
+            f"| {entry['states'][0]} | {years} | {tiers} | {entry['rows']:,} |"
+        )
+    return "\n".join(lines)
+
+
+def update_readme(text, manifest):
+    head, rest = text.split(START, 1)
+    tail = rest.split(END, 1)[1]
+    return f"{head}{START}\n\n{coverage_block(manifest)}\n\n{END}{tail}"
+
+
 @command("build", artifact="manifest")
 def main():
     ap = argparse.ArgumentParser()
@@ -292,6 +325,8 @@ def main():
         return 0
 
     MANIFEST_JSON.write_text(text, encoding="utf-8")
+    readme = README.read_text(encoding="utf-8")
+    README.write_text(update_readme(readme, manifest), encoding="utf-8")
     print(f"\n{len(manifest['files'])} files -> MANIFEST.json")
     print(
         f"  {manifest['totals'].get('master_rows', 0):,} pooled seat-event records, "
