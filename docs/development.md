@@ -62,8 +62,9 @@ gh workflow run pages.yml --ref main
 
 ## Publish to Hugging Face
 
-Extract the release's `pooled_data_<version>.tar.gz`, then build the folder and
-upload it. The dataset card takes its description and coverage table from the
+Extract the release's `pooled_data_<version>.tar.gz` and check it there with
+`shasum -a 256 -c POOLED_CHECKSUMS.sha256`. Then, from a checkout of the same
+release, build the folder and upload it. The dataset card takes its description and coverage table from the
 root README. `--delete "*"` removes files the new edition no longer has; earlier
 editions stay in the dataset's history.
 
