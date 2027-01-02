@@ -1,6 +1,6 @@
 # Development and data layout
 
-Install the locked environment with `uv sync --frozen --group dev`. Python 3.12
+Install the locked environment with `uv sync --frozen --group dev`. Python 3.14
 or later, Poppler and Tesseract are required for the full test suite. Bengali
 OCR checks also require Tesseract Bengali data. Model OCR has separate optional
 dependencies; ordinary parsing reads retained evidence offline.
