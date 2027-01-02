@@ -355,49 +355,30 @@ a historical seat. Splits and mergers need dated geographic evidence.
 
 ### Shared implementation
 
-Use [council_linkage.py](../src/local_elections/common/council_linkage.py)
-with [preclink at f2b8087](https://github.com/finite-sample/preclink/commit/f2b80871df9dde54f802ec72044847abdc78c401)
-or a release with reciprocal margins. Pin the dependency for each build.
-The module is optional. It does not rebuild or reclassify state releases.
+Use [gp_match](https://github.com/in-rolls/gp_match), pinned to a release tag.
+It reads Hindi and English spellings, scores each pair by how often those
+spellings swap letters, holds numbers and qualifiers equal, and keeps only pairs
+where each council is the other's best candidate by a clear margin. Its README
+has an example. Don't copy its rules into a state repository. A rule that helps
+one state should be proposed there, with the links it adds and drops in the others.
 
-Build and save the name table first using the steps below. Read the
-table with `dtype=str, keep_default_na=False`. Supply one row per council
-per side, indexed by the source ID, with the printed `english` or `name`,
-`expanded_name`, `section_key`, and `qualifier`. Supply a reviewed `block` key unique
-within the comparison. Keep the original ID, state, district, block and
-snapshot. The preclink wrapper generates `key` from `expanded_name`.
-Pass `spelling_key=` to apply a local spelling fold after expansion.
-Preclink groups by block, qualifier, numbers and literal letters before
-scoring. Unknown or conflicting interpretations stay out of automatic
-expansion. After scoring, the shared check allows a single edit in one
-aligned word only when both spellings contain at least five letters. Each
-other word must agree. Short words must agree after documented expansions.
-An exception requires review, even with a high whole-name score. The
-following values illustrate a sensitivity check.
+Each state supplies what only it can know:
 
-```python
-from preclink import StringComparison
-from local_elections.common.council_linkage import propose_councils
+| The state supplies | Example |
+| --- | --- |
+| reviewed blocks | Jharkhand's split of Latehar block 1 |
+| how its lists print qualifiers | उपू for north-east; whether list serials are printed |
+| a second fact, where both sources have one | ward counts (Bihar), the printed GP number (Jharkhand), shared villages |
+| reviewed exceptions, one file per pair of sources | `same` or `different`, with both printed names and the reason |
+| the name cutoff, if not the default | chosen with `hold_out`, which hides councils and counts false links |
 
-proposals = propose_councils(
-    left, right,
-    comparisons=[StringComparison("key", algorithm="jaro_winkler")],
-    min_score=0.90, margin=0.05,
-)
-```
+An exception names both printed labels, so a later correction to either one
+can't pass unnoticed. Add a `same` exception only when neither council has another plausible
+partner.
 
-`candidate` means the pair passed this screen. `review` means information is
-missing on one side. `conflict` means the two records disagree. Unselected
-inputs do not appear in the proposals. Join back by source ID for coverage.
-For exact links, pass the same paired fields with `_left` and `_right` suffixes
-and columns `left_index` and `right_index` to `check_council_pairs`.
-
-States own spelling variants, directions, settlement suffixes, number
-conventions and validation thresholds. Decimal digits compare across scripts.
-Enable `roman=True` only where standalone I through XX designate sections.
-For example, an initial I can abbreviate a place name. An abbreviation
-containing a printed zero can also require local review. Calibrate on local
-records before using any threshold in a release.
+Publish links with their `link_basis`, and publish the pairs returned for review.
+Before replacing an existing matcher, list every link added and dropped and read
+them. Candidate names must play no part in a council link.
 
 For example, the [UP 2021 crosswalk](https://github.com/in-rolls/local_elections_up/blob/15618681f8498482549af87a048b97e24b7d8f2b/data/manual/crosswalks/active/up_2021_lgd_gp_xwalk.parquet)
 links `up2021__51060` (मंझरिया 1, Bharohiya block) to 66566 (Manjharia2).
