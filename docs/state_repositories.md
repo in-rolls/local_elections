@@ -181,7 +181,7 @@ which councils existed in earlier years. Use the SEC seat result for the
 reservation applied at election time. A roster entry and an election return
 can describe the same place and period.
 
-From the national repository with Python 3.12+ and the pinned PyArrow installed,
+From the national repository with Python 3.14+ and the pinned PyArrow installed,
 run the following for a single state or a collection. Supply an unused destination
 outside the state release. Replace the example state paths with your checkouts.
 
