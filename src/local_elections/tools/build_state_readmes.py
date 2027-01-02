@@ -827,8 +827,11 @@ def render_delhi():
         "excluded from pending cases.",
         "",
         "Goyal's replication deposit supplies the 2012/2017 winner "
-        "rosters and assembly "
-        "mapping. OpenCity/Lok Dhaba supplies 2022 winners; the SEC gazette supplies "
+        "rosters and assembly mapping. For 2012 ward 212, New Ashok Nagar, "
+        "the [SEC notification, page 7](interim/qualification_audit/sources/"
+        "district_election_officers_2012.pdf#page=7) places the ward in "
+        "55 (Trilokpuri). The original mapping records 57 (Patparganj). "
+        "OpenCity/Lok Dhaba supplies 2022 winners. The SEC gazette supplies "
         "2022 reservation and assembly identifiers. Individual MyNeta profiles supply "
         "qualifications. Joins require unique year/ward keys and "
         "matching winner parties.",

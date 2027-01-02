@@ -46,5 +46,13 @@
     "url": "https://adrindia.org/sites/default/files/MCD_Elections_2022_Analysis_of_Criminal_and_Financial_background%20_details_of_Winning_Candidates._English.pdf",
     "sha256": "58a4116070bd9cac6032207e3a1df18c996fb66d967bf37714a67fcfbbbe7aca",
     "bytes": 2166927
+  },
+  {
+    "file": "district_election_officers_2012.pdf",
+    "url": "https://sec.delhi.gov.in/sites/default/files/SEC/universal-tab/district_election_officers-2012.pdf",
+    "sha256": "2325bf85a226660e96567b812a407ee482d081da74fb81a0dca6c99643dfc874",
+    "bytes": 1852574,
+    "pages": "7, East Delhi, New Ashok Nagar (ward 212)",
+    "retrieved": "2026-12-30"
   }
 ]

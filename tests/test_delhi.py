@@ -130,3 +130,25 @@ def test_validator_rejects_a_changed_release(tmp_path):
     path.write_bytes(path.read_bytes() + b"corruption")
     with pytest.raises(ValueError, match="Release hash changed"):
         validate(tmp_path / "release")
+
+
+def test_2012_east_delhi_assembly_mapping():
+    # SEC district election officers notification, page 7.
+    for filename in ("winners.parquet", "winner_source_audit.parquet"):
+        data = pd.read_parquet(ROOT / "data/delhi/release" / filename)
+        wards = data[data.year.eq(2012)]
+        assert wards.groupby("assembly_id").size().to_dict() == {
+            ac: 4 for ac in range(1, 71) if ac not in (38, 40)
+        }
+        assert set(wards.loc[wards.assembly_id.eq(55), "ward_number"]) == {
+            "209",
+            "210",
+            "211",
+            "212",
+        }
+        assert set(wards.loc[wards.assembly_id.eq(57), "ward_number"]) == {
+            "217",
+            "218",
+            "219",
+            "220",
+        }
