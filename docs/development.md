@@ -28,8 +28,10 @@ Run `make <state>` to parse and validate a state, using the command in its
 README. `make master` builds pooled tables from registered local files and
 pinned sibling inputs in `data/sources.json`. `INDIA_DATA_HOME` selects the
 shared input cache; its default is `~/data`. `make coverage` rebuilds the
-coverage tables, state guides, source holdings and worklist. `make dictionary`
-regenerates the column definitions. Edit generators instead of their outputs.
+coverage tables, state guides, source holdings and worklist. `make manifest`
+records file hashes and updates the coverage table in the root README.
+`make dictionary` regenerates the column definitions. Edit generators instead of
+their outputs.
 
 Run `uv run ruff check .`, `uv run ruff format --check .`, `uv run pyright`,
 `uv run pytest tests -q`, and `make ci-docker` before submitting changes.
@@ -56,4 +58,17 @@ After publishing a new data edition, refresh the site from `main`:
 
 ```bash
 gh workflow run pages.yml --ref main
+```
+
+## Publish to Hugging Face
+
+Extract the release's `pooled_data_<version>.tar.gz` and check it there with
+`shasum -a 256 -c POOLED_CHECKSUMS.sha256`. Then, from a checkout of the same
+release, build the folder and upload it. The dataset card takes its description and coverage table from the
+root README. `--delete "*"` removes files the new edition no longer has; earlier
+editions stay in the dataset's history.
+
+```bash
+uv run python -m local_elections.tools.build_huggingface /path/to/extracted /path/to/out
+hf upload soodoku/local-elections /path/to/out . --repo-type dataset --delete "*"
 ```

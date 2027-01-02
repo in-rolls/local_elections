@@ -24,9 +24,6 @@ from local_elections.paths import ROOT
 
 WORKLIST_CSV = ROOT / "data/stats/worklist.csv"
 WORKLIST_MD = ROOT / "docs/worklist.md"
-README = ROOT / "README.md"
-
-START, END = "<!-- worklist:start -->", "<!-- worklist:end -->"
 
 COLUMNS = [
     "status",
@@ -132,20 +129,6 @@ def render(entries):
     return "\n".join(out).rstrip() + "\n"
 
 
-def summary_block(entries):
-    tally = collections.Counter(e["status"] for e in entries)
-    rows = collections.Counter()
-    for e in entries:
-        rows[e["status"]] += e["rows_affected"]
-    lines = ["| | Entries | Rows affected |", "|---|---|---|"]
-    for status in ORDER:
-        title = SECTIONS[status][0]
-        lines.append(
-            f"| [{title}](docs/worklist.md) | {tally[status]} | {rows[status]:,} |"
-        )
-    return "\n".join(lines)
-
-
 @command("document", artifact="worklist")
 def main():
     ap = argparse.ArgumentParser()
@@ -177,12 +160,6 @@ def main():
                 )
             )
         WORKLIST_MD.write_text(text, encoding="utf-8")
-
-        readme = README.read_text(encoding="utf-8")
-        block = f"{START}\n\n{summary_block(entries)}\n\n{END}"
-        if START in readme and END in readme:
-            head, rest = readme.split(START, 1)
-            README.write_text(head + block + rest.split(END, 1)[1], encoding="utf-8")
 
     tally = collections.Counter(e["status"] for e in entries)
     print(f"\n{len(entries)} worklist entries -> {WORKLIST_MD.name}")
